@@ -8,7 +8,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "count": 631,
+ "count": 629,
  "items": [
   {
    "id": "94e6c033dac6d366",
@@ -180,19 +180,6 @@
    "reason": "no operator, code name or figure"
   },
   {
-   "id": "8cdabc7a08f7e701",
-   "title": "SpaceX Plans $24 Billion Gas Power Plant, Data Center Project in Texas",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQVktd1pibjdGWmlJMF9nS0hkRHBWTk5PcEc4WG53ZHVPUDJpeno4bWh0azNSLVg1akViZmlpWlhBbjNQS1NIQ1FJN2hFdDJlSVFCaTVXMVlHQWJEOEcxakVfYlRCSDFISVN4SUhIOWRuc21rXzVXOFJ4Q1g1b29iZlBZZ2NERTJ1WHZWN3dHd1lMelN3VllYRWx4Z2U4eDQ?oc=5",
-   "source": "EnergyNow",
-   "published": "2026-11-27T11:26:00+00:00",
-   "state": "TX",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "state",
-   "reason": "about something other than the data center"
-  },
-  {
    "id": "bbdbc7209f569d53",
    "title": "Proposed Union data center upsets residents",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNSWtDYUl2MW9MU0Q5ZS1GUURIZkNLVXZ3d0w3YmdBUm9oQzgyakxxZEcxb3RUQ24zMGFiZG9HNk5WZ25ENTFNalo5d0ZPRlRzVTV2RVZwSlBlWUlMQ3dOM3R5bmgtTUEtbkJXc1Q1REFCQ185a0pQZE1kMTBzQQ?oc=5",
@@ -204,6 +191,19 @@
    "suppliers": [],
    "precision": "source",
    "reason": "no operator, and only a state"
+  },
+  {
+   "id": "8cdabc7a08f7e701",
+   "title": "SpaceX Plans $24 Billion Gas Power Plant, Data Center Project in Texas",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQV1pFWDRhWTAxOEwtZjVzbWFMaE4ta2hTWktOWlRLTTJNMko5UEVFalFjenZNc3lRZ0RqM2xMaFhOU0RoeFFFeHFITVhGcXZJNGpkNjcwS0FRamVNUUt1Z1RLek9IZ291T3oyTkRZM1JyVUg0Tm5uTGNOVnVQYjk5YW1QbFo1cnFSZ3h3MXBoQk1iX1VNVlVSd3l6UzN3NkxO?oc=5",
+   "source": "EnergyNow.com",
+   "published": "2026-11-27T08:00:00+00:00",
+   "state": "TX",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "state",
+   "reason": "about something other than the data center"
   },
   {
    "id": "d5c22a3c79792239",
@@ -347,19 +347,6 @@
    "suppliers": [],
    "precision": "city",
    "reason": "no operator, code name or figure"
-  },
-  {
-   "id": "6e83f340dd96d51d",
-   "title": "Data center boom revives debate over how to plan Wisconsin’s energy future",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPd0o0TDRhcmpxQlY4UVFzdVE3WExqbWJTZXBZY085QjVKZEJkRlg2RzhHV2MzM212ejlPaldXV2gtN05wTV9PV0x2N2NuTm10WjBoRm5IT2ZaWjdVYXhkanl3d0U2MzF4SHVqX2xweWpJZEM2ZWJiV0dvYXlIVjBEQ29vblBQbXdnUlpNdVBibmVNQzY1M3BvTWJDa29sZTJ3VlBZc0VBbTZUQzVYbEhfajVWVEs1cU9wMk9LZV9YOVNicWI1Y0tXQ2RjeGhDUHhhRTdJWDM0dm1sWURveEE?oc=5",
-   "source": "Milwaukee Journal Sentinel",
-   "published": "2026-11-26T11:00:00+00:00",
-   "state": "WI",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "state",
-   "reason": "no operator, and only a state"
   },
   {
    "id": "1cb2d540d05bf829",
@@ -1239,6 +1226,19 @@
    "suppliers": [],
    "precision": "city",
    "reason": "a policy story with no operator or project name"
+  },
+  {
+   "id": "6e83f340dd96d51d",
+   "title": "Data center boom revives debate over how to plan Wisconsin’s energy future",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LcUVTdFJUaXlwd0xUaTVIaU1ha1JoX1ZTNWlDQjZSZl9lNlZKbVhfYzVLc3dCN2VqaEhjc1JGZmdMbF9rb0wwbHRuSzRVeHZtVWg3bUx3ZG90Y2VqbW12OFhLVlZ2YWxlTWxHM0VMUTJ0OG1pVDhkckpOeU4?oc=5",
+   "source": "WPR",
+   "published": "2026-11-24T11:00:00+00:00",
+   "state": "WI",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "state",
+   "reason": "no operator, and only a state"
   },
   {
    "id": "94c24c71d6146867",
@@ -8198,32 +8198,6 @@
    "suppliers": [],
    "precision": "state",
    "reason": "no operator, and only a state"
-  },
-  {
-   "id": "48a260ef123cd90b",
-   "title": "'I have great concerns': Rossford resident questions proposed data center",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd3hUM1A2SGFaVXFzZ05jZmVqQnRfenA1U3NYUDd4cVZUeTZFUVBNdEhlLVBNSEVwM1FERVhjNHlzVzlOUnJkU1NmWDg5ZzljMGdpQVFxVXNiU3hEU244V0dXZkRuSTYzeUZ2UlF6WDVPMWhiNGcyRExCQldhYkxRa25GUUdybnExUWNrYVNKOFdvUmdiT0gyaFg3ZGxnNXEtcWJLZllmN0txUnlpRV9ra0dqWlVQVDlHd0tFbXZxVEoyNlMtbl90SA?oc=5",
-   "source": "WTOL",
-   "published": "2026-10-29T22:30:00+00:00",
-   "state": "OH",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "city",
-   "reason": "no operator, code name or figure"
-  },
-  {
-   "id": "42fe74b5d1f784c4",
-   "title": "Chatham County Commissioners approve two items in special meeting on data centers",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORl9jZmtDQVpHZGFfbVFRUW1RWnVPRHNoS3pWTkFiV0FlTVFfOHZvZWZKTEJ4VURPeGdnSzRjZ0pvQzR0RFdtNThOVDJaR2ZJMWZ5RTBBTVVfYmdLLXBMREowakpFTV9sY2dUUDlZQ0FSTXM4VUxQZER4WGJ4VXNkNDRyZFZ2ZGtoVS0ycW5TMC1NSzJNaDRjZ0NJWklPUE5sY2lQVVQ4WTVQSzdqVFE?oc=5",
-   "source": "WRAL",
-   "published": "2026-10-29T22:17:18+00:00",
-   "state": "NC",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "county",
-   "reason": "a policy story with no operator or project name"
   }
  ]
 }
