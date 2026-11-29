@@ -39,8 +39,71 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-11",
- "count": 5400,
+ "count": 5406,
  "items": [
+  {
+   "id": "d228c7a6d47c1535",
+   "title": "‘In the Shadow of a Refinery’: Anti-Data Center Organizing in Contra Costa Leans on Legacy of Environmental Justice",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRWRGdXJEMzMyUlBydUtSY0E3Q1RQazJJTWU2bW5QcmdnTUYtM1VXdDVHM3lGX1RvZGF5eDFRV2hyUm9mODFQeWZrQjBVNU9sUEkzbkFUcEtGLWVjMXFtTTNhazZpa1hjbkVqWkI1VUJfdzlmOENLa1FQQkpFSDdNZ05PbmtfamJRUHR6cXVYYXZZTlB0UTJhbl9QbkhjX2hlSFRieERWUTlTTUpfd2JWUzNMZEc2LWUzaUd4N2JtcFVmZjJ5bmpfTGdHUzZNTUIzX0lRckZQWU56WmZ5Z2RzZg?oc=5",
+   "source": "KQED",
+   "published": "2026-11-29T20:00:00+00:00",
+   "feed": "Google News: Data center",
+   "category": "Environment",
+   "tags": [
+    "Environment",
+    "Community"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "d228c7a6d47c1535",
+   "cluster_title": "‘In the Shadow of a Refinery’: Anti-Data Center Organizing in Contra Costa Leans on Legacy of Environmental Justice"
+  },
+  {
+   "id": "73c3510396041893",
+   "title": "Google Data Center Stoppages in Belgium, Virginia Highlight Local Permitting Risks",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Sd3ZJbU1mRlA3b2VGb1hHbXlTcjVESGVsMmU3Mm5BLWNxNWdhZjBhNTd4Qk1jNVNBVEdqeGxVRzMxc05lUHNsSFBGTTBSLWJXWnFhajRrcmtpMDQ?oc=5",
+   "source": "www.tokenpost.com",
+   "published": "2026-11-29T19:37:25+00:00",
+   "feed": "Google News: Mid-Atlantic and Southeast",
+   "category": "AI Infrastructure",
+   "tags": [
+    "AI Infrastructure",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Virginia, US",
+     "lat": 37.5,
+     "lon": -78.9,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "VA"
+   ],
+   "state": "VA",
+   "county": null,
+   "location_precision": "state",
+   "companies": [
+    "Google"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "ba32bfaa1e5e6016",
+   "cluster_title": "Google pauses data center construction in Belgium and Virginia"
+  },
   {
    "id": "3aff99f6aef50c4a",
    "title": "Google halts data centers in Belgium, Virginia amid regulatory issues",
@@ -121,6 +184,45 @@
    "cluster_title": "Google pauses data center construction in Belgium and Virginia"
   },
   {
+   "id": "5ce6a60c0c78de35",
+   "title": "ERCOT targets Dec. 10 report on data-center impacts Comal County raised",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTR6QUV6cWlIeXg2c2Z6MHhWR3U0MnA4U1JpWnloeEJVV3VlX2tGYnkwVl85NXNFWjV5SGtZQmdFdWI2TnRZMTEyV3hlQm1TLU43Wm5NZXFYVXdDZkhUbG4zNnNJNjVjcWc0NmpTSHZWcFBfY2FaWDZXalNXUU5ocGFKVEdKbzV2ZFE?oc=5",
+   "source": "comal.news",
+   "published": "2026-11-29T19:26:19+00:00",
+   "feed": "Google News: U.S. grid operators",
+   "category": "Deals / Investment",
+   "tags": [
+    "Deals / Investment",
+    "Analysis / Opinion"
+   ],
+   "locations": [
+    {
+     "name": "Comal County, Texas, US",
+     "lat": 29.809,
+     "lon": -98.278,
+     "level": 3,
+     "precision": "county",
+     "country": "US",
+     "metro": "San Antonio"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
+   "county": "Comal County, Texas, US",
+   "location_precision": "county",
+   "companies": [],
+   "utilities": [
+    "ERCOT"
+   ],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "5ce6a60c0c78de35",
+   "cluster_title": "ERCOT targets Dec. 10 report on data-center impacts Comal County raised"
+  },
+  {
    "id": "de7807fb72dc9911",
    "title": "Google paused data centers in Belgium and Virginia in the same week, exposing a transatlantic AI policy split",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeUZMVzlhaURwZFZ2WjBtRUN2RVczMnF6RGdpcnhNRk1yY3NfOW9MeGEzN25mc2VTN1RXdERmNEQycmx1X1VsVDhCNzM5S3hTOEI0cTBJa0dVY20zd0hBbDRGS2IwWldmUk1TMkY4eDE3UVlzZFhWWVB2WnloaTdjcUw4cm50bkpwRkg4?oc=5",
@@ -194,6 +296,42 @@
    "name_hint": "Wildcat Ridge Data Center",
    "cluster_id": "6c00a969017bf8bb",
    "cluster_title": "Wildcat Ridge Data Center developer appeals Archbald zoning denial"
+  },
+  {
+   "id": "eb5743e9e7d05aeb",
+   "title": "Callaway County commissioners set to speak at data center community event",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSmNVM3FGZ2lHWHQxek8wejk4Ni1oNV8zQ3Azd1Y1XzVkeW1SWDlaZ2cxeXlPZV95bk5PR3Y1R3R1ZjdKVnNSM1NHOUpKTVF5aFloYW8zSVZleE5pNHJkQ1V4MkVCWjFpZjlCRWtHbl9MbnAzS093TmxrVW9mMXduRktVaU95eGp1NEtTekNGSWtvTjMydW8xTVRrczI1clFaNXM4ODdKLW90el9kSUZ1TmhBM3FlUWtadlZ1RjJnVnA4ODlqS0kzTE1UYnU5b2tOVnFac0xBWldEOTdLVkJieDJTbklMSVFMaHdieGt6TQ?oc=5",
+   "source": "KOMU 8",
+   "published": "2026-11-29T19:00:00+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "Community",
+   "tags": [
+    "Community",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Callaway County, Missouri, US",
+     "lat": 38.836,
+     "lon": -91.925,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "MO"
+   ],
+   "state": "MO",
+   "county": "Callaway County, Missouri, US",
+   "location_precision": "county",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "eb5743e9e7d05aeb",
+   "cluster_title": "Callaway County commissioners set to speak at data center community event"
   },
   {
    "id": "b42e0aa515634b26",
@@ -514,6 +652,30 @@
    "cluster_title": "Data Centers Should Pay for Grid Upgrades, But Who Owns the Benefit?"
   },
   {
+   "id": "cd54f9eef4e912fb",
+   "title": "City councilor says it’s time for Ogdensburg to explore data center development options",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWGlKVzRoZkRoN0t6aWVqb0V3QmlEeW1Fc3U0a0hJQWR3SFlnY3hnc05fNlE0WjAwVkpiaHpncmJaOF9weHJvYldXbG5fbVZWN0RXNWtzUnBLZHU4NUFiWDFCckpMalNUY3pmUkVISkc4enczUFB0eEl1cXVXN1Y0T3JqNXdiLVV5NXppdlRVbTM1SGM2bkZ4bU81aGFhZ29XbHR6MTZVMExCQWRHbV9HbDFpVnVPT0lSRkY5QU1sY3oxMk1CcjR6QQ?oc=5",
+   "source": "North Country Now",
+   "published": "2026-11-29T14:12:44+00:00",
+   "feed": "Google News: Data center",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "cd54f9eef4e912fb",
+   "cluster_title": "City councilor says it’s time for Ogdensburg to explore data center development options"
+  },
+  {
    "id": "155d62acced68441",
    "title": "Texas Data Center Permit Reversal Boosts ERock (EROC) Power Dema",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcVpJNUlNOTZZQVBNdlBaQmNxTGhiVlhxXzV1QkdoRU1YRU9KUTNUMHp4NS0zM0pfUXFKN1NWM1k3NWpFdkpQNkl3eDBwb0dNSS1lQm9BVXdmZV9jU2t6ZVZwZ2RVZ1A1R0RDb193MUY1NmUwZGhxOFl3YWpoNWFQNXN3eXZXZU5idm9MZGFTTk8wOXJ6TXJYNl9vcDlKY2pQSEZLQV9n?oc=5",
@@ -548,6 +710,31 @@
    "suppliers": [],
    "cluster_id": "155d62acced68441",
    "cluster_title": "Texas Data Center Permit Reversal Boosts ERock (EROC) Power Dema"
+  },
+  {
+   "id": "482176d429e51d66",
+   "title": "East Vincent Residents Gain Legal Standing in Pennhurst Data Center Fight",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5pLTFJYVpPWG1MV0xJNEMzLU5SOGF2YU1uT0ZGTWduMkhlRnpuLXUwMFYyV1ZyY1BSb2dEOTQ4VFBaTThmQ3NJRVRZOXBwR05Zemp2SEttR2NOdDhPdXQ3X210RDFuWjFGNGl4SHNEMnZ4WVUxZ0ZR?oc=5",
+   "source": "VISTA.Today",
+   "published": "2026-11-29T14:00:00+00:00",
+   "feed": "Google News: Data center",
+   "category": "Community",
+   "tags": [
+    "Community",
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "482176d429e51d66",
+   "cluster_title": "East Vincent Residents Gain Legal Standing in Pennhurst Data Center Fight"
   },
   {
    "id": "c068b5d777ececed",
