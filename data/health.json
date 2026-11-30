@@ -11,15 +11,15 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "checked_at": "2026-11-29T20:40:59+00:00",
+ "checked_at": "2026-11-30T08:38:43+00:00",
  "overall": "fail",
  "context": "full",
  "checks": [
   {
    "name": "Last data commit within 3h",
    "status": "pass",
-   "value": "52m ago",
-   "detail": "2026-11-29T19:48:38Z"
+   "value": "47m ago",
+   "detail": "2026-11-30T07:51:22Z"
   },
   {
    "name": "Workflow runs (last 10)",
@@ -31,7 +31,7 @@
    "name": "Feeds all returned data (status.json)",
    "status": "pass",
    "value": "12/12",
-   "detail": "run at 2026-11-29T19:47:39+00:00, 9 new"
+   "detail": "run at 2026-11-30T07:50:31+00:00, 6 new"
   },
   {
    "name": "Fetcher runs on sample feed",
@@ -54,19 +54,19 @@
   {
    "name": "news.json under 3 MB",
    "status": "pass",
-   "value": "2341 KB",
+   "value": "2364 KB",
    "detail": ""
   },
   {
    "name": "news.json updated within 3h",
    "status": "pass",
-   "value": "53m ago",
-   "detail": "2026-11-29T19:47:39+00:00"
+   "value": "48m ago",
+   "detail": "2026-11-30T07:50:31+00:00"
   },
   {
    "name": "News items well formed",
    "status": "pass",
-   "value": "4051 items, 0 problems",
+   "value": "4092 items, 0 problems",
    "detail": ""
   },
   {
@@ -85,36 +85,36 @@
    "name": "No category above 30%",
    "status": "pass",
    "value": "top: New Announcement 20.1%",
-   "detail": "New Announcement 816, Policy / Permits 699, Power / Utility 445, Community 362, Deals / Investment 264, General 261, AI Infrastructure 199, Cancelled / Blocked 178, Construction 175, Environment 158, Analysis / Opinion 155, Politics 109, Markets / Earnings 76, Expansion 65, Economy / Jobs 52, Operations 21, Land Acquisition 16"
+   "detail": "New Announcement 823, Policy / Permits 704, Power / Utility 451, Community 362, Deals / Investment 270, General 268, AI Infrastructure 201, Construction 179, Cancelled / Blocked 178, Environment 161, Analysis / Opinion 156, Politics 109, Markets / Earnings 76, Expansion 65, Economy / Jobs 52, Operations 21, Land Acquisition 16"
   },
   {
    "name": "General under 10% of headlines",
    "status": "pass",
-   "value": "6.4%",
+   "value": "6.5%",
    "detail": ""
   },
   {
    "name": "Policy / Permits under 20% of headlines",
    "status": "pass",
-   "value": "17.3%",
+   "value": "17.2%",
    "detail": ""
   },
   {
    "name": "At least 55% of headlines located",
    "status": "fail",
-   "value": "2164/4051 (53.4%)",
+   "value": "2170/4092 (53.0%)",
    "detail": "with a company: 370"
   },
   {
    "name": "No non-U.S. locations in headlines",
    "status": "pass",
-   "value": "0 of 4046 items",
+   "value": "0 of 4087 items",
    "detail": ""
   },
   {
    "name": "Archive ids unique across all months",
    "status": "pass",
-   "value": "26747 ids, 0 in two months",
+   "value": "26797 ids, 0 in two months",
    "detail": ""
   },
   {
@@ -126,7 +126,7 @@
   {
    "name": "Archive consistent with news.json",
    "status": "pass",
-   "value": "28 month(s), 26747 headlines, earliest 2019-11-18",
+   "value": "28 month(s), 26797 headlines, earliest 2019-11-18",
    "detail": ""
   },
   {
@@ -306,7 +306,7 @@
   {
    "name": "Tests pass (pytest)",
    "status": "pass",
-   "value": "251 passed in 1.69s",
+   "value": "251 passed in 1.92s",
    "detail": ""
   },
   {
@@ -378,8 +378,8 @@
   {
    "name": "Browser: Freshness badge shows news.json time",
    "status": "pass",
-   "value": "Updated 54m ago",
-   "detail": "expected Updated 54m ago or Updated 53m ago, title \"Data last updated Nov 29, 2026\""
+   "value": "Updated 49m ago",
+   "detail": "expected Updated 49m ago or Updated 48m ago, title \"Data last updated Nov 30, 2026\""
   },
   {
    "name": "Browser: /radar @1280px loads cleanly",
@@ -490,5 +490,5 @@
    "detail": ""
   }
  ],
- "browser_checked_at": "2026-11-29T20:42:40+00:00"
+ "browser_checked_at": "2026-11-30T08:40:27+00:00"
 }
