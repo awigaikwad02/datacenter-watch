@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-11-30T12:52:18+00:00",
- "count": 752,
- "visible": 630,
+ "updated": "2026-11-30T13:52:18+00:00",
+ "count": 753,
+ "visible": 631,
  "records": [
   {
    "id": "amazon-georgia",
@@ -16122,6 +16122,15 @@
      "published": "2026-11-29T19:36:22+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "ba32bfaa1e5e6016"
+    },
+    {
+     "id": "59497cad775f9e18",
+     "title": "Google halts Belgium and Virginia data center projects over permit and open-government rulings",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTWVoMUlWQnEzY0JMTmVldENvQ0ZiWlNTTUtjWnE2c3Fid2pRM0s4RXU0VkVkTlVYWTdyVVEwNkVWUE94WXQyTWtqTV9hNEUxb3JIajJtT2NaZXVMVFQ4S282d3l6VEdwTkpZNE10SFJnQk1DTkxNNWExbmg5aVlodUo1OXg2N2xlWWJCOVN0dEFQclZXaVdHM29xVTlqa0hFRlk4X0k5UkFibTg?oc=5",
+     "source": "PrimeXBT",
+     "published": "2026-11-29T20:02:05+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "ba32bfaa1e5e6016"
     }
    ],
    "first_seen": "2025-08-27T07:00:00+00:00",
@@ -16189,8 +16198,8 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": 9.0,
-   "last_news": "2026-11-29T19:36:22+00:00",
-   "sources_count": 16,
+   "last_news": "2026-11-29T20:02:05+00:00",
+   "sources_count": 17,
    "confidence": "high",
    "hidden": false,
    "location_events": [
@@ -55616,6 +55625,54 @@
    "investment_usd_b": null,
    "last_news": "2026-11-26T17:09:09+00:00",
    "sources_count": 3,
+   "confidence": "medium",
+   "hidden": false
+  },
+  {
+   "id": "site-san-diego-county-ca-2026",
+   "name": "San Diego County data center (500 MW, proposed 2026)",
+   "company": "",
+   "companies": [],
+   "location": "San Diego County, California, US",
+   "state": "CA",
+   "county": "San Diego County, California, US",
+   "city": null,
+   "lat": 33.034,
+   "lon": -116.735,
+   "precision": "county",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "1b77f154b9e943d3",
+     "title": "500MW Data Center Proposed Near Jacumba, San Diego County",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYy1mTktwMzBKYUswTGo2aTRqdWJkMVFXNkN1bl90ZTFFQUdVUFUzRlJqVXZCMlZLSVhzN1R4Q3Yzd0xJMTJqOHlxY09OdGhHcWFfdklqMHpDYzI5VUYwa2N1c1pxUkZDb3M1cnVSSXIxUmtuSzNMUHRiMUpONnpwOW5lckxBdFZWWk9ielNVZENjWUVpWTlEdTdHMGtjZXh4clBpRVhOakQtdw?oc=5",
+     "source": "Hoodline",
+     "published": "2026-11-27T16:37:36+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "1b77f154b9e943d3"
+    }
+   ],
+   "first_seen": "2026-11-27T16:37:36+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-11-27T16:37:36+00:00",
+     "status": "Announced",
+     "headline_id": "1b77f154b9e943d3"
+    }
+   ],
+   "events": [],
+   "capacity_mw": 500,
+   "investment_usd_b": null,
+   "last_news": "2026-11-27T16:37:36+00:00",
+   "sources_count": 1,
    "confidence": "medium",
    "hidden": false
   },
