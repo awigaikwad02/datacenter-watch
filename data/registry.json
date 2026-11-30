@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-11-30T19:55:37+00:00",
- "count": 753,
- "visible": 631,
+ "updated": "2026-11-30T20:55:37+00:00",
+ "count": 754,
+ "visible": 632,
  "records": [
   {
    "id": "amazon-georgia",
@@ -48674,6 +48674,60 @@
    "builders": [],
    "suppliers": [],
    "name_hints": []
+  },
+  {
+   "id": "site-loudoun-county-va-2026",
+   "name": "Loudoun County data center ($344M, cancelled 2026)",
+   "company": "",
+   "companies": [],
+   "location": "Loudoun County, Virginia, US",
+   "state": "VA",
+   "county": "Loudoun County, Virginia, US",
+   "city": null,
+   "lat": 39.09,
+   "lon": -77.64,
+   "precision": "county",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "73cc5a0bac4b8e53",
+     "title": "Loudoun faces lawsuits seeking $344 million in damages over rejected data centers, substation",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMTFDeVlxM2Z1NzlqQy1lY0xsVXptaE5LTGhsemxGWl9PMHNRNU9vblBxY21ab0xRcmtUT3VhdW55UlJtQzFNUnNOSlJacEg5cHR2ZU9VSGQ3bzNCenZmNkZtMHV5d1hueEJVVGVua2lSS3NqNFB3aVBHbXlLbnFVaGhCNG5lZnVvN1VVc2QtMlE?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-11-30T20:01:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "73cc5a0bac4b8e53"
+    }
+   ],
+   "first_seen": "2026-11-30T20:01:00+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Cancelled / Blocked",
+   "status_history": [
+    {
+     "date": "2026-11-30T20:01:00+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "73cc5a0bac4b8e53"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-11-30T20:01:00+00:00",
+     "type": "Cancelled",
+     "headline_id": "73cc5a0bac4b8e53"
+    }
+   ],
+   "capacity_mw": null,
+   "investment_usd_b": 0.344,
+   "last_news": "2026-11-30T20:01:00+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
+   "hidden": false
   },
   {
    "id": "site-louisville-ky-2025",
