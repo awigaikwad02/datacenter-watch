@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-01T18:01:46+00:00",
- "count": 756,
- "visible": 633,
+ "updated": "2026-12-01T19:01:47+00:00",
+ "count": 757,
+ "visible": 634,
  "records": [
   {
    "id": "amazon-georgia",
@@ -50595,6 +50595,54 @@
    "builders": [],
    "suppliers": [],
    "name_hints": []
+  },
+  {
+   "id": "site-miami-fl-2026",
+   "name": "Miami data center ($7.2B, proposed 2026)",
+   "company": "",
+   "companies": [],
+   "location": "Miami, Florida, US",
+   "state": "FL",
+   "county": null,
+   "city": "Miami, Florida, US",
+   "lat": 25.76,
+   "lon": -80.19,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "c25dcf5aedfcf26d",
+     "title": "Miami company lands $7.2 billion deal to build AI data center",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQzhYZWZZRFhTRmtCUExDSXJrMUpuN0pzUkdoRktyRzdVcjFrY1JpZVVCcVcyZEtLVk94UldsQW5pdXIwdHZjQ19XdFdKYlZaRWFEYkZkZnpUN29fbGhfNVVMTFR2bFJzczB3eDNOX1lhN2tVczN3Yzl1dXVfSVg1YlFRcFhwUFVvNVM1U3hBU0pXRlNrQnFlcWhiZnNwRkU0djR0TXRaeTA3QQ?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-01T17:58:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "c25dcf5aedfcf26d"
+    }
+   ],
+   "first_seen": "2026-12-01T17:58:00+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-01T17:58:00+00:00",
+     "status": "Announced",
+     "headline_id": "c25dcf5aedfcf26d"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": 7.2,
+   "last_news": "2026-12-01T17:58:00+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
+   "hidden": false
   },
   {
    "id": "site-milam-county-tx-2025",
