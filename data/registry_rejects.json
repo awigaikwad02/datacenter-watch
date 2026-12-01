@@ -8,7 +8,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "count": 647,
+ "count": 649,
  "items": [
   {
    "id": "9a198e10a75e0e2d",
@@ -138,6 +138,32 @@
    "builders": [],
    "suppliers": [],
    "precision": "county",
+   "reason": "no operator, code name or figure"
+  },
+  {
+   "id": "50caaa19fa749cd5",
+   "title": "Cypherpunk Acquires Tennessee Data Center to Expand Zcash Mining",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE84TDVSdVBaSGRXM3MxRTVQX0doeW9JOG1kOFlXaXlWaHlUVDFVSFR5R3EweWI5V1JCemcyREhaWFdfNHRwVEZwSGhIcHQtdzBEZEtGSA?oc=5",
+   "source": "bloomingbit",
+   "published": "2026-12-01T13:46:43+00:00",
+   "state": "TN",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "state",
+   "reason": "no operator, and only a state"
+  },
+  {
+   "id": "91aa347d90cd00c2",
+   "title": "Leavenworth County commissioners nix studies on sales tax revenue lost and increased public safety expenses for proposed Tonganoxie data center",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aWllVV1pqZ3ViT2VFcjRNT29EcHFDdk9zYWlwVFNKbDZiRFhCSloxbXlReGNLWnJIRjViNWlNTXJWMkJRZFJzQ1dLSzM1MF9Rc1RPb1c5YUNONzRz?oc=5",
+   "source": "sentinelksmo.org",
+   "published": "2026-12-01T12:39:29+00:00",
+   "state": "KS",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "city",
    "reason": "no operator, code name or figure"
   },
   {
@@ -414,6 +440,19 @@
    "reason": "no operator, and only a state"
   },
   {
+   "id": "7b64be7d52a42b1c",
+   "title": "New data center limits proposed for Washington Township",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHN6Vk1NdE5pdW1ROVh2d0RXa2RlaFMzUmJ4UXRjb3VqMklSdjBOaXlackQ3SE8weWZyU0xyOUw4MWFpR2dSRnNVYlVYN2tDUG1EQVRXc1EzRFZ6aGtJWC16OHc4dDdMLXZ1dXRkRVpZaWpSZVhTMTd2WTRmZVU0aGtWNkg1NDBfWmxuMVBOX1B1WXd3aHlmMWxYSjVVd9IBowFBVV95cUxPdUo3TmpsTkZHbjFaNXU0WWlRVXZDbEJneE5CTDBaZllXWndhTVZPQllQZ0otSlpSalpMR2taaUR2c0JFTFlreUx1M2ZGMTlidTVCbm5pZk1KcEpDXy16QjZuU1pFZWRhTzJOajJ6cS1BYXd3OFo5ZXplZ0VPb0NaQUxwRjBrX1NMMVhJZ0RUb0lRa1JCTHNkNHp0R0d1Nks3ZFlj?oc=5",
+   "source": "WJET/WFXP/YourErie.com",
+   "published": "2026-11-30T23:06:51+00:00",
+   "state": "WA",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "state",
+   "reason": "no operator, and only a state"
+  },
+  {
    "id": "a9ebd0ec8074a81b",
    "title": "Governor Ferguson announces plans to eliminate final data center tax break",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOWh6ODRQS1dUd1FLdVQ1YW9DYk1WcDZWVTVUbG04RzgyXzZwRHRzQVRLdEJwdzR2bFpSOHhQMEVIMXBIOHg3dzRzT0lldkdvUXRXZTJNZTdqY201QnRJQ3Exdi1JSGxtZjNiTkRDZHM0dU1qOGtORklidG9xc2ZucGw2SXZ0a0k3cFZfZndsazRqYkE4a1NoMHZGSTJUNDIyVm5pZHZPZkhJU0RBbnRfQ3drcGEwTWNrQWdTbEZBMzRTd1JYa0o1dFcwMk1mNVRKaG5weU5VNEFyZmZRbUVoUlNsRQ?oc=5",
@@ -550,19 +589,6 @@
    "source": "Greenhouse Management",
    "published": "2026-11-30T18:27:00+00:00",
    "state": "CO",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "state",
-   "reason": "no operator, and only a state"
-  },
-  {
-   "id": "7b64be7d52a42b1c",
-   "title": "New data center limits proposed for Washington Township",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdUo3TmpsTkZHbjFaNXU0WWlRVXZDbEJneE5CTDBaZllXWndhTVZPQllQZ0otSlpSalpMR2taaUR2c0JFTFlreUx1M2ZGMTlidTVCbm5pZk1KcEpDXy16QjZuU1pFZWRhTzJOajJ6cS1BYXd3OFo5ZXplZ0VPb0NaQUxwRjBrX1NMMVhJZ0RUb0lRa1JCTHNkNHp0R0d1Nks3ZFlj0gGjAUFVX3lxTE91SjdOamxORkduMVo1dTRZaVFVdkNsQmd4TkJMMFpmWVdad2FNVk9CWVBnSi1KWlJqWkxHa1ppRHZzQkVMWWt5THUzZkYxOWJ1NUJubmlmTUpwSkNfLXpCNm5TWkVlZGFPMk5qMnpxLUFhd3c4WjllemVnRU9vQ1pBTHBGMGtfU0wxWElnRFRvSVFrUkJMc2Q0enRHR3U2SzdkWWM?oc=5",
-   "source": "WJET/WFXP/YourErie.com",
-   "published": "2026-11-30T18:06:51+00:00",
-   "state": "WA",
    "companies": [],
    "builders": [],
    "suppliers": [],
@@ -3808,7 +3834,7 @@
    "title": "Data center proposal draws questions from Wahpeton council",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQNjVSVVpVMFhaSndsTnpaM1pKNXhHRkNSbjlUS1pBeGd5cTFFNG9ER2xIN2t3NWFPUVdrejViZGFKbFdSNUJkU2FxQ0lnSlVSLXVSWnBDVHN1TDlqVC1WbTE3WjRfRk5RWkN6SENfM1hiQm9ZdlBPRF9YT0t6dVJQMkFoWnFhNkNJMzkydmpveGxIbFpvZUdFWFlINk5TYTBlQUE?oc=5",
    "source": "InForum",
-   "published": "2026-11-18T19:15:00+00:00",
+   "published": "2026-11-18T19:19:46+00:00",
    "state": "ND",
    "companies": [],
    "builders": [],
