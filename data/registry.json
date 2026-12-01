@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-01T09:58:56+00:00",
+ "updated": "2026-12-01T10:00:10+00:00",
  "count": 756,
  "visible": 633,
  "records": [
@@ -26186,6 +26186,15 @@
      "published": "2026-11-05T15:34:36+00:00",
      "stage_signal": "Expansion",
      "cluster_id": "5cae59bfbc341741"
+    },
+    {
+     "id": "1e6d40b358302a03",
+     "title": "SpaceX plans Bloom fuel cells for Texas AI data center",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSks1OHp5Mk9VLVN6bU1lZU1CdHdkMlZPbF9pZ3llbHV4TFVXNVB1X3dLOV9rNWtvSkZRZ3NYN3d5OG5OQTBPMlkyYlRUT3lsal9xcnpMVE9WTHZOOTJKQTl6dU1hU1l4WWlVMW9ORVVBN2RRMGxseEY1VFp5V0Vwd08wRkdHdnYwVGNFQlY5cXEwT0pHYkJkWQ?oc=5",
+     "source": "JournalArta",
+     "published": "2026-12-01T07:27:46+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "192b3e3c674bbe31"
     }
    ],
    "first_seen": "2024-12-18T08:00:00+00:00",
@@ -26232,13 +26241,15 @@
    ],
    "capacity_mw": 2000,
    "investment_usd_b": null,
-   "last_news": "2026-11-05T15:34:36+00:00",
-   "sources_count": 13,
+   "last_news": "2026-12-01T07:27:46+00:00",
+   "sources_count": 14,
    "confidence": "low",
    "hidden": false,
    "investors": [],
    "builders": [],
-   "suppliers": [],
+   "suppliers": [
+    "Bloom Energy"
+   ],
    "name_hints": [
     "Texas AI Data Center"
    ]

@@ -39,7 +39,7 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 81,
+ "count": 83,
  "items": [
   {
    "id": "c4bd489c1ca4bcd3",
@@ -80,6 +80,30 @@
    "capacity_mw": 1200,
    "cluster_id": "c4bd489c1ca4bcd3",
    "cluster_title": "Tennessee Valley Authority connects SpaceXSI's 1.2GW Colossus 2 data center to its grid"
+  },
+  {
+   "id": "aa6e6eb5dd7474e9",
+   "title": "Overseas Data Center Tax Wouldn’t Boost US Computing Capacity",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeXlkSzZYRF9OWVRyVzlJUXlsNmdFei1Ec0Fza2lvWEFpdmxsRFMxYjc1SnBqX3FCQUxxUFFVUnAyTlJ3QUF1TVZZblZuM05JM3oySkc4VE1wdURCcWlYZjMzTWZCYXBLX2QybWZkeWZ6UUFnb2U1eFRKZmJfVGh5VnVIOHFxNUluSUVWV2JjdnNFOTg4bHg2VjJxalFCODFyQ3JOb0U0R0NQVDA?oc=5",
+   "source": "Bloomberg Tax",
+   "published": "2026-12-01T09:30:00+00:00",
+   "feed": "Google News: Data center construction",
+   "category": "AI Infrastructure",
+   "tags": [
+    "AI Infrastructure"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "aa6e6eb5dd7474e9",
+   "cluster_title": "Overseas Data Center Tax Wouldn’t Boost US Computing Capacity"
   },
   {
    "id": "737c0ea414bd8bc9",
@@ -215,6 +239,45 @@
    "capacity_mw": 4300,
    "cluster_id": "f5dc6a13e1047776",
    "cluster_title": "SpaceX to Use Bloom Energy Systems at Huge Texas Data Center"
+  },
+  {
+   "id": "1e6d40b358302a03",
+   "title": "SpaceX plans Bloom fuel cells for Texas AI data center",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSks1OHp5Mk9VLVN6bU1lZU1CdHdkMlZPbF9pZ3llbHV4TFVXNVB1X3dLOV9rNWtvSkZRZ3NYN3d5OG5OQTBPMlkyYlRUT3lsal9xcnpMVE9WTHZOOTJKQTl6dU1hU1l4WWlVMW9ORVVBN2RRMGxseEY1VFp5V0Vwd08wRkdHdnYwVGNFQlY5cXEwT0pHYkJkWQ?oc=5",
+   "source": "JournalArta",
+   "published": "2026-12-01T07:27:46+00:00",
+   "feed": "Google News: South and Texas",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "AI Infrastructure"
+   ],
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [
+    "Bloom Energy"
+   ],
+   "name_hint": "Texas AI Data Center",
+   "cluster_id": "192b3e3c674bbe31",
+   "cluster_title": "SpaceX Taps Bloom Energy Fuel Cells for Texas Data Center as BE Jumps 18.7%"
   },
   {
    "id": "eb46d06cd9c35051",
