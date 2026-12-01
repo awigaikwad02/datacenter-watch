@@ -1,0 +1,357 @@
+{
+ "_readme": {
+  "about": "Every headline ever kept, one file per month of publication. Headlines are only added, never removed; one rejected by today's rules is kept with filtered: true.",
+  "written_by": "scripts/fetch_news.py (appends), scripts/retag_archive.py and scripts/backfill_news.py",
+  "fields": {
+   "month": "YYYY-MM.",
+   "count": "Number of items.",
+   "items": "The headlines of that month, newest first. Each item: see 'headline fields'."
+  },
+  "item_fields": {
+   "id": "Permanent id: the first 16 hex digits of the SHA-1 of the normalised title. Never reused.",
+   "title": "The headline as published (control characters removed).",
+   "link": "Link to the article through Google News; only http(s) links are kept.",
+   "source": "The outlet's name as Google News gives it.",
+   "published": "Publication time, ISO 8601 UTC.",
+   "feed": "Archive only. Which feed or backfill query found the headline.",
+   "snippet": "Archive only, when the feed gave one: the outlet line under the headline.",
+   "category": "Topic: the first matching rule in fetch_news.CATEGORY_RULES (Cancelled / Blocked first, General when none).",
+   "tags": "Archive only. Every topic rule that matched, primary first.",
+   "locations": "Archive only. Up to three U.S. places found, most precise first: {name, lat, lon, level, precision, country}.",
+   "states": "Every two-letter U.S. state the headline is placed in.",
+   "state": "The main state (from the most precise place), or absent.",
+   "county": "Archive only. The county or parish named, as 'Name County, State, US'.",
+   "location_precision": "Archive only. city, county, state, or source (only the outlet's home state was known).",
+   "location_note": "Archive only. Why the place is only a state: the headline names a metro's core city as a reference point ('near Kansas City'), so the project is somewhere around it.",
+   "companies": "Operators: companies that own, develop or run data centers (fetch_news.COMPANIES).",
+   "utilities": "Utilities and grid operators named (fetch_news.UTILITIES).",
+   "investors": "Investors named (fetch_news.INVESTORS).",
+   "builders": "Contractors, engineers and architects named (fetch_news.BUILDERS).",
+   "suppliers": "Equipment and chip suppliers named (fetch_news.SUPPLIERS).",
+   "capacity_mw": "Capacity stated in the title, in megawatts (gigawatts converted); absent when none or above 20,000 MW.",
+   "investment_usd_b": "Investment stated in the title, in billions of U.S. dollars.",
+   "name_hint": "Archive only. A project name in the title ('Project Sail', 'Wildcat Ridge Data Center'), used for matching.",
+   "cluster_id": "The story this headline belongs to: the id of the story's earliest headline.",
+   "cluster_title": "Archive only. The story's display headline (the one with the most precise place).",
+   "cluster_lead": "news.json only. true on the story's display headline (replaces cluster_title there).",
+   "filtered": "Archive only. true when today's rules reject the headline (off topic, foreign, blocked outlet); kept, never shown."
+  },
+  "docs": "docs/DATA_DICTIONARY.md"
+ },
+ "month": "2026-12",
+ "count": 10,
+ "items": [
+  {
+   "id": "bf0b6b0f67b557b9",
+   "title": "Nashville data center pause ends as hearings near on DC Blox plan next to zoo",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmZ1SER2dTliTjZIeHZvMUo2bGhTWnpLY3VFV0RQNlloeFZMcmVMRVpqMW9uaVpEQkRxTDlfWmtxUWEzN0RWbU5aNmhjcDRXNWNIQ2IzbzRxU2RjWWR6WTkzNlhscWxtM3NRbXF1WnVrVHhpd0lIN3hXelEwYS0xRUJsdGl2ZGhUNEMyUDRwYk1qR2tKYXVjUldLQmx0VjdTS0pB?oc=5",
+   "source": "WSMV",
+   "published": "2026-12-01T00:45:00+00:00",
+   "feed": "Google News: Data center announced",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Nashville, Tennessee, US",
+     "lat": 36.16,
+     "lon": -86.78,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "Nashville"
+    }
+   ],
+   "states": [
+    "TN"
+   ],
+   "state": "TN",
+   "county": null,
+   "location_precision": "city",
+   "companies": [
+    "DC Blox"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "bf0b6b0f67b557b9",
+   "cluster_title": "Nashville data center pause ends as hearings near on DC Blox plan next to zoo"
+  },
+  {
+   "id": "a50ea88ca2a314f9",
+   "title": "Verrus intends to appeal Salem’s definition of data centers, which excludes AI use",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOd3hDTWRJTzYwS29QckpOTC1KU2cya1FLZkZOYVhhQXptWEY2Z0ZINUJ3LXVEN1lYTEE5YmFEQVJpc0VsZXFoMVZuaG91TC13dzZqdHI3d1hNSmE3ZWRnYll6dVlFa0lEcEgzLVFfSmpUUTBSNkREelR1ZXhuNDFMd0U1d05zUGVKX1U2TXdhUjJiSm1MRXNaakw0bzZ6aHlPMlEtRk5iUkdJYzNkMmI4d3c3ZmgtRklNLV9KXzN3VQ?oc=5",
+   "source": "Salem Reporter",
+   "published": "2026-12-01T00:37:34+00:00",
+   "feed": "Google News: Data center announced",
+   "category": "AI Infrastructure",
+   "tags": [
+    "AI Infrastructure",
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "a50ea88ca2a314f9",
+   "cluster_title": "Verrus intends to appeal Salem’s definition of data centers, which excludes AI use"
+  },
+  {
+   "id": "8abef7f673f25e0c",
+   "title": "Union County commissioners to weigh second request for data center substation",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPaWxxSlZ4dFRzWmFZUTR3NjU5ajNmYkwycVBrZGlkcGl2aVNJUVRUVkh0T25kVTRPbXJoTmRxdnlsYnhaQlBlakt6eU5KcFIxbnRNcUdGdC1tZldfRHdSajlqazc1ak4xZU5UNE9aYUIwTEtIWG9BQ0xLc1VzZVlzckpiRE5Xa2Z5N2dCcFhoNGE1MTRDWTZUT2x6Q1JYTGhTS0FPZW9WYi1Wb3Z2dlFibUFOT0piWk02aXB3dk5zdEppekZoajJLVnIyTHNiSTlYeHFuV2x0MldycU13MzhXVFJ2bk9IZ1ZvQkxDajVsTWRwVzh2RmRXcGx6X3NiZw?oc=5",
+   "source": "NorthcentralPA.com",
+   "published": "2026-12-01T00:30:00+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "Power / Utility",
+   "tags": [
+    "Power / Utility",
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "8abef7f673f25e0c",
+   "cluster_title": "Union County commissioners to weigh second request for data center substation"
+  },
+  {
+   "id": "e11fbbbaedb65843",
+   "title": "North Las Vegas community meeting gives residents a chance to weigh in on data centers",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVE90X2xDOWNhcFg4YnVqZnhTRm9aaG5JenNxaDNEc3FoQzNtUVoxNU1KaElVMk53VGU2Z2tkMFlpanZ2V3pfMnV3R3ozb181ZXhxaTBFa2lveDJwNzBDb1VrM3NHbUZ5dmQtcnRlU1JmTzZ2ZGppdGVCVm1YelJSMm1nc3l5aHVpZ3ZIU3k3M2FfRU5lbmktbXd3VkxTWGhoWE5VS2tzY054SnZOTnpveGV1SEYyX3FoRWVxZHI0SWExdVR0dFVhMGtDOEYyaHAtTXZn?oc=5",
+   "source": "KTNV Las Vegas",
+   "published": "2026-12-01T00:27:33+00:00",
+   "feed": "Google News: West",
+   "category": "Community",
+   "tags": [
+    "Community"
+   ],
+   "locations": [
+    {
+     "name": "North Las Vegas, Nevada, US",
+     "lat": 36.1989,
+     "lon": -115.1175,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "Las Vegas"
+    }
+   ],
+   "states": [
+    "NV"
+   ],
+   "state": "NV",
+   "county": null,
+   "location_precision": "city",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "e11fbbbaedb65843",
+   "cluster_title": "North Las Vegas community meeting gives residents a chance to weigh in on data centers"
+  },
+  {
+   "id": "c08e5e67f9494e3c",
+   "title": "Watchdogs Urge FERC To Address Data Center Cost Concerns",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlc3V29XVmFHMklXNW03RDNaeThiNXZwY25tb1JqcEdZelVINzlZSk5UclV1bW45VVBXbkVmM2ZkSEl1SHFsVjRSdTdMckV2OVpjWXRBX1ptR0hrNWZIRlB1V0dOMVBNLWRSTW90d19EMm9ZRlVIRWNMXzgydWdKMmtRZVFtM29ZY19RVDA4bW16bDQ0LVU5TmhyX2LSAVZBVV95cUxObF9iTkc1clQydlNLRzFkQ0F3eS16bVJXeC02cDJMV0taWFJOWThpOEV0bWYwY1A2MmstWUxoN0Q1S2tiU1NsT3lZbHFXN19zbDU5UFhQUQ?oc=5",
+   "source": "Law360",
+   "published": "2026-12-01T00:24:25+00:00",
+   "feed": "Google News: U.S. grid operators",
+   "category": "Community",
+   "tags": [
+    "Community",
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "c08e5e67f9494e3c",
+   "cluster_title": "Watchdogs Urge FERC To Address Data Center Cost Concerns"
+  },
+  {
+   "id": "181bc09d80bd8ff3",
+   "title": "Bears stadium, data center regulations top Illinois' final legislative session of 2026",
+   "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQaU5vSEIxVHRLY1J1bnp2TElOUkd1QWE3WHpNNC1HM0NVaElZZHR0YzNlN09TSkU5NG14TjVVd01pNW5IY1p6UWlueTljTThfUm9kSVpHX05XYUU2WFNiYTdRVEU3MXlrMndlemxWcFROd1dfeS1pRWhMV0tRVGEwdHpRSEpHZGdvTmxYc0FWdFpuX2FYWU9OSlNVb21nODhjZHhTT3ZDbE8xZE15ZG42eWtydTV0ejZHZDlUT3JuSmN4SVBFQ0duSDVzRVhKU0QzVlFLVXJ6eXVpeGFlMGtCQzJOY1NJX2UtZEZSZDRYRTVsaDMzZExfY2xBSkprdkROT2hxclJEVGNQMXd2c3hSZUN0UTRlelhoZEZSd1BWcmo5aDFpNmdfVnlSZ2NMWENZZDlaQnhCQQ?oc=5",
+   "source": "WQAD",
+   "published": "2026-12-01T00:19:22+00:00",
+   "feed": "Google News: Data center power",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Illinois, US",
+     "lat": 40.0,
+     "lon": -89.2,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "181bc09d80bd8ff3",
+   "cluster_title": "Bears stadium, data center regulations top Illinois' final legislative session of 2026"
+  },
+  {
+   "id": "88784033b420b74c",
+   "title": "More than 50 people show up to Callaway County data center meeting",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTVB2Sk1JODJoN0pKNTdKTHZjNXJ3cWFvcjhVMDZzNkp0dnpnYUktNUo2b3ZhMW9CVWZnRDNJaG92UVpfRHVvbWJBYW1nTDVLSG91TVU1NUh2YVI1NDJuU1A0Yk9tSzdDV2M5YzIyMlUxUDFwNlRnZmJtY3BNaWpCZ3p0YmZmUzF3VS1ZMGxxTW5ESktZSUxDN2NuTWJkTjk5Y01LY2lnQmFmc0paR0x4RXgtVGM?oc=5",
+   "source": "ABC17NEWS",
+   "published": "2026-12-01T00:14:39+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "General",
+   "tags": [],
+   "locations": [
+    {
+     "name": "Callaway County, Missouri, US",
+     "lat": 38.836,
+     "lon": -91.925,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "MO"
+   ],
+   "state": "MO",
+   "county": "Callaway County, Missouri, US",
+   "location_precision": "county",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "88784033b420b74c",
+   "cluster_title": "More than 50 people show up to Callaway County data center meeting"
+  },
+  {
+   "id": "9a313554657794f5",
+   "title": "City holds open house about plans to build data center in Montgomery Co.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMFoxOFVCdG9ENjdHaWZXSlNEYzUtbG9ZTV8tZUFkNFJGQ2V3Mk9SSTIwM0s3eUNROGdfbXEzMzAwakt1cy1CMl9IZGh6SWVKdGtOTUtnZGdRZTNPMUo3dWlEcXpKeUl1TTNVOGFUTktWSnV1NjYxaGhUb1FBV0dBZWp4N0pJVG95bjdZRlNqS2dnRWhVZnY4R0szUEY1UnJnaEc3Z0JzR2J0cFZyVjh2a2RreXRDTThnT0FNTUM4YmluVlRGUVhiYw?oc=5",
+   "source": "WHIO TV",
+   "published": "2026-12-01T00:06:39+00:00",
+   "feed": "Google News: Data center announced",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Community"
+   ],
+   "locations": [
+    {
+     "name": "Montgomery, Ohio, US",
+     "lat": 39.2281,
+     "lon": -84.3541,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "Cincinnati"
+    }
+   ],
+   "states": [
+    "OH"
+   ],
+   "state": "OH",
+   "county": null,
+   "location_precision": "city",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "9a313554657794f5",
+   "cluster_title": "City holds open house about plans to build data center in Montgomery Co."
+  },
+  {
+   "id": "e70ab34e3f51a6d7",
+   "title": "Wyoming state land would be closed to public in Tallgrass data center deal",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWUdWS3AwbmRUVk1zYkRDV3NLbDl4OTdVY3BkTVlIOHFyUlA3cFgtc2hER1lQcDdEUElQTF9Jc0lZZ2FheWdBbmpzaXVvcTk2eGJTMEZmYmxGc3Q3VWZWeVBaVWxnYVFUU1Q2SVc0VVB6WGVIemJ4N1pNRV80dGRFWXlUeTg2bG5qVkM0c1l5RzFNUk5OLWh6TTJ5NA?oc=5",
+   "source": "WyoFile",
+   "published": "2026-12-01T00:03:37+00:00",
+   "feed": "Google News: West",
+   "category": "General",
+   "tags": [],
+   "locations": [
+    {
+     "name": "Wyoming, US",
+     "lat": 43.0,
+     "lon": -107.5,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WY"
+   ],
+   "state": "WY",
+   "county": null,
+   "location_precision": "state",
+   "companies": [
+    "Tallgrass"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "e70ab34e3f51a6d7",
+   "cluster_title": "Wyoming state land would be closed to public in Tallgrass data center deal"
+  },
+  {
+   "id": "7166f4d0b8c4d598",
+   "title": "Linn County taps 47 to data center advisory group",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSGxkcVVaMC1LTkRuWDlfRm41ZGJEOW05RkJTYkM2ZnJETC1VYXBYSWNHUGlKVnJZOE52aWREUUxYel80TUQ2ekFvVG1IM1BuMlFsWFQ2UHZPcWZ0dkVkNzBJLVhKRTNUMzV5bG1XeldxRVNTYi02dUtLZ29IWHNRVHhpX3FhM2ZVajZXMHNtSXJOUmFCa3EzRW5HM0o4UWUyV25qWFNWTGQxVXVWTVdjY3JXTktZY1ZNX1lseXBkNlFlRFdYS3N6V05mSQ?oc=5",
+   "source": "The Gazette",
+   "published": "2026-12-01T00:00:00+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "General",
+   "tags": [],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "7166f4d0b8c4d598",
+   "cluster_title": "Linn County taps 47 to data center advisory group"
+  }
+ ]
+}

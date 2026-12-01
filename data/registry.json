@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-11-30T23:57:23+00:00",
- "count": 754,
- "visible": 632,
+ "updated": "2026-12-01T00:57:23+00:00",
+ "count": 755,
+ "visible": 633,
  "records": [
   {
    "id": "amazon-georgia",
@@ -12179,6 +12179,15 @@
      "published": "2026-10-07T07:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "c0d12544598f7c42"
+    },
+    {
+     "id": "bf0b6b0f67b557b9",
+     "title": "Nashville data center pause ends as hearings near on DC Blox plan next to zoo",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQmZ1SER2dTliTjZIeHZvMUo2bGhTWnpLY3VFV0RQNlloeFZMcmVMRVpqMW9uaVpEQkRxTDlfWmtxUWEzN0RWbU5aNmhjcDRXNWNIQ2IzbzRxU2RjWWR6WTkzNlhscWxtM3NRbXF1WnVrVHhpd0lIN3hXelEwYS0xRUJsdGl2ZGhUNEMyUDRwYk1qR2tKYXVjUldLQmx0VjdTS0pB?oc=5",
+     "source": "WSMV",
+     "published": "2026-12-01T00:45:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "bf0b6b0f67b557b9"
     }
    ],
    "first_seen": "2026-06-12T07:00:00+00:00",
@@ -12198,7 +12207,7 @@
    "events": [],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-10-07T07:00:00+00:00",
+   "last_news": "2026-12-01T00:45:00+00:00",
    "sources_count": 3,
    "confidence": "high",
    "hidden": false
@@ -15502,6 +15511,56 @@
      "from": "Chattanooga, Tennessee, US"
     }
    ]
+  },
+  {
+   "id": "google-columbia-county-ga-2026",
+   "name": "Google Columbia County data center",
+   "company": "Google",
+   "companies": [
+    "Google"
+   ],
+   "location": "Columbia County, Georgia, US",
+   "state": "GA",
+   "county": "Columbia County, Georgia, US",
+   "city": null,
+   "lat": 33.544,
+   "lon": -82.264,
+   "precision": "county",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "bea20951629410aa",
+     "title": "Columbia County leaders to revisit data center rules as Google plans big announcement",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORVI2dFZUamROLTFjQTNwaUF0aEhrNDVLZE55UVA5eDBwMUVleXZXeV9YYm9YdG9vY2kzWEtYR0JZbE0yczJWbFZJZDFhdzJ4WE90NHNkR19udjEtUXZnaVY5elVBUlpWajJBdWM3Y3pmTjJKby02SHVrTF9lWjJQbzEwWlItU0F5bWtQTWh1MjZVc05ob25qU1ZudFNfb2paeTZhY1VXOFgzZ0hCbi1mSk9R0gHGAUFVX3lxTE5DUzFBOVVYcTdEUXBxTEpVZWhOWHprZFJkbmxUUmxaUUItdE5KdTJObHNjZ2lRa0dNUS1zOFNZRmlUZkVnYVdHSFpsNFlTbEdPeEFlS1JTUm9RRjNQbVl2WkxscDRXekVmdUQ3djhWanFQX01RSTAwMGFYX3lmdjBjd1dCeUhaNnhwb2dCdEVNTFF5bmlTekJyMHlfZk9vYzgxeWw0Z29MLXBQaHJfNHRuZHhBU1dta0Fjbk0tYkYwc25nQWRlZw?oc=5",
+     "source": "WRDW",
+     "published": "2026-11-30T23:56:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "bea20951629410aa"
+    }
+   ],
+   "first_seen": "2026-11-30T23:56:00+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-11-30T23:56:00+00:00",
+     "status": "Announced",
+     "headline_id": "bea20951629410aa"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": "2026-11-30T23:56:00+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
+   "hidden": false
   },
   {
    "id": "google-detroit-mi-2026",
@@ -32361,6 +32420,15 @@
      "published": "2026-10-29T17:05:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "38e188b9ecaf4778"
+    },
+    {
+     "id": "2252d82324cbd7ab",
+     "title": "Data center developer confirms its eyeing land south of Ann Arbor",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRTJNQ2tXWnNxNUlUVHBSTG9wYTFYTlZoS0ZqTkFjZ3NPR1VXTlM0QUFrTWVhNm9PXzF5LWwtaXloLVlqa2pSeE1vT1hyZk9CNC1GbWNLVkpxZDJYbEl4TEV4Y1NxU2hod1NzWlZqUWZidGs0RUlPdncwSkFZNjd1c2Q5YUFRbHd5UGVpbENwbF9Tc2lXaHhZOUh3b3ZPTHZSbXQ5YXpta2hEUTA?oc=5",
+     "source": "MLive.com",
+     "published": "2026-11-30T22:22:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "2252d82324cbd7ab"
     }
    ],
    "first_seen": "2025-06-29T07:00:00+00:00",
@@ -32396,7 +32464,7 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": 1.0,
-   "last_news": "2026-10-29T17:05:00+00:00",
+   "last_news": "2026-11-30T22:22:00+00:00",
    "sources_count": 1,
    "confidence": "medium",
    "hidden": false

@@ -39,8 +39,106 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-11",
- "count": 5723,
+ "count": 5730,
  "items": [
+  {
+   "id": "e2e637f13069ca91",
+   "title": "Data Centers Consume Less Water Per Acre Than Some Common Crops—Enverus",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRVB3OWhHLVhxYTNudmYzZ201cDNPQlBER3lsOVBtZzZyMHowUmRTUW45MFJYOEhNQ21kUUcyQWNKazZQZWRiUkxMQW5jdV9wZkxjWjRwN3VnWk9JUnBzYVZTY0kxaHU3QzFhcXYwbmhmYVRIZ3JBZnd0UXl3MmZUTjNmNDV1Y1JSS1M0MHhiOThrZnVKY0F4Tnp5Yw?oc=5",
+   "source": "Hart Energy",
+   "published": "2026-11-30T23:57:28+00:00",
+   "feed": "Google News: Data center power",
+   "category": "Environment",
+   "tags": [
+    "Environment"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "e2e637f13069ca91",
+   "cluster_title": "Data Centers Consume Less Water Per Acre Than Some Common Crops—Enverus"
+  },
+  {
+   "id": "bea20951629410aa",
+   "title": "Columbia County leaders to revisit data center rules as Google plans big announcement",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORVI2dFZUamROLTFjQTNwaUF0aEhrNDVLZE55UVA5eDBwMUVleXZXeV9YYm9YdG9vY2kzWEtYR0JZbE0yczJWbFZJZDFhdzJ4WE90NHNkR19udjEtUXZnaVY5elVBUlpWajJBdWM3Y3pmTjJKby02SHVrTF9lWjJQbzEwWlItU0F5bWtQTWh1MjZVc05ob25qU1ZudFNfb2paeTZhY1VXOFgzZ0hCbi1mSk9R0gHGAUFVX3lxTE5DUzFBOVVYcTdEUXBxTEpVZWhOWHprZFJkbmxUUmxaUUItdE5KdTJObHNjZ2lRa0dNUS1zOFNZRmlUZkVnYVdHSFpsNFlTbEdPeEFlS1JTUm9RRjNQbVl2WkxscDRXekVmdUQ3djhWanFQX01RSTAwMGFYX3lmdjBjd1dCeUhaNnhwb2dCdEVNTFF5bmlTekJyMHlfZk9vYzgxeWw0Z29MLXBQaHJfNHRuZHhBU1dta0Fjbk0tYkYwc25nQWRlZw?oc=5",
+   "source": "WRDW",
+   "published": "2026-11-30T23:56:00+00:00",
+   "feed": "Google News: Data center announced",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "AI Infrastructure",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Columbia County, Georgia, US",
+     "lat": 33.544,
+     "lon": -82.264,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
+   "county": "Columbia County, Georgia, US",
+   "location_precision": "county",
+   "companies": [
+    "Google"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "bea20951629410aa",
+   "cluster_title": "Columbia County leaders to revisit data center rules as Google plans big announcement"
+  },
+  {
+   "id": "e34ec2ce5476393b",
+   "title": "Texas wants to end data center tax breaks. Who gets to keep theirs? | ENOUGH",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZEJ6dTlDVkJ2Ukc3cXVta05GTVpsTUdwQlBuOWtJcVJWVlFQS2JiMmtqUlpQR1BOVHFHTV9pRlNod3ZVTThwSEhrSmRYSEd4cHQ3ekJrWGVGZjliUC1JX1JJMWpNUjlHYzdLOWxxVEFnU3c2MUk1Z0l2cXIwT0FEODlMR01QN0dHYmtkd2h5eFd6Mm0yNDZSOW1rb04yaEd6RGZjMHpwLTBuaHZSUWFFSFFwTnRBMzF0cnZFM2ZDZGw1SFk0eHc?oc=5",
+   "source": "Click2Houston",
+   "published": "2026-11-30T23:53:56+00:00",
+   "feed": "Google News: South and Texas",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "e34ec2ce5476393b",
+   "cluster_title": "Texas wants to end data center tax breaks. Who gets to keep theirs? | ENOUGH"
+  },
   {
    "id": "abeb84292e6e3a87",
    "title": "See how Meta's massive El Paso data center complex looks right now",
@@ -932,6 +1030,31 @@
    "cluster_title": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports"
   },
   {
+   "id": "3eff013f9291a1c6",
+   "title": "EYEING MORE: Chevron Eyes More Deals to Power US Data Centers",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZUpidFR4a2x3cWVINllXNFJRZzlnT1UzVUJBUnBEMXRjSnpoeUx0VkdQbHh3WXdpSWZIcjdEd3Fyb0ZVbzZSLXZUM3ZyTDlmWC1sdEN4YlBsT1JvMlZfMDZ5c0s5djFzVkxTMUJSUVBvd2x4cWxpeHV5dnJOMmtOeTYwZ1lzZw?oc=5",
+   "source": "EnergyNow.com",
+   "published": "2026-11-30T22:30:31+00:00",
+   "feed": "Google News: West",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Power / Utility"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "3eff013f9291a1c6",
+   "cluster_title": "EYEING MORE: Chevron Eyes More Deals to Power US Data Centers"
+  },
+  {
    "id": "0f149804e8a92cdd",
    "title": "'This is a quiet county': Callaway County group advocates against proposed data center",
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTDBlRXJyQkRGbHRFYzM1MkpTTlZBcGhScmQ5MlZFSVRsQWZIeWVSVWZYZVg2TXRnUTdNRXREdEt6MEIxTzdsVXd2MHYyS01SVktDWVlRUEJnOWpxSjRkTmhPQVNwX1dvSFJPMlRDWThlMGxSWG5CcnhHS2Z5Ti10VUNKOXJrZkFQZjhfa3paSE91WnZRQnEwWjlBVmlpM0w4V1JSUHdpVVVoYi1faWJZTS1EWHB4NV84aDFWRGV1MTl1RjVJZFdRS2U0MVhIOVlLejlrN3FNOGpVVTd3LXRXcDV0bXhaNDJoNHpRSkJSSjlrN2lWbENIYlBBcnE?oc=5",
@@ -1025,6 +1148,42 @@
    "suppliers": [],
    "cluster_id": "4574181d43c75ada",
    "cluster_title": "Petersburg Borough Assembly expected to take deciding vote on revised data center moratorium Monday"
+  },
+  {
+   "id": "2252d82324cbd7ab",
+   "title": "Data center developer confirms its eyeing land south of Ann Arbor",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRTJNQ2tXWnNxNUlUVHBSTG9wYTFYTlZoS0ZqTkFjZ3NPR1VXTlM0QUFrTWVhNm9PXzF5LWwtaXloLVlqa2pSeE1vT1hyZk9CNC1GbWNLVkpxZDJYbEl4TEV4Y1NxU2hod1NzWlZqUWZidGs0RUlPdncwSkFZNjd1c2Q5YUFRbHd5UGVpbENwbF9Tc2lXaHhZOUh3b3ZPTHZSbXQ5YXpta2hEUTA?oc=5",
+   "source": "MLive.com",
+   "published": "2026-11-30T22:22:00+00:00",
+   "feed": "Google News: Data center announced",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement"
+   ],
+   "locations": [
+    {
+     "name": "Ann Arbor, Michigan, US",
+     "lat": 42.2776,
+     "lon": -83.7409,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "Detroit"
+    }
+   ],
+   "states": [
+    "MI"
+   ],
+   "state": "MI",
+   "county": null,
+   "location_precision": "city",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "2252d82324cbd7ab",
+   "cluster_title": "Data center developer confirms its eyeing land south of Ann Arbor"
   },
   {
    "id": "dd49510fdfc78c82",
@@ -6906,6 +7065,35 @@
    "suppliers": [],
    "cluster_id": "0435f8ca0c9030f7",
    "cluster_title": "Opinion: Safety net cuts, data center impacts worsen the pov..."
+  },
+  {
+   "id": "f486506ddf4909fa",
+   "title": "IEC launches NIS 80 million power station overhaul near Nvidia’s planned data center",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FS0RIcUJUZXVtT1RkcGkxLU9mdDlCNzNuVFZFelFrZmdzcXZxYVJCVEVkQ0F0bTY1ZDA2d1RaQmluX2UteGJPUzlMamp6MFZaS3IyNHpfOE9fRGlzUFlNTS1FdlV0akY4bXJ4Ng?oc=5",
+   "source": "The Jerusalem Post",
+   "published": "2026-11-30T06:32:39+00:00",
+   "feed": "Google News: Data center power",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Deals / Investment",
+    "Power / Utility",
+    "AI Infrastructure"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [
+    "Nvidia"
+   ],
+   "cluster_id": "f486506ddf4909fa",
+   "cluster_title": "IEC launches NIS 80 million power station overhaul near Nvidia’s planned data center"
   },
   {
    "id": "a0b8f47349ff051b",
@@ -32887,6 +33075,42 @@
    "suppliers": [],
    "cluster_id": "b17084d677edb33b",
    "cluster_title": "Chowan commissioners approve one-year moratorium on data centers"
+  },
+  {
+   "id": "7216dfcc506d21c4",
+   "title": "Nonprofit group seeks to file new lawsuit against Joliet data center with 46 plaintiffs",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNYmVwZHBiQjdUbjZIMzlBUTVMWkxJdGFUMXBVXzJBTmowZmh5eVl2RzNrVGpXLUd1dGhOWndpbElLZGU5ZlVJYjVpUlpQempUaGlObEJZSFAzb29RTy1wU0pPbUo5OVNzY0V5RGo1NXpmamNpM184N2RLb21ZSWEtRnhYYTBJSF9uZlRaSUdNb3ZNSHlRVGlHNWtLSUVxeVFlTVRiYkhLZS1wMzBTbDhxaUtTMFR6UVN1LXJsQ2x1RnBhVU1NeFNibi1obWM1V0xaSWJPYUNPemE?oc=5",
+   "source": "Shaw Local",
+   "published": "2026-11-24T12:00:00+00:00",
+   "feed": "Google News: Midwest",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Joliet, Illinois, US",
+     "lat": 41.5252,
+     "lon": -88.0834,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "Chicago"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
+   "county": null,
+   "location_precision": "city",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "7216dfcc506d21c4",
+   "cluster_title": "Nonprofit group seeks to file new lawsuit against Joliet data center with 46 plaintiffs"
   },
   {
    "id": "19de40848202d89c",
