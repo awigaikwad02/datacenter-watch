@@ -39,8 +39,69 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 75,
+ "count": 79,
  "items": [
+  {
+   "id": "737c0ea414bd8bc9",
+   "title": "Gaon Cable Wins $40 Million US AI Data Center Cable Order",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5yckotZ294ZEVlM3czMHoyb1BvZTlwdDcwOV9OX0tHa3J6cWo5NmIxMmQteEdKLUI4ZHRjNzJtSjhDMGl4NnJDUk1WeGFNNXZOMF95dFo4VHROd0M3Unp1Y3JtV1drdHc?oc=5",
+   "source": "THE ELEC, Korea Electronics Industry Media",
+   "published": "2026-12-01T08:03:40+00:00",
+   "feed": "Google News: AI and hyperscale",
+   "category": "Deals / Investment",
+   "tags": [
+    "Deals / Investment",
+    "AI Infrastructure"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "investment_usd_b": 0.04,
+   "cluster_id": "737c0ea414bd8bc9",
+   "cluster_title": "Gaon Cable Wins $40 Million US AI Data Center Cable Order"
+  },
+  {
+   "id": "9407356a232d9c84",
+   "title": "Washington lawmakers seek to rein in data centers as public sentiment sours",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZ2doQ3lLX0JDbWd4aGtDaHh2SVNCLW9rNzhMMjlvcHlEcjBMd3JVV0hiQnBlYXl1b3BLa2h1SjdtM1F2ejBIQWZhd1MwdGFoWWN6TWpKX3hGTENGQjNuNjNoZ21QNm10bE53aXhPaGhXckhVb3VMRDQ5bnczdU1NQ2dmY2IwLWtjZVY3UmFUaThJNkhlUDVwOU5QNlZtQnpPckVkRlhydUtZQnRPckt3Mk9CNzU2cWda?oc=5",
+   "source": "Moscow-Pullman Daily News",
+   "published": "2026-12-01T08:03:32+00:00",
+   "feed": "Google News: West",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Washington, US",
+     "lat": 47.4,
+     "lon": -120.5,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WA"
+   ],
+   "state": "WA",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "ac33b09ed34fcda0",
+   "cluster_title": "Washington lawmakers seek to rein in data centers as public sentiment sours in state"
+  },
   {
    "id": "b9612ae6bb6b61eb",
    "title": "World's First Large Floating Data Center Project Planned in Texas by Korea's Shipbuilder Samsung",
@@ -75,6 +136,45 @@
    "suppliers": [],
    "cluster_id": "b9612ae6bb6b61eb",
    "cluster_title": "World's First Large Floating Data Center Project Planned in Texas by Korea's Shipbuilder Samsung"
+  },
+  {
+   "id": "56923a304032a3b5",
+   "title": "SpaceX Starbase AI Data Center in Texas to Use Bloom Energy Systems for 4.3GW Capacity",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMnhPMVhUejF4WHRvbWQwa3FIMHlhTzBmUHlWRzgzMXVMNlBjMHN6WHZvNnlyVjVVdUtSQWFFd2xLWWNYTnBRcDlYSE9ESGVxQlQxMEtpT01zQ2t6S3ZpNDFDWWo0WlFKVDdpOXBTekVTSGJVN0hNZVVrNmViRlpqZ3o3R0REMHViODJGTWFyVUFaRWtTM0FzemFYSEw1ZE5kVlNtR2FGM3pxbG4yNkxMWUxDQ1lkOGNVcVdlQ21TU3g3UQ?oc=5",
+   "source": "Construction Review",
+   "published": "2026-12-01T07:42:27+00:00",
+   "feed": "Google News: South and Texas",
+   "category": "Power / Utility",
+   "tags": [
+    "Power / Utility",
+    "AI Infrastructure"
+   ],
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [
+    "Bloom Energy"
+   ],
+   "capacity_mw": 4300,
+   "cluster_id": "f5dc6a13e1047776",
+   "cluster_title": "SpaceX to Use Bloom Energy Systems at Huge Texas Data Center"
   },
   {
    "id": "eb46d06cd9c35051",
@@ -2038,6 +2138,31 @@
    "id": "552fb385d2bf0c8f",
    "title": "Brewer Pauses Proposed Data Center Ordinance Changes",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ1NaVk9oZmdiQi01Y2llVXF4NkRTN0FjM2dBUGItVmRRRkNBZ3BGREIzbWJBaWdYa1QxWTUyMHp3c2VFMTNIX2daWE1pOEVqeWJXdXJPcHVLcUhvQ191MUtwS1pwWmZJeVVQR2lCQURJOTZCMk1kcS0wczRvLVY4Zm8zejFUejlBaEJzcdIBoAFBVV95cUxNYk9udmpvTS1ldnBXMlpzRzZacEwybFVmY3JOX25CTmFHaERfXzktRjRxVmdqem9sUDJBQnhlTWhTTnZzcVpST1VPeVNOUXRWeGxULU5jWFBlUzh6Rk1ZamFEYkFkWURfNFgwczNMc0NmUGE1S2ZhRXplT1JhRUJTcHJqRFNfVi1PaXVoT2tLWEMwek1uN0lOcEhqbUdWV29u?oc=5",
+   "source": "WABI",
+   "published": "2026-12-01T01:00:00+00:00",
+   "feed": "Google News: Data center announced",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "552fb385d2bf0c8f",
+   "cluster_title": "Brewer Pauses Proposed Data Center Ordinance Changes"
+  },
+  {
+   "id": "e501b59d307ca992",
+   "title": "Brewer delays proposed data center ordinance changes",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNamR0TTk0Qlc4bTc0bTRjc2YtRUZPeG1HcEpINGgtQkF2Yjg0M0FhRUwxbjhCc2wxSmp4OUZ6eDMxeVkzbW5yc0cycUdXYkdKZkh2V0c5a2hqc1lRYUY2b29HZ01LYXZBTV9Na2FPel9nclg4MmZ5TXFtUUVEYXM5V2FlblBaSW5RXy0wNdIBoAFBVV95cUxQejZBRldqSmpGa2d2dWZVWEJOdUcwdm9mYTZBM1ZVbjRrLVE5QkhPcVF3WDZ6Q3FnVGU3OXB6elJROTJVUVNIRmFaYll1X1ltS3VUNF9rOFFDS2w5U1pNdTFtWkJEUTRCb2gyR3p6TmstaWpvZ0NPWTN2eEhJcGV6UE9xT1Z4cmJZdXlvczBqaW1qcmJHUmE4eXBvSWlKWVpL?oc=5",
    "source": "WABI",
    "published": "2026-12-01T01:00:00+00:00",
    "feed": "Google News: Data center announced",

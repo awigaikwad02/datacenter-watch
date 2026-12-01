@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-01T07:58:57+00:00",
+ "updated": "2026-12-01T08:58:56+00:00",
  "count": 756,
  "visible": 633,
  "records": [
@@ -18684,18 +18684,18 @@
   },
   {
    "id": "google-putnam-county-wv-2026",
-   "name": "Google Putnam County data center",
+   "name": "Google West Virginia data center",
    "company": "Google",
    "companies": [
     "Google"
    ],
-   "location": "Putnam County, West Virginia, US",
+   "location": "West Virginia, US",
    "state": "WV",
-   "county": "Putnam County, West Virginia, US",
+   "county": null,
    "city": null,
-   "lat": 38.508,
-   "lon": -81.911,
-   "precision": "county",
+   "lat": 38.6,
+   "lon": -80.6,
+   "precision": "source",
    "curated": false,
    "verified": false,
    "notes": "",
@@ -18801,14 +18801,28 @@
      "date": "2026-01-22T08:00:00+00:00",
      "type": "Approval",
      "headline_id": "bec8606d4e90cf8e"
+    },
+    {
+     "date": "2026-12-01",
+     "type": "Moved to West Virginia",
+     "headline_id": "fe4f2e39572da484",
+     "from": "Putnam County, West Virginia, US"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": null,
    "last_news": "2026-11-30T21:08:05+00:00",
    "sources_count": 8,
-   "confidence": "high",
-   "hidden": false
+   "confidence": "low",
+   "hidden": false,
+   "location_events": [
+    {
+     "date": "2026-12-01",
+     "type": "Moved to West Virginia",
+     "headline_id": "fe4f2e39572da484",
+     "from": "Putnam County, West Virginia, US"
+    }
+   ]
   },
   {
    "id": "google-roanoke-county-va-2026",
