@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:57:20+00:00",
+ "updated": "2026-12-01T05:58:55+00:00",
  "_readme": {
   "about": "The months available in the archive, for the Newsroom's 'Include archive' switch.",
   "written_by": "scripts/fetch_news.py (write_archive_index)",
@@ -12,20 +12,20 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "total": 27150,
+ "total": 27159,
  "earliest": "2019-11-18T08:00:00+00:00",
- "latest": "2026-12-01T04:50:00+00:00",
+ "latest": "2026-12-01T05:49:24+00:00",
  "months": [
   {
    "month": "2026-12",
-   "count": 50,
+   "count": 58,
    "file": "data/archive/2026-12.json",
    "earliest": "2026-12-01T00:00:00+00:00",
-   "latest": "2026-12-01T04:50:00+00:00"
+   "latest": "2026-12-01T05:49:24+00:00"
   },
   {
    "month": "2026-11",
-   "count": 5753,
+   "count": 5754,
    "file": "data/archive/2026-11.json",
    "earliest": "2026-11-01T00:09:00+00:00",
    "latest": "2026-11-30T23:57:28+00:00"
