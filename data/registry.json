@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-02T16:09:51+00:00",
- "count": 760,
- "visible": 637,
+ "updated": "2026-12-02T17:09:50+00:00",
+ "count": 761,
+ "visible": 638,
  "records": [
   {
    "id": "amazon-georgia",
@@ -5971,6 +5971,15 @@
      "published": "2026-11-01T12:30:52+00:00",
      "stage_signal": "Under construction",
      "cluster_id": "386acecb6285f62c"
+    },
+    {
+     "id": "9b990fb3e1e204af",
+     "title": "DEP Approves 280 Gas-Fired and 3 Diesel Generators at Falls Township Amazon Data Center Campus",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMU4tcEdPVHVpMlZvV3lSNVVFMHdlOWhFN0RiU3R4cTVFSXpEZnZ3M09Pd3dNclJKZ1gtQVJTOEtwcG5HbDBQcmVhOV9RcUJwZ01WSVJVMVlWX24xSXBabDBtNFNaQlpGaGdZTW1tM2NkYllyTTNqVE1pVWdZRUJvNGo0a2xVUGt1cm9kTElWdXU4dnhBSTNYdTJiUDBQYk5uWk5lZURvT1hvYktxOEtYSzV2VGhoelVGblZGMzFxWlN2dDlEa3ZsQnJKRGZiUQ?oc=5",
+     "source": "Bucks County Beacon",
+     "published": "2026-12-02T16:25:16+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "9b990fb3e1e204af"
     }
    ],
    "first_seen": "2025-06-10T07:00:00+00:00",
@@ -6009,12 +6018,17 @@
      "date": "2026-09-30T07:00:00+00:00",
      "type": "Approval",
      "headline_id": "0aedd8ef75c2fd4d"
+    },
+    {
+     "date": "2026-12-02T16:25:16+00:00",
+     "type": "Approval",
+     "headline_id": "9b990fb3e1e204af"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": 20.0,
-   "last_news": "2026-11-01T12:30:52+00:00",
-   "sources_count": 9,
+   "last_news": "2026-12-02T16:25:16+00:00",
+   "sources_count": 10,
    "confidence": "high",
    "hidden": false
   },
@@ -15538,6 +15552,15 @@
      "published": "2026-11-30T23:56:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "bea20951629410aa"
+    },
+    {
+     "id": "6bf54d9bd967cf61",
+     "title": "Google announces new investments in Columbia County, tied to $17B data center",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzR2bDB0bFBDb01uazRaaU1nU1NSR0ZEUmFvWGdmZm03MHduN28xVDYyM050cW5Kb0l6SzYtWUFnSHdCOXp2dkJYd3dmcnNha3ZzcUR0WDEwQWM0T3E2RkhYYlo5MnlPb3lETEhyNU43YzZ6dW13VHFlQzJST1hpOFBOd2pGUkc0WmZLeFMyY3QyX1Jab1U3Vm5lYjhFTkt5TkJ0aQ?oc=5",
+     "source": "WRDW",
+     "published": "2026-12-02T16:52:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "6bf54d9bd967cf61"
     }
    ],
    "first_seen": "2026-11-30T23:56:00+00:00",
@@ -15556,8 +15579,8 @@
    ],
    "events": [],
    "capacity_mw": null,
-   "investment_usd_b": null,
-   "last_news": "2026-11-30T23:56:00+00:00",
+   "investment_usd_b": 17.0,
+   "last_news": "2026-12-02T16:52:00+00:00",
    "sources_count": 1,
    "confidence": "medium",
    "hidden": false
@@ -15834,6 +15857,67 @@
      "from": "Detroit, Michigan, US"
     }
    ]
+  },
+  {
+   "id": "google-ga-unnamed",
+   "name": "Google, Georgia (site not yet named)",
+   "company": "Google",
+   "companies": [
+    "Google"
+   ],
+   "location": "Georgia, US",
+   "state": "GA",
+   "county": null,
+   "city": null,
+   "lat": 32.7,
+   "lon": -83.4,
+   "precision": "state",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "umbrella": true,
+   "umbrella_company": "Google",
+   "news": [
+    {
+     "id": "e5ab2605ee8cdbe9",
+     "title": "Google Announces Georgia Data Center Campus and Energy Funding",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTWZZeWdDWmQ1R0N0WW12YUIwOGFEdHZaTUJPMzV6MmxNa1hBSG1oV3ZnODNINVFqXzdieU9kMkh6aDZMUU1zNFE2dDZTU0Y1MkhsMmw0WmY2cDRZSUpJZC1udFVwV250VFk2dXNHTXczUlRsd0c4dFdveDNqNTZ1SWM0QTBXOGltX25paw?oc=5",
+     "source": "Unite.AI",
+     "published": "2026-12-02T16:20:06+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e4511830e8a81d7c"
+    },
+    {
+     "id": "438dcff2ad3e3604",
+     "title": "Google Plans $17 Billion Investment in New Georgia Data Center",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXp6RGdoT2RmU3BoLVhHMnliMEkyYmR6RjZRSkZQQTQ4bjFfNTViQ3dYdGxRNUhPOXZPOW5GVWxlajR3bnl0Y0QyQnZBaXhPZ0JRa2NvTElScF84OEk4UHdBR3hkS3pSeWMyMk91V0dDakVBY25Zb2Zfd1FCeGpCeHBURHVtU1NYYXNRZ083M21nckk1MEZKVnVtMlpIOXd6Uklxb3pfcjZmamJxZXRUNVd3?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-02T16:40:29+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e4511830e8a81d7c"
+    }
+   ],
+   "first_seen": "2026-12-02T16:20:06+00:00",
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "name_hints": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-02T16:20:06+00:00",
+     "status": "Announced",
+     "headline_id": "e5ab2605ee8cdbe9"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": 17.0,
+   "last_news": "2026-12-02T16:40:29+00:00",
+   "sources_count": 2,
+   "confidence": "low",
+   "hidden": false
   },
   {
    "id": "google-goochland-county-va-2026",
