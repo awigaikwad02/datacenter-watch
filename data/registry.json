@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-02T00:03:34+00:00",
+ "updated": "2026-12-02T01:03:34+00:00",
  "count": 759,
  "visible": 636,
  "records": [
@@ -24506,6 +24506,15 @@
      "published": "2026-11-26T11:54:05+00:00",
      "stage_signal": "Announced",
      "cluster_id": "71029a87773b1070"
+    },
+    {
+     "id": "fe932755e753e72b",
+     "title": "Cheyenne Light’s reported deal would connect three planned Microsoft data centers in Wyoming",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU0NNa21vU1ZfSVlDZHNjY3Rla2NwSWdKZFlBZjhVVnplZ0pWOWtDeVU0XzFNMno0ZGFIYkZnaS1ZNDhmdXFqWktjOFBiUHZ3b0VUYkFrMVp4akpKOVBJdi01M2c5ZlhaeE5zY2NGcFp0Qkp4bzFSS2RvVEN3SEFWWHkwUEFLcGJaVk10N0lqbUYzcW5JQks0NUFaa0hQQ2NGRzVsZWJmQlNmMjVkR2pLTERCNk5FLWll?oc=5",
+     "source": "NeoTeo",
+     "published": "2026-11-28T18:41:59+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "71029a87773b1070"
     }
    ],
    "first_seen": "2025-05-15T07:00:00+00:00",
@@ -24537,8 +24546,8 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-11-26T11:54:05+00:00",
-   "sources_count": 2,
+   "last_news": "2026-11-28T18:41:59+00:00",
+   "sources_count": 3,
    "confidence": "high",
    "hidden": false,
    "investors": [],
@@ -38800,6 +38809,24 @@
      "published": "2026-11-27T17:42:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "7e4ff6d7eae59fe0"
+    },
+    {
+     "id": "f4eeca21e061f154",
+     "title": "Cochise County supervisors send letter to AG over SpaceX data center proposal",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdFlGRGRTdzA5Y0pyVlpyY2d0YWlFejJ5Ymp3RzFiaGxwd0I4NTFqeVMxNlM5QjVVcUtnQkw5Q1RDNU1Tc2x2WTBSTXYybFlBNGNhd1dEWVZtSEVNRDlIY0RsN3VqY2luZlFiTm5ZSk5LeTlxTWVzZTI0SXZIZ2kwaFE1NHVKSENvc2pHbTc1eFFLc3NzUkJXS0Ixb0VabWJlYU1OS2g0cHpQRXM4TzZGSGpHUVE5cTR0aE0wYThnbFZ5cGdqOFhhaG5tbkhYVDYzekhtaUdMUm9sNG5MVmh5RlRjVQ?oc=5",
+     "source": "KGUN 9",
+     "published": "2026-12-01T22:51:18+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "f4eeca21e061f154"
+    },
+    {
+     "id": "bed0d56ca641e391",
+     "title": "Cochise County rejects AG Mayes' request to delay SpaceX data center vote",
+     "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOall1SXdnYTlPbVFrMWE2NjFLeFZqcUREYTFmeVkwaUZlMGh5OUpHU3R0QUhjdXFvQkNiaS0zekpQVVlic0VoSkdGM0hpQXk2R2MyUU9iSVFFN19GclFrdkhNal94bGx5RTFWNjM1R01hdk8wMEluR19reWF6aEFUc3ItRlM3TWZ5ZTE0MldqNHVtdUpGSnkwVjYxLXdVUVRDRU4xaU5Xb1ItZ2Jzc1J1cWJEQjRYbGpiVFF1WDZaRjg1dkFzbVREVVZqVUh0ZW5rTnVUTDJyN3lMVHpsVEhRcWt5ZGcwM2EzMGNHNU5VWkplWGRN?oc=5",
+     "source": "KVOA",
+     "published": "2026-12-01T23:07:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "7e4ff6d7eae59fe0"
     }
    ],
    "first_seen": "2026-11-03T01:08:00+00:00",
@@ -38811,18 +38838,29 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "status": "Announced",
+   "status": "Cancelled / Blocked",
    "status_history": [
     {
      "date": "2026-11-03T01:08:00+00:00",
      "status": "Announced",
      "headline_id": "02437603f82a0dc8"
+    },
+    {
+     "date": "2026-12-01T23:07:00+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "bed0d56ca641e391"
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-01T23:07:00+00:00",
+     "type": "Cancelled",
+     "headline_id": "bed0d56ca641e391"
+    }
+   ],
    "capacity_mw": 6000,
    "investment_usd_b": 50.0,
-   "last_news": "2026-11-27T17:42:00+00:00",
+   "last_news": "2026-12-01T23:07:00+00:00",
    "sources_count": 13,
    "confidence": "medium",
    "hidden": false
