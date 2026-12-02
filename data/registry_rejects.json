@@ -8,7 +8,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "count": 688,
+ "count": 687,
  "items": [
   {
    "id": "2012a794e52562ef",
@@ -17,6 +17,45 @@
    "source": "News 9",
    "published": "2026-12-02T20:02:32+00:00",
    "state": "OK",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "state",
+   "reason": "no operator, and only a state"
+  },
+  {
+   "id": "c07b7e6376a51df7",
+   "title": "Denton City Council approves data center moratorium, additional limitations",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNzJ3QlhyeEI2YVFLblR2VTdZdlhSQ1FMb0VKbUlzbzVENGZZTXMzb24tLVRtd3o2SHRVVTItaThKVVo3V0h0U1hWdk9jU3VsRk9lRHR5azRLNkZXQjNrTFJBXzNlMWJJUDVuTk5BQ3N3dnEwcDdGdlVCYm5jNnFzNHN0LW7SAYwBQVVfeXFMUE5PRFZoZjRBXzBxd21OcGE4eUR2Y2pRMklyUnNCNEI0T2RmS0lDQmNxVGx3QjNLWGtLNXZqYVBvQ0UtQTlQZjB5c3VPWFhVTUJTNnEwWjFfMlhlclRFZnAzMVZNN2xmNlljNWQxVVppSEZ4M0lPYWdBTXpyelNlUjU3SU1qRzZtazJxckM?oc=5",
+   "source": "NBC 5 Dallas-Fort Worth",
+   "published": "2026-12-02T19:55:57+00:00",
+   "state": "TX",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "city",
+   "reason": "no operator, code name or figure"
+  },
+  {
+   "id": "014bb36cbea847aa",
+   "title": "First-ever data center proposed on US public land tests oversight rules near Las Vegas, Nevada",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNDRqY0YyVWZfNHg0QmFEYk4xMVQ3V2NWanpVMkpmelRVWHhtbThtQUV0OUNpZ2FBVWxvTjZkcUdqYlhfb3FuNm9Ic2FlbHVyT2RXblIyWENvYmxnc2RWZFpuWW5SbWtNMkFrUUNqelFEZkR4bkFNc3d5a3J6RVE0X0pXT05KQkNVLXAxRm1BeURCVVdWc0J2bHhlbWs5b0hyU2lteTd4U2JPaTNJajVKaEc1ZEJ0amR5NTVhbXJDM3FsOUxhS0llZ3pRU04?oc=5",
+   "source": "KTNV Las Vegas",
+   "published": "2026-12-02T19:28:54+00:00",
+   "state": "NV",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "state",
+   "reason": "no operator, and only a state"
+  },
+  {
+   "id": "28712f3908be79c9",
+   "title": "Vistra, Diamondback to build $2.3 billion data center in West Texas",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVWRrSm1UcEZhc2ZIWDg3X2lDMWdUY3huSjVXVlpZVWx1NlV6UXVNd0dmNnhLSWdZbC13NWVYbVpnYndjdFJ5TTNTOVoyb1hwS21jYWhMU0tWYmw0aEVvRUhKRVRyZTA0VEduaEl3cDVPUU8zV0pfVk1aRWx6cjVuYkktb211bzFnTV9QNV90VG9tX0lZa0tqSWt0YkdFUzRrbGc?oc=5",
+   "source": "Dallas News",
+   "published": "2026-12-02T19:21:18+00:00",
+   "state": "TX",
    "companies": [],
    "builders": [],
    "suppliers": [],
@@ -35,19 +74,6 @@
    "suppliers": [],
    "precision": "city",
    "reason": "no operator, code name or figure"
-  },
-  {
-   "id": "28712f3908be79c9",
-   "title": "Vistra, Diamondback to build $2.3 billion data center in West Texas",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVWRrSm1UcEZhc2ZIWDg3X2lDMWdUY3huSjVXVlpZVWx1NlV6UXVNd0dmNnhLSWdZbC13NWVYbVpnYndjdFJ5TTNTOVoyb1hwS21jYWhMU0tWYmw0aEVvRUhKRVRyZTA0VEduaEl3cDVPUU8zV0pfVk1aRWx6cjVuYkktb211bzFnTV9QNV90VG9tX0lZa0tqSWt0YkdFUzRrbGc?oc=5",
-   "source": "Dallas News",
-   "published": "2026-12-02T19:10:36+00:00",
-   "state": "TX",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "state",
-   "reason": "no operator, and only a state"
   },
   {
    "id": "a7d753cfd183013c",
@@ -82,19 +108,6 @@
    "source": "Reuters",
    "published": "2026-12-02T16:46:55+00:00",
    "state": "TX",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "state",
-   "reason": "no operator, and only a state"
-  },
-  {
-   "id": "014bb36cbea847aa",
-   "title": "First-ever data center proposed on US public land tests oversight rules near Las Vegas, Nevada",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNDRqY0YyVWZfNHg0QmFEYk4xMVQ3V2NWanpVMkpmelRVWHhtbThtQUV0OUNpZ2FBVWxvTjZkcUdqYlhfb3FuNm9Ic2FlbHVyT2RXblIyWENvYmxnc2RWZFpuWW5SbWtNMkFrUUNqelFEZkR4bkFNc3d5a3J6RVE0X0pXT05KQkNVLXAxRm1BeURCVVdWc0J2bHhlbWs5b0hyU2lteTd4U2JPaTNJajVKaEc1ZEJ0amR5NTVhbXJDM3FsOUxhS0llZ3pRU04?oc=5",
-   "source": "KTNV Las Vegas",
-   "published": "2026-12-02T16:38:58+00:00",
-   "state": "NV",
    "companies": [],
    "builders": [],
    "suppliers": [],
@@ -232,19 +245,6 @@
    "reason": "no operator, and only a state"
   },
   {
-   "id": "ea80220d429e69b8",
-   "title": "Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement for a Data Center Campus in West Texas",
-   "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxORlFWYVVreF9ndU01OFM1RDh1enpzQWNXR05vS2pKcnZJVFQ2SEhFcTFoRzlmOW51b3pYVHk0MWJoU2M4eUFlMkcwa2R0SWp6dE5acnZxTVdELXlEUmxFVENMc2lBcnlGZXdocHRoVl9pcmxJT1MwaVJya3hiYlNyYzlSZFI4a0JNUHUyWFN4OGkwc0ZSUEYtUlBRWUk2aUVqc3IxOHg5Y2xCUzk0VzBvcTA4R2lfbHJtNzFnSENxaWJuWGZwcENKeVFqaW1WdDY0eWw5dGdNVEJ0eUhPZzEySGtOSTNGQ1BoTTNIcUNWd0tqVHk2SWRMZ2haMnBoOFZSek1US2FVeEZkN21VaXJES1BhT0lhVTNJVVpYR2xVckxyOUJMOGU0?oc=5",
-   "source": "Vistra Corp. Investor Relations",
-   "published": "2026-12-02T12:10:50+00:00",
-   "state": "TX",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "state",
-   "reason": "no operator, and only a state"
-  },
-  {
    "id": "8056b72f395f84e5",
    "title": "Public forum tonight on regulation of proposed Wright County data center",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTHZvY3VscXhsRkpwaHo4SEZwSV80WlBpbHVQbjhmb040SDBaU2ZuUHlTdDdod2REblB0dGdjVDU2TDRTSTVuSkkxNU1fbzNJcVlzUEV2X04tLXQ2R05qX0dWOW1OVDFvUWp3U3FCLVZhdVE3SjhqaE5MTzZROWlpMGNYdjdVejFzU3FHb1FHOVdmNjZ3Q3VVLTZSby1QdDVnbndrb2F1ZU5BZEZLQ3d3?oc=5",
@@ -256,6 +256,19 @@
    "suppliers": [],
    "precision": "county",
    "reason": "no operator, code name or figure"
+  },
+  {
+   "id": "ea80220d429e69b8",
+   "title": "Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement for a Data Center Campus in West Texas",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOS0xzV1JhbndmR2NBMnBnbk5lWHdMaHFJR0c0MmxMSGpHVS1aT096cEJGTlozc1hZcnp3YldzbDFXZkR2cWsxalVva0VhMkZsSDBCMFlHYnNrekFPM2hXWFlzRnNRS0JabklOMGM1Xzd6UWJ3MWxMYnptMFFSUlJkSHFQTTBIT0FOVTFla3hIbHlDcmJZS1gzOENYaGlfUTNCRnMwUnY3VDJBang1QjNqVVp1aUxUeGN1QkFjbkN6T0E2TnludzBJWHlDQnktTVBmeHBRTDJvWWpFYS0zNUkwSWx5dllqcURYenR5WUhvVzl1X2Z0YjdndlZMb2lTY3prdXdQU2Qydm1OTVhRRE1Ga0ptSjZ5Z29VbGVXaHQ3VHZSMmJEZ2ljc0hTN1ZSOE5uSlllVUx3?oc=5",
+   "source": "PR Newswire",
+   "published": "2026-12-02T12:00:00+00:00",
+   "state": "TX",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "state",
+   "reason": "no operator, and only a state"
   },
   {
    "id": "c36ca495d0a8293a",
@@ -817,6 +830,19 @@
    "reason": "no operator, and only a state"
   },
   {
+   "id": "f118464b691013c8",
+   "title": "Greenville County councilman proposes one-year data center moratorium",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOTBfcWpUTkRFN2I2dXJic1hQTHQ4OFZzR1cwMnZ6SERJaVhOMTc3WWZMLUtXMnV4UEljNGxTZ1dhWHk4TUFReF9NMm95ZDJEWWFzV3R1c0ZpSXJqcnItdzdlXzlQN3ZHT0dFcGFndHc3TEMyalpYalpQVTBNZnVaQld3NE1uTHhfT0hmLVNsaHZ3SUk2YldnLUg1VjBwTXVXMzUtcXV4aTdaeW5YaGRmRmRGYUw?oc=5",
+   "source": "South Carolina Lawyers Weekly",
+   "published": "2026-12-01T14:33:48+00:00",
+   "state": "SC",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "county",
+   "reason": "no operator, code name or figure"
+  },
+  {
    "id": "29f55531b00da9f1",
    "title": "‘Better ways’: Clark County teachers union pushes data center plan to wary crowd",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdHdnNm9ONVNmaE9ZMHZUVzlhLVNmWWs2UC1GTWUtelQydEJSTGpFMW5fbjZDdXlXdXh3TnpEMHZpeGlKcEVhUUJHbFBnQVRicEZRQ19PdHBMcDdUWElTcm5WZUtFb2NzV3l2TzEyQmYxQm9OOHd5SHIxNWdLYUlsM1ktRURtNXF3ZHIxZWpqd2ZraC14ZHVWUGZvamJaX09SbDZiYlYwZVRvWkZaSmFQMWtvenVIZEpwd1VpVjR3a2VxNXViempFZS1hcm0?oc=5",
@@ -882,6 +908,19 @@
    "reason": "no operator, and only a state"
   },
   {
+   "id": "2341805a4c634ddd",
+   "title": "Sweetwater County opens public comment on proposed data center regulations",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONS1pcURqNVB4aHZCYjBNYmkwSUtLb192R2Y0ZUN1dTI2emViUXNWeEhFazhCSWpMUzhaVXhTd3lkU2ttcEduemNPZVRBMjJrMVhGc21EZndHRkg4RU1qZWlBNGViUGtlLW5idnpydDI4S3lHUHloUzViSlhNYWFMamppd0JRREVhdEpTR3dyVEVVX3RDcHQ1RE1jcTBtZlM3dFRobjZ4UUhpM01IOFBGT05RRVR6VTZHSlFVdUl0b1VTN1hFc24yLUxGVHdWcmFycDE0MWI3eFVjQkVCMXl4MUhiLW1oanFfUGVoazRGdlBJODF6bVZkMXVTVHM1SmVENl9iRQ?oc=5",
+   "source": "WyomingNews.com",
+   "published": "2026-12-01T12:00:00+00:00",
+   "state": "WY",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "county",
+   "reason": "no operator, code name or figure"
+  },
+  {
    "id": "4e439f91fb10c20f",
    "title": "Callaway County Commission approves tax incentives for proposed data center",
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUzE1VXlTZzd3dy11Y1NYR3MwNHQtSHBNMlhXZ3c0YXQ5N3BlbXJoZHZ3a0JBcEJ2ZFU0QmpNQ2xEWi1takFtczFqLVoyOFY0bHp1bkhtZHhmWlFHU0RYUVdTT05HSFhDelJnTUJXQ0FNaFVFNjA3UkxPLU1CRHRlZ2xQcWVHa3Z6dnYxemZjZnptVk1na1hsMjNERXVLWjYzbm81Zm5JNi1zR05oa0tMamZtQkxCeHp5b1dFWV9yNjhLc1I5blFZLXpJckQ2blQwdXNldVRlbUowQ1VVNWMtZnI5bHZMRURpTktBVk1WRWotdw?oc=5",
@@ -932,19 +971,6 @@
    "suppliers": [],
    "precision": "state",
    "reason": "no operator, and only a state"
-  },
-  {
-   "id": "f118464b691013c8",
-   "title": "Greenville County councilman proposes one-year data center moratorium",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSklzNHpuVElpVHFoWGlUaUgxYkRjZW1CTXY3U3l0YzV2M1pNUXVnMmtWaVhQci12MWRIVnpYNzNSZ284TjhxUEZFZ1lTaExhcktsa1VTandpeXp6Z3F4ZTJEMW1NRmdvamYzdmRpS0plSDNIczBtb2ZCdkxhTzU3amhzY1ZvbFdPNTZLbDRhbmlTZk82cUV4c2Rib3I5R0h4V0RseHYxbU5SYUNHM1M0Zk5nVWQwT3g0T1NMLU5CRkFmOVhOOFRJcl9Fem02eURpQjY1NUxHUy1Jdw?oc=5",
-   "source": "Greenville Online",
-   "published": "2026-12-01T10:07:00+00:00",
-   "state": "SC",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "county",
-   "reason": "no operator, code name or figure"
   },
   {
    "id": "381b536479a38712",
@@ -1010,19 +1036,6 @@
    "suppliers": [],
    "precision": "city",
    "reason": "no operator, code name or figure"
-  },
-  {
-   "id": "9a32c292ca77b862",
-   "title": "Republican delegate proposes putting data center revenue toward electricity bill credits",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT18tcGh4c3NNSTQ3V196OGJWejRtT0ZVWHlDZWJVOEgxRnR5ZWFlTXh5OElRdVQyVFdGREdKQzR2RVF3SDhyZUVkZ3BsbVJ2N2lEZ0hzNVYxMW5Tcy1sNk9xeHJhc3d1M0RKQk5DWk1QLXR0WXN6MkZxdVNZd2Jwd1N0YWg5RW5ZVk9LN3FQMWtGTk5yaGo4Sk1XYTR1b1pscGhtdzZzQWprSkNibEhJb3h5NGN4UXdaMXpFWElnbVBNUGtVSE83TUxpT1FOd9IB0wFBVV95cUxQMVNWbXFpZzBmQ0RENmpQTmpJbG1OQ0g3QU0xUU5YTzl4MGk5VTd5bjUzTXVsWFdpMU1RTXZYUU85OUtFRkRvS0tsWm5aY1pIYklFS2pkbldFQjNKUHhEN19vdXVDT2haa21VUkJ0QUtOczl4S2VXUll6WkkwWUhsR1BaZktOWlVkeWRkYXpXNDlGbWZ4d3dKa0Y2c0d5ZHN5Vm1pbWVSaHNOWFM1dU9XZUVkczdwMVlyY1VGTnR1TGxpbDluZjd5NjlhNjRrQ0h1cWNz?oc=5",
-   "source": "WJHL",
-   "published": "2026-12-01T03:47:19+00:00",
-   "state": "TN",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "source",
-   "reason": "no operator, and only a state"
   },
   {
    "id": "b4e1a9d098dc3b43",
@@ -1181,6 +1194,19 @@
    "reason": "no operator, and only a state"
   },
   {
+   "id": "9a32c292ca77b862",
+   "title": "Republican Delegate proposes putting data center revenue toward electricity bill credits",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdzJ4WmFuZVJjSHhTaWNWTGFBV21EcDg3ZWtZdGF4dFFINDVFRTlIUjRRbFpHTnc5T0REMGdTNE04S2c3N2FQbzM4ZXhEZnl5aWxqNXFwU3ZEOFlHZGRsNzhZLUxxUVVTMzhjdGVYM3Vlb2NtNUhaWXVwZkVtWDh1TmVyWC1MMXNCZmF5UGs4b3NBVzNVdloyUTNYRWVxTExscmZlcU5Fc29sMnBkdUtqd19wRnlaUdIBuwFBVV95cUxQU21TZW5fVnhSUmhtTzcwSWNrY1UxaVE3d0hHZG1Gc2Y5Y2pHTlRIWl9DUkJWV3ozZjdUTlBzVWw1UXlsX0JlS0xEd1A4WTNJOTY4N1NDQmxnazFqdldSeXMxM3Z2VHlHdGZoUkZSVGN4T1hXT1ljLUJ2OFZMN0wwUE1rdEhqaVBqdXRUSHFKMlp6R1BEcFpOM3F6U05EUlk2SktORzQ0TUw3OWpxQllmVmhzMTRVdXJxWnB3?oc=5",
+   "source": "WRIC ABC 8News",
+   "published": "2026-11-30T22:27:09+00:00",
+   "state": "VA",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "source",
+   "reason": "no operator, and only a state"
+  },
+  {
    "id": "fd4ef9ec8574350b",
    "title": "Gov. Ferguson proposes ending data center tax break, tougher regulations in Washington",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMXp0bjYwM0RtdW9yOE5jUDFlWXpOQ19UWHJ1M1FacGU2Z0Z1aUxaM3M4RUJ6M0ZlTTBoMmthMG5WdjJxNHFxTlMwUTdHOTl4UGJpS0l6SkI2OWpzdTZIQ1hGSjJoZjcwOUxfSDF0Y3RxV21TV0NCN2NBYmFoRFROQ2hhU1pSc3NDdTlrSWtYMlFhSk9oclU1VUxQdGNVQzRTM244S3RJSFFCWFRpTzRIMXQtbU03ZElSa2J1YWdQY3c4NVNDWEZYOFB3Q04xS2VvY0kxb3NBQUtPUdIB7gFBVV95cUxPb0xuNTA2N1g0ZHZIekZhcnEyUGR4eEhvZGJDUUhsejBKcWg3Z29CX2FwODVEMGgtUXRMRWJRWV8wSmtMcTVXdURqWm5TVjRtWUt2aXZSQXFQWEVORWFtRHpPeWRMcUc3N1VJbzNOUGFBb1hVa3FyaFVJUWtXMEdmcEk0UkJsR3d0SXhDQmMzaktyeDBtMWFlY0xVUHJyWDF0MElPcXlqcVJhdHBrcGc2NDAyUnJJQ3I3ZXNGVkVRMEs3YnNPZGliUU9jMDBEd1NIckRlUGg5TjBFZTZjUGpqTXpQeGlyZ2VDMjJoYU9R?oc=5",
@@ -1274,8 +1300,8 @@
   {
    "id": "be6363602a50bc13",
    "title": "Colorado greenhouse, data center project to submit development plans in December",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPREJxaVV5SWx0QXEzYy1heEJidW9ZWl9xc1ZNd1YtRGxVQ2t4STNFT2llcDU0M3VreHZxWkdDZEJZUzJEV3dpNzFsYk44X203bWxJUmIxTlVvc29COWgtS3JraDRVYTF5eTFXT204WXY3Nk1Db1JGV2YtSlpJU0wzT0Q1aERxanlDdmRsS1RiYmZwdl92V3lsN092MVp6NTZfam1UYTBBczZVbFB2TFBqWkcxMWtHMzZfaGdZ?oc=5",
-   "source": "Produce Grower -",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVjV3TUNjeTdlQzFJY2ZoSE0tX2ZQNmZIYzc1YU9GNE1zYkVocDJTNWRQMGZ5alNURlhXQ205YjNUbkhPb3YycGEzZGJfRmpWcFo3Z3ZVOUlBY0J3UjFPdHczX05sRFdzMzVYc3k3Zk1MdXNYVU1rMnFuMDFrNEN6dHEzUnA2ZEZCdmxrYTY1ZTMzTHI1anE2dWUtdW5IS214cEN1RlBmS3NqdkhkSGlUS29BRVhSRk1nSTNn?oc=5",
+   "source": "Greenhouse Management",
    "published": "2026-11-30T18:27:00+00:00",
    "state": "CO",
    "companies": [],
@@ -1607,19 +1633,6 @@
    "builders": [],
    "suppliers": [],
    "precision": "city",
-   "reason": "no operator, code name or figure"
-  },
-  {
-   "id": "2341805a4c634ddd",
-   "title": "Sweetwater County opens public comment on proposed data center regulations",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPR0EtRFdYczYxd2xSanhva29rR1pyS3lKR2U2cTFGY2VMekJaTFRvem1NcTdCc2pjTG5KaFVsTlE5TUREeUxzWFRkT25TWjJyQUI4UWxzdlh3SGl5QWRubDcySFNWcnYtTmdOb1VjMjhJRThGbmd2bzhvUnhrR3BTQnVoc09MUXBQeXFxamJnbllXbFlhcGVPYm1JUkNuU1dFMFY2Z0dISVR1Q1lJbW5uaU53MHg0cUtEVmdpWmV6Y0lsbW0zUDdUTXNna0lpSkhIdTVOTnBPbHNTZmJYaWd6cTZmVG5SWkRocnVHOXBSa3N3MmNkWWVwb2plVW8?oc=5",
-   "source": "WyomingNews.com",
-   "published": "2026-11-27T20:47:00+00:00",
-   "state": "WY",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "county",
    "reason": "no operator, code name or figure"
   },
   {
@@ -4467,19 +4480,6 @@
    "reason": "no operator, and only a state"
   },
   {
-   "id": "b7af80ec1a396162",
-   "title": "Rezoning measure for proposed data center sent back to committee: Greenville County Council notes",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZG9LWnU5Y042VW9QTXo4ajlJbjV1ZV93azIyMDJOYzhhcFJyQno4SFZOZDd2S0Z3SkdFUklYcTMyU0pWeTE1OGp6TURMNFU0MDBCaHJLQUc3cG9xc1ZpZjYtRHExb2FUU19qZ1owXzBrZEtqMXhZRmRBZUpVckJzbEpXTFEtZFl1MTN4bUVNUlFUeUtrWjJTb0VSd0hMdXhZanVLV2tlUW5ZdTNwc1VBdi10bDVGNWR5QXJOQkEya0NUZkc4TGFtWTU0X2s?oc=5",
-   "source": "Greenville Journal",
-   "published": "2026-11-18T19:52:19+00:00",
-   "state": "SC",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "county",
-   "reason": "no operator, code name or figure"
-  },
-  {
    "id": "18b809ab0293f2c3",
    "title": "Loudon County Is the Data Center Capital of the World. Now It's Paused Building New Ones.",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQmdDWk1CV1ZyU2VMY1FDb09vaFA1S3hKdTd3SWd6TUg0bkc1VU9EbHFYQ0ozaXNqYURrc2JWeVl4MzZ3djBDb0Z6N3NjdUR6RUF4cW1tQl9zUk5HakJ2TzhFUm1NU2VqRnluMVRYS0ttcVY3NW5RRm5LRWdPaHRKRDZLZ1hlQXgwcDZXVDJvOG9XTXRUQ0ZTcldYY0gzS0FyVTFzUzAyQzU3ZEpyUkZpeW1LUVpPWlh1?oc=5",
@@ -4504,6 +4504,19 @@
    "suppliers": [],
    "precision": "source",
    "reason": "no operator, and only a state"
+  },
+  {
+   "id": "b7af80ec1a396162",
+   "title": "Rezoning measure for proposed data center sent back to committee: Greenville County Council Notes",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZG9LWnU5Y042VW9QTXo4ajlJbjV1ZV93azIyMDJOYzhhcFJyQno4SFZOZDd2S0Z3SkdFUklYcTMyU0pWeTE1OGp6TURMNFU0MDBCaHJLQUc3cG9xc1ZpZjYtRHExb2FUU19qZ1owXzBrZEtqMXhZRmRBZUpVckJzbEpXTFEtZFl1MTN4bUVNUlFUeUtrWjJTb0VSd0hMdXhZanVLV2tlUW5ZdTNwc1VBdi10bDVGNWR5QXJOQkEya0NUZkc4TGFtWTU0X2s?oc=5",
+   "source": "Greenville Journal",
+   "published": "2026-11-18T18:51:39+00:00",
+   "state": "SC",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "county",
+   "reason": "no operator, code name or figure"
   },
   {
    "id": "35918b71ab2151b3",
@@ -8939,32 +8952,6 @@
    "suppliers": [],
    "precision": "city",
    "reason": "no operator, code name or figure"
-  },
-  {
-   "id": "f0339e36131ddfc8",
-   "title": "Northampton data center moratorium: Planning Board, council committee unanimously back yearlong pause",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU0Raa0FSdGs0X05ncGpWZWh4MFVOdHF5a3JWbmlWUHgtOUJndi03THR3T0pzMHJVRnNjbGlTODQ3NmloTEZkWmFLaWRvZWV4akM4WUZsQ2hBX3Ffak1HWDB0NVFfNGVZZ3MzSll6SkZROXNQM0Jjb1NkQXFOWnItZDBWSUphV055UGh1Y1lBNVQ0ZU1XVmtxNFZKRVpZclgzNWtHSm9jZ2cyMUxWREhiWF9qcXJQS1VGeVdUeS1RSHVoUlBOeDlvUUNMTGk4MjQ?oc=5",
-   "source": "Daily Hampshire Gazette",
-   "published": "2026-11-02T20:36:45+00:00",
-   "state": "MA",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "city",
-   "reason": "a public body or residents weighing a restriction"
-  },
-  {
-   "id": "36f1e2e440b3d8bd",
-   "title": "City of Madison sets meeting schedule for data center plan",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbXQwdm5iUlhPaGhPYm1fVmRIN01SNGZCWGtEMmwwdUgzUy1CNFdnMXBYc2o0OVlmekExb3RJdXliY0xybWJGdmRaVTFxR2RKTEluT0xFdDdpYTJIa25USXJPOHBNQkJ0Y2pmMW42XzJ3SkRYb0pmV0tuYzMyaVppTUkyQmJPVGNs?oc=5",
-   "source": "In Business Madison",
-   "published": "2026-11-02T20:20:11+00:00",
-   "state": "WI",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "source",
-   "reason": "no operator, and only a state"
   }
  ]
 }
