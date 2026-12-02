@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-02T19:09:51+00:00",
- "count": 762,
- "visible": 639,
+ "updated": "2026-12-02T20:09:52+00:00",
+ "count": 763,
+ "visible": 640,
  "records": [
   {
    "id": "amazon-georgia",
@@ -36669,6 +36669,54 @@
    ]
   },
   {
+   "id": "site-campbell-county-wy-2026",
+   "name": "Campbell County data center ($13M, proposed 2026)",
+   "company": "",
+   "companies": [],
+   "location": "Campbell County, Wyoming, US",
+   "state": "WY",
+   "county": "Campbell County, Wyoming, US",
+   "city": null,
+   "lat": 44.246,
+   "lon": -105.549,
+   "precision": "county",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "2671beb2ed4345c0",
+     "title": "Campbell County Picks $13M Peabody Data Center Bid Over Higher $15M Offer",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ21xV05UOUszNTVUR0s4VXJ1SDBoRFY3Tl9LTVQ3Z3Jva1lNUTVUSERNZkJMY1lFXzdZMFpJaExYT3J3eVg5cTJ1NldIVXZnaU51dnlxeU9KX25xd0JqQTdNbVpOUHJjNV80TDY5cEFxWUh5VHlGbUVFVjRJRzl3U3ptZEo5UktkQTlHb1h5d1dHNE5sYlBwVU1qV1d4RWpJcTNDVWt1YlFvRlZtdGtxeWdR?oc=5",
+     "source": "Cowboy State Daily",
+     "published": "2026-12-02T19:51:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "2671beb2ed4345c0"
+    }
+   ],
+   "first_seen": "2026-12-02T19:51:00+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-02T19:51:00+00:00",
+     "status": "Announced",
+     "headline_id": "2671beb2ed4345c0"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": 0.013,
+   "last_news": "2026-12-02T19:51:00+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
+   "hidden": false
+  },
+  {
    "id": "site-carroll-county-ky-2026",
    "name": "Carroll County data center ($4B, operational 2026)",
    "company": "",
@@ -53681,6 +53729,24 @@
    "notes": "",
    "news": [
     {
+     "id": "19c9b266344a29ae",
+     "title": "Data center proposal moves forward in Osawatomie, Kansas, despite neighbor pushback",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQjJYdFd5TkVKM0tjRUJrekc2UlJ5cjB6WEd5dHhRazhONGFkQnlyaFV3bFVyVVFtTXI5NXhQTGxENnFGTGwyc05jM0JwVEtuQll3T0luSU5SNXNmel9CbTJTWkJsaS1SM19vN0RCWHVCM3lwbG9TdlRudGpfY3RwLV92WG9WdlVHektfazRaUFJ4ZDI3bkplZDRXSlhOVkJxNHZGNG9yX3poOG1JMklrVjh5Ymt5ak8yQjlzcHplemVHX3BYNlVmQUYxNTNhWXlOdllySmxwVQ?oc=5",
+     "source": "KSHB 41 Kansas City",
+     "published": "2026-12-01T03:40:38+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "19c9b266344a29ae"
+    },
+    {
+     "id": "5018736bdbafb824",
+     "title": "Osawatomie residents continue to speak out against hyperscale data center as proposal moves forward",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPM2w2REZnUnZ6TEJKTlVsZ2pleVFSdndZYUNUdEY5TE5TN242cm5zVkY4dVBHbTJTeEthdXlJN3hYWC1Vc1I1dWVyYWR1ZWdZMWlnaGVZVUlqTXVHd3FhdmVSOWRaTUFBbDByWG5MbWZqNUpYNWJSWjVmQy1jVUlGS1Bja3IwMHhjcGxIdDhkS1RyV0hNcnB0X0ptWEYwT1U5S0FoekVYZmJaQ09HSVZON0FoQU1zZnNhMXJzY0pOQl9Uc0Y5NGVWWVlpV0RiRXpwdjlIWV9tcjdybGRmcE4zZTBYaUFrSFlWM2VidHg0clJhclZEdEE?oc=5",
+     "source": "KSHB 41 Kansas City",
+     "published": "2026-12-02T06:28:34+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "19c9b266344a29ae"
+    },
+    {
      "id": "d06502cae9ab211a",
      "title": "Proposed $12B data center in Osawatomie wins planner approval, grows bigger",
      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV3NZRWxzZWc3SkNPLXFIRHZBejU5RE80MlB5QllZQ3pzcmtZV3ItLTJtUzk3YkREcS1GejY3Zy0zR0lkWldTeXFveE9tejdTVlA4UlZreS15ZmdON2diS19mUDlXVVFSbzk0S2FlMlV5MGUzaVlqX3F1MllYUV9RN2xKc1FqTnlpdVd1cEp5d1lTZ25NNWJRUzZNLUFQcmFYZ1EwSGZFOHhtdw?oc=5",
@@ -53690,7 +53756,7 @@
      "cluster_id": "d06502cae9ab211a"
     }
    ],
-   "first_seen": "2026-12-02T18:51:00+00:00",
+   "first_seen": "2026-12-01T03:40:38+00:00",
    "name_hints": [],
    "utilities": [],
    "investors": [],
@@ -53699,9 +53765,9 @@
    "status": "Announced",
    "status_history": [
     {
-     "date": "2026-12-02T18:51:00+00:00",
+     "date": "2026-12-01T03:40:38+00:00",
      "status": "Announced",
-     "headline_id": "d06502cae9ab211a"
+     "headline_id": "19c9b266344a29ae"
     }
    ],
    "events": [
@@ -53714,7 +53780,7 @@
    "capacity_mw": null,
    "investment_usd_b": 12.0,
    "last_news": "2026-12-02T18:51:00+00:00",
-   "sources_count": 1,
+   "sources_count": 2,
    "confidence": "medium",
    "hidden": false
   },
