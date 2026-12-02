@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-02T21:09:51+00:00",
+ "updated": "2026-12-02T22:11:28+00:00",
  "count": 763,
  "visible": 640,
  "records": [
@@ -12036,6 +12036,15 @@
      "published": "2026-10-30T22:44:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "266778ad553cc76d"
+    },
+    {
+     "id": "36de935b584c0272",
+     "title": "DC Blox pulls request for $113M in tax breaks for Irvington data center campus",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUmFjOVlvQnhXRGdnQWF0Vm80aFM1TkR2WlktOU5ScElxTU5UMDc5WlVFSmZ5U2U1Ymw0bVplUW1SSUpvNGt3blNLM2hHbEdLWS1TX0k3X1dUQ3l5RWU1ZGZCZ1JyYTNiT3N4bjhMMHo3X0xpMnZsek80SmtFdHBXUnAyck9aeHlC?oc=5",
+     "source": "Mirror Indy",
+     "published": "2026-12-02T20:55:02+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "36de935b584c0272"
     }
    ],
    "first_seen": "2026-07-15T07:00:00+00:00",
@@ -12044,12 +12053,17 @@
    "builders": [],
    "suppliers": [],
    "name_hints": [],
-   "status": "Announced",
+   "status": "Cancelled / Blocked",
    "status_history": [
     {
      "date": "2026-07-15T07:00:00+00:00",
      "status": "Announced",
      "headline_id": "160e5cf1a47f3b9d"
+    },
+    {
+     "date": "2026-12-02T20:55:02+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "36de935b584c0272"
     }
    ],
    "events": [
@@ -12057,11 +12071,16 @@
      "date": "2026-07-15T07:00:00+00:00",
      "type": "Approval",
      "headline_id": "160e5cf1a47f3b9d"
+    },
+    {
+     "date": "2026-12-02T20:55:02+00:00",
+     "type": "Cancelled",
+     "headline_id": "36de935b584c0272"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-10-30T22:44:00+00:00",
+   "last_news": "2026-12-02T20:55:02+00:00",
    "sources_count": 2,
    "confidence": "low",
    "hidden": false
