@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-02T05:05:11+00:00",
- "count": 759,
- "visible": 636,
+ "updated": "2026-12-02T06:05:12+00:00",
+ "count": 760,
+ "visible": 637,
  "records": [
   {
    "id": "amazon-georgia",
@@ -24373,6 +24373,56 @@
    "capacity_mw": null,
    "investment_usd_b": null,
    "last_news": "2026-03-24T07:00:00+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
+   "hidden": false
+  },
+  {
+   "id": "microsoft-aurora-co-2026",
+   "name": "Microsoft Aurora data center",
+   "company": "Microsoft",
+   "companies": [
+    "Microsoft"
+   ],
+   "location": "Aurora, Colorado, US",
+   "state": "CO",
+   "county": null,
+   "city": "Aurora, Colorado, US",
+   "lat": 39.7294,
+   "lon": -104.8319,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "6ca1c3e5e526bba4",
+     "title": "Microsoft data center proposed in Aurora – FOX31 Denver",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1mMmw1Slg3ZV9yVmU5MTlHRldfWmhZSVZnajlBWWNHYUVtazRybXU0ZDgtT0lSdElCSkhlSnROVzlLWVNCWThZemIxX2xzNjRDT2FNendaSDdaNm5hUkhLR2VTUFhwamtWUmRVTU9wY1pOOHhfZ19ZcEV4TVVRQQ?oc=5",
+     "source": "KDVR",
+     "published": "2026-12-02T04:20:36+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "ee22069113d44d12"
+    }
+   ],
+   "first_seen": "2026-12-02T04:20:36+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-02T04:20:36+00:00",
+     "status": "Announced",
+     "headline_id": "6ca1c3e5e526bba4"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": "2026-12-02T04:20:36+00:00",
    "sources_count": 1,
    "confidence": "medium",
    "hidden": false
