@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-01T23:03:34+00:00",
- "count": 758,
- "visible": 635,
+ "updated": "2026-12-02T00:03:34+00:00",
+ "count": 759,
+ "visible": 636,
  "records": [
   {
    "id": "amazon-georgia",
@@ -48178,6 +48178,54 @@
    "builders": [],
    "suppliers": [],
    "name_hints": []
+  },
+  {
+   "id": "site-labette-county-ks-2026",
+   "name": "Labette County data center ($30M, proposed 2026)",
+   "company": "",
+   "companies": [],
+   "location": "Labette County, Kansas, US",
+   "state": "KS",
+   "county": "Labette County, Kansas, US",
+   "city": null,
+   "lat": 37.191,
+   "lon": -95.298,
+   "precision": "county",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "9422f9de1a3d17a0",
+     "title": "Labette County data center proposal could generate $30 million in annual taxes",
+     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQRnoyOVE2eWl6bHNQU0ZNRlc0TEhrWXBTb3FLc0xNd2cxOHpHdWozXzR2SHN1eFkyWHNKZUZQclRaVHFSNUFZWXdiOWh5LTNMNms1NjZveFhfMHRxMTZ0OTV5bVdNQ2hiczdTX1NuQURCQVZDc19Ra19RaE5GdjhjRUd1dDd4cjhHcWlzSzNHdGgwXzRXNGo1T2x4NTNjZUtXNFhNWVBEQ3JDYS1xWHZYdFJLWUwxVzZrd0xvVS1oNUJaUW9zZ29uQ1hPR1NfcWY4X2NXWmtqdHFjUjlSUk9aRThvM0p0SXpSckROZVgxZDlLM3U2Um56SERmU3Fkd2N1Ync?oc=5",
+     "source": "KOAM News Now",
+     "published": "2026-12-01T22:07:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "9422f9de1a3d17a0"
+    }
+   ],
+   "first_seen": "2026-12-01T22:07:00+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-01T22:07:00+00:00",
+     "status": "Announced",
+     "headline_id": "9422f9de1a3d17a0"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": 0.03,
+   "last_news": "2026-12-01T22:07:00+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
+   "hidden": false
   },
   {
    "id": "site-lake-county-in-2025",
