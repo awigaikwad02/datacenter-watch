@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-02T03:05:10+00:00",
+ "updated": "2026-12-02T04:05:11+00:00",
  "count": 759,
  "visible": 636,
  "records": [
@@ -37866,6 +37866,15 @@
      "published": "2026-11-18T16:28:29+00:00",
      "stage_signal": "Under construction",
      "cluster_id": "814abfd43f7bcec2"
+    },
+    {
+     "id": "66ddd086a6ba4ff6",
+     "title": "Clarksville voters approve $55 billion in bonds for data center",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRkNWdkg1T29vdGsxM2FCOGdmMC1ubWRDYVVOeWhra1REcE5CU3BadHpnbVNwRVhJTVFwcERIemhWT2FpYU4ydUUySW5nTEdZUEZLWVJWcUwyeWJwM3lTNVZpbGFMUzAyMExmQXZZT3N3ZWxUSmVsaTBkSGU1ZlktdFp4N2ROQnREVm1wQ2NpVk00MFNwVzVBZERObw?oc=5",
+     "source": "The Arkansas Democrat-Gazette",
+     "published": "2026-12-02T03:12:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "55265f97179aadef"
     }
    ],
    "first_seen": "2026-07-30T07:00:00+00:00",
@@ -37892,11 +37901,16 @@
      "date": "2026-07-30T07:00:00+00:00",
      "type": "Approval",
      "headline_id": "d2e386ea4000ff6e"
+    },
+    {
+     "date": "2026-12-02T03:12:00+00:00",
+     "type": "Approval",
+     "headline_id": "66ddd086a6ba4ff6"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": 55.0,
-   "last_news": "2026-11-18T16:28:29+00:00",
+   "last_news": "2026-12-02T03:12:00+00:00",
    "sources_count": 2,
    "confidence": "medium",
    "hidden": false
