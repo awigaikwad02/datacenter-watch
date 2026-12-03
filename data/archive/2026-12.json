@@ -39,8 +39,80 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 816,
+ "count": 820,
  "items": [
+  {
+   "id": "0059fdc57bdf8f1b",
+   "title": "Data center tax breaks siphoned millions from WA budget, report says",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ0ZpVWNMbXhjdndROURYM2EydHN2bmI3bDI4S2J1Mk5QbG9XTFlxMWVHRWhxQkplVDRzZWxZTmR3Mjl2WjRCbDZzVlRMaExTbWNYanRsYm5xZWFfNS1ZYTdRY3BTTXRLU2RVT1ZZMFoyXzFnOENIc1dISVMyemxNd2t0cVZZRm9RZDlpTzdTc1JlQjVpdkQzMkNpUUx1eTFnbUhYRmdMa3JlTTVYaEMzTkdZM3MxWmthUU1j?oc=5",
+   "source": "The Seattle Times",
+   "published": "2026-12-03T14:00:00+00:00",
+   "feed": "Google News: Data center construction",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits",
+    "Analysis / Opinion"
+   ],
+   "locations": [
+    {
+     "name": "Washington, US",
+     "lat": 47.4,
+     "lon": -120.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WA"
+   ],
+   "state": "WA",
+   "county": null,
+   "location_precision": "source",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "0059fdc57bdf8f1b",
+   "cluster_title": "Data center tax breaks siphoned millions from WA budget, report says"
+  },
+  {
+   "id": "5dfaf526f61cd625",
+   "title": "Texas’ New Grid Bill for Data Centers Ends Before the Wires Are Paid Off",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSVhWaTJZNWgzWnlTVkV6cG4tanBzUXlEVG9RcjQwUkJyX0c0Z0tIM0NZdUdSaVJneHFVS1NiWVcxX0wxc0RSOVRKSEFrSFVUZ3lzLWVhQ2JReWZmZnl3UXczeXNLVUtueVpGdTU4UGVmZ0tKcVJiWVJVWUNPLUI0TGV1dGd1LVd2Znc?oc=5",
+   "source": "The Texas Dispatch",
+   "published": "2026-12-03T13:33:48+00:00",
+   "feed": "Google News: Data center power",
+   "category": "Power / Utility",
+   "tags": [
+    "Power / Utility",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "5dfaf526f61cd625",
+   "cluster_title": "Texas’ New Grid Bill for Data Centers Ends Before the Wires Are Paid Off"
+  },
   {
    "id": "23f3304567962ed4",
    "title": "Multimillion-dollar advertising campaign touts Port Washington data center project",
@@ -150,6 +222,46 @@
    "suppliers": [],
    "cluster_id": "4a60c3f54ee046fa",
    "cluster_title": "Could a data center still be built next to Nashville Zoo? Appeals head to hearing"
+  },
+  {
+   "id": "83d532d9513ddf65",
+   "title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRWFwcGtaQ0tncEZhSEw4MERoVDVoLWtoQ2VkY1pEbnhYd1ptbXhPbXROX3VCVXZqUHAwUks0RjhvQi1LM3QxX1YyQ2NmSmR5VjJDZkZrYnVYaktlQVZIaUZHNjdZbW00d3k5SnpEaEVjY0J3VUJpRHBhYzFRNlRiRF9NMWkxTWlmbzN0YTM1Z21tOEdKdU5FMWhqWUVucGVibXBqdWRxRHhjSmJnQVpVakRrbDdiV2g2ajUzNEVHRHhFYUs0WGt3NFQ2Vlo0ZTZieC12RzNVa1FlMWFNY1lKc3puUi16SzBBdnc?oc=5",
+   "source": "Data Center Dynamics",
+   "published": "2026-12-03T12:29:58+00:00",
+   "feed": "Google News: South and Texas",
+   "category": "Power / Utility",
+   "tags": [
+    "Power / Utility",
+    "AI Infrastructure",
+    "Analysis / Opinion"
+   ],
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
+   "county": null,
+   "location_precision": "state",
+   "companies": [
+    "OpenAI"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "capacity_mw": 300,
+   "cluster_id": "83d532d9513ddf65",
+   "cluster_title": "OpenAI in talks with SB Energy for 300MW Jalapeño chip deployment at ‘Freebird’ data center in Texas - report"
   },
   {
    "id": "42ebf616037ec7ba",
@@ -1416,6 +1528,31 @@
    "suppliers": [],
    "cluster_id": "73d64adf39a8c654",
    "cluster_title": "Niles residents hear potential data center zoning updates"
+  },
+  {
+   "id": "a879ad07ac7a4934",
+   "title": "Majority Oppose Local Data Centers, Survey Finds",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd19TYkxHc3R6eHg0TGNXS2pDVXNZbUwxekRCMjV5SDc4enlmUXp5M1M5OWR2UjJpQ1dzSnR6dkd5Z2hBVVc4N2ExQXJRa0t2ek1IT085TEpITWxDQnRfUDFfZE5xb0xiUDJwNkEwUEJFN01wQkEzVFAxa1Bmc2hyWE1vX2lNRXJCZTZj?oc=5",
+   "source": "Wisevoter",
+   "published": "2026-12-03T06:10:08+00:00",
+   "feed": "Google News: Mid-Atlantic and Southeast",
+   "category": "Community",
+   "tags": [
+    "Community",
+    "Analysis / Opinion"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "a879ad07ac7a4934",
+   "cluster_title": "Majority Oppose Local Data Centers, Survey Finds"
   },
   {
    "id": "71e2af3c52adf400",
