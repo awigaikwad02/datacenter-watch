@@ -58,8 +58,8 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-03T06:13:03+00:00",
- "count": 764,
+ "updated": "2026-12-03T07:13:03+00:00",
+ "count": 765,
  "visible": 640,
  "records": [
   {
@@ -64141,6 +64141,41 @@
    "notes": "",
    "umbrella": true,
    "umbrella_company": "xAI",
+   "news": [],
+   "first_seen": "2026-01-08T08:00:00+00:00",
+   "utilities": [],
+   "status": "Announced",
+   "status_history": [],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": null,
+   "sources_count": 0,
+   "confidence": "low",
+   "hidden": true,
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "name_hints": [],
+   "merged_into": "xai-southaven-ms-2026"
+  },
+  {
+   "id": "xai-southaven-ms-2026",
+   "name": "xAI Southaven data center",
+   "company": "xAI",
+   "companies": [
+    "xAI"
+   ],
+   "location": "Southaven, Mississippi, US",
+   "state": "MS",
+   "county": null,
+   "city": "Southaven, Mississippi, US",
+   "lat": 34.99,
+   "lon": -90.01,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
    "news": [
     {
      "id": "40faa84ec9b19bfc",
@@ -64204,10 +64239,23 @@
      "published": "2026-11-03T10:01:56+00:00",
      "stage_signal": "Expansion",
      "cluster_id": "f53483d49d43da43"
+    },
+    {
+     "id": "4b2737c9bc0d6670",
+     "title": "xAI plans massive 64-foot wall around Southaven data center to reduce noise, visibility",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOc2J1czBLdGIzRnh2UGY0b29NQUd0WmpUU2FST2Y3VmkxTUNhR3VyLU1hVGtCRjkwcHVDRVdSUGRuczlBQmFocEQ4d0pmeklQMnFNblBRWHNpbkVvamt2dDB5a2Q1a1hCcm5hUnJ6YlFkbllfR0NNb3R2Y2hVWTE1RlpZd2w0WUNiRjMyX0MtQU80QURGdzZiTW9UMXNTNDdxWGZmbzZfZmRRdXV5bWNLVU1aMlY3REkxemJ5c2hNWHctZ29jQUJZaXNIOG13UHB3c2VPbVNXMVd0ZXF6UW5FVWZ4RGpQNHctYzRsTHBhMG1ELVpRd29qZjVsRVJySk0?oc=5",
+     "source": "FOX13 Memphis",
+     "published": "2026-12-03T03:15:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "4b2737c9bc0d6670"
     }
    ],
    "first_seen": "2026-01-08T08:00:00+00:00",
+   "name_hints": [],
    "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
    "status": "Under construction",
    "status_history": [
     {
@@ -64240,14 +64288,10 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": 20.0,
-   "last_news": "2026-11-03T10:01:56+00:00",
-   "sources_count": 6,
-   "confidence": "low",
-   "hidden": false,
-   "investors": [],
-   "builders": [],
-   "suppliers": [],
-   "name_hints": []
+   "last_news": "2026-12-03T03:15:00+00:00",
+   "sources_count": 7,
+   "confidence": "high",
+   "hidden": false
   },
   {
    "id": "xai-tn-unnamed",
