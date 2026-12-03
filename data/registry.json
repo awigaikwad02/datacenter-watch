@@ -58,8 +58,8 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-03T01:11:31+00:00",
- "count": 763,
+ "updated": "2026-12-03T02:11:29+00:00",
+ "count": 764,
  "visible": 640,
  "records": [
   {
@@ -14973,6 +14973,110 @@
    ]
   },
   {
+   "id": "google-augusta-ga-2026",
+   "name": "Google Augusta data center",
+   "company": "Google",
+   "companies": [
+    "Google"
+   ],
+   "location": "Augusta, Georgia, US",
+   "state": "GA",
+   "county": null,
+   "city": "Augusta, Georgia, US",
+   "lat": 33.471,
+   "lon": -81.9748,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "e5ab2605ee8cdbe9",
+     "title": "Google Announces Georgia Data Center Campus and Energy Funding",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTWZZeWdDWmQ1R0N0WW12YUIwOGFEdHZaTUJPMzV6MmxNa1hBSG1oV3ZnODNINVFqXzdieU9kMkh6aDZMUU1zNFE2dDZTU0Y1MkhsMmw0WmY2cDRZSUpJZC1udFVwV250VFk2dXNHTXczUlRsd0c4dFdveDNqNTZ1SWM0QTBXOGltX25paw?oc=5",
+     "source": "Unite.AI",
+     "published": "2026-12-02T16:20:06+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e4511830e8a81d7c"
+    },
+    {
+     "id": "438dcff2ad3e3604",
+     "title": "Google Plans $17 Billion Investment in New Georgia Data Center",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXp6RGdoT2RmU3BoLVhHMnliMEkyYmR6RjZRSkZQQTQ4bjFfNTViQ3dYdGxRNUhPOXZPOW5GVWxlajR3bnl0Y0QyQnZBaXhPZ0JRa2NvTElScF84OEk4UHdBR3hkS3pSeWMyMk91V0dDakVBY25Zb2Zfd1FCeGpCeHBURHVtU1NYYXNRZ083M21nckk1MEZKVnVtMlpIOXd6Uklxb3pfcjZmamJxZXRUNVd3?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-02T16:40:29+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e4511830e8a81d7c"
+    },
+    {
+     "id": "dd2ce4ce42d051e5",
+     "title": "Google’s $17B data center: 450 jobs, tax relief plan, power bill pledge",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzR2bDB0bFBDb01uazRaaU1nU1NSR0ZEUmFvWGdmZm03MHduN28xVDYyM050cW5Kb0l6SzYtWUFnSHdCOXp2dkJYd3dmcnNha3ZzcUR0WDEwQWM0T3E2RkhYYlo5MnlPb3lETEhyNU43YzZ6dW13VHFlQzJST1hpOFBOd2pGUkc0WmZLeFMyY3QyX1Jab1U3Vm5lYjhFTkt5TkJ0adIBuAFBVV95cUxPTFJDbkljUXdPeFctbFhRdjZTdDhYWW1MY0xVQ0dsdVIwYjNXTzdZMTk3WkJYRVR6dHdEdno4ZkRZak5WWW52THc3NGZfQlJyWm0xRTEtc2xqTEt1Sjc1MzZTeTJhQW9jeEZLRGxwemdxZV9UenRYd0pWcWdXcy0yWG9GbTNjcnBLc3hBT1ZIblkxTDRiYXNLQnVNMFM3NTZvRVhuR1VPQVlDbkI4LUFGdFVQdjhudkx6?oc=5",
+     "source": "WRDW",
+     "published": "2026-12-02T16:52:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "dd2ce4ce42d051e5"
+    },
+    {
+     "id": "eb6c35b837f8ffe3",
+     "title": "Google announces $17B data center investment in US state of Georgia",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2xETkxqbXU1dnFrdEw4b1JvMjRHWmZQUjZIQTIycUt6VkVTNW8wYk9NYWVmTDF1ZVNhT0puUnFuSXNISTg2V2h0Mk5PbV9ORGxnZWtGeFctV1lCOURjdElhS3N4N1dJS2Uyd0ZPWnpPbklaZFFkYUkyMU1IdEVXUi1jZkZBMWNoOHBGaWRRd3NhVWVxOFpWaHVKWnNTMktiM1FwNVZoRlAwUG8?oc=5",
+     "source": "Anadolu Ajansı",
+     "published": "2026-12-02T18:49:16+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e5ab2605ee8cdbe9"
+    },
+    {
+     "id": "51efe7782d882150",
+     "title": "Google announced a $17 billion data center campus near Augusta, Georgia",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zak5xdWFLM1QtTlZoclQ3MGp2blBiMTV1dUVKaktaQl94SndabGRRQ0J5VzRPemctcU9pVTMyZUM3bUtGX0pPMnNoOUpfRjhKeFllbTZ3SDNvUzBNTnpOb18xLUhZZVZGcU5J?oc=5",
+     "source": "Quartz",
+     "published": "2026-12-02T20:11:23+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e5ab2605ee8cdbe9"
+    },
+    {
+     "id": "88cc1fffe921a6c5",
+     "title": "Google’s data center plan near Augusta isn’t just big. It’s $17B.",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZGtOWUZCbGs1MTNzRjdtMFhFaWRiaW8tdnNxdXUzakM5Yy1ZeUh2anppdkNCaEZ3YXgyLWJOTVc5YVdTSHEyZWxxODkzanVLVXBRcEwwTGxUSlVQNGtxMnVWcFRjZWVZMTZFUXBhV3lrdlBxcDdKRjIzUXZmamdjczJLZU51SWtiNEt3Q3NOd0Q?oc=5",
+     "source": "The Atlanta Journal-Constitution",
+     "published": "2026-12-02T23:40:37+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "a0d57b9a71347644"
+    },
+    {
+     "id": "49618d31f9b60368",
+     "title": "Google plans $17 billion Georgia data center, promises jobs and energy aid",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDltb05KSHpOdmd6d1NjN2xmMTlEbHBVbXRENjE5Z29ZcWJNZVdxRmstZmpGZVY4cXdlSVJxUDlQaUNHVUtUbG5xaFhmaHVfal9RREt3aFB6XzVtaTdpRXlNeVNWSEFZZXdRQjBIeWJ6cDBidjRvVXg3cC1nSmhodjIzUy1CUGZtQ3p0aVlTcmdPT0M0VGxocFpSckktWi1scnY1cXpBRGs?oc=5",
+     "source": "The American Bazaar",
+     "published": "2026-12-03T00:02:32+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e5ab2605ee8cdbe9"
+    }
+   ],
+   "first_seen": "2026-12-02T16:20:06+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-02T16:20:06+00:00",
+     "status": "Announced",
+     "headline_id": "e5ab2605ee8cdbe9"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": 17.0,
+   "last_news": "2026-12-03T00:02:32+00:00",
+   "sources_count": 7,
+   "confidence": "high",
+   "hidden": false
+  },
+  {
    "id": "google-austin-tx-2026",
    "name": "Google Texas data center",
    "company": "Google",
@@ -15905,62 +16009,7 @@
    "notes": "",
    "umbrella": true,
    "umbrella_company": "Google",
-   "news": [
-    {
-     "id": "e5ab2605ee8cdbe9",
-     "title": "Google Announces Georgia Data Center Campus and Energy Funding",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTWZZeWdDWmQ1R0N0WW12YUIwOGFEdHZaTUJPMzV6MmxNa1hBSG1oV3ZnODNINVFqXzdieU9kMkh6aDZMUU1zNFE2dDZTU0Y1MkhsMmw0WmY2cDRZSUpJZC1udFVwV250VFk2dXNHTXczUlRsd0c4dFdveDNqNTZ1SWM0QTBXOGltX25paw?oc=5",
-     "source": "Unite.AI",
-     "published": "2026-12-02T16:20:06+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "e4511830e8a81d7c"
-    },
-    {
-     "id": "438dcff2ad3e3604",
-     "title": "Google Plans $17 Billion Investment in New Georgia Data Center",
-     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXp6RGdoT2RmU3BoLVhHMnliMEkyYmR6RjZRSkZQQTQ4bjFfNTViQ3dYdGxRNUhPOXZPOW5GVWxlajR3bnl0Y0QyQnZBaXhPZ0JRa2NvTElScF84OEk4UHdBR3hkS3pSeWMyMk91V0dDakVBY25Zb2Zfd1FCeGpCeHBURHVtU1NYYXNRZ083M21nckk1MEZKVnVtMlpIOXd6Uklxb3pfcjZmamJxZXRUNVd3?oc=5",
-     "source": "Bloomberg.com",
-     "published": "2026-12-02T16:40:29+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "e4511830e8a81d7c"
-    },
-    {
-     "id": "dd2ce4ce42d051e5",
-     "title": "Google’s $17B data center: 450 jobs, tax relief plan, power bill pledge",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUzR2bDB0bFBDb01uazRaaU1nU1NSR0ZEUmFvWGdmZm03MHduN28xVDYyM050cW5Kb0l6SzYtWUFnSHdCOXp2dkJYd3dmcnNha3ZzcUR0WDEwQWM0T3E2RkhYYlo5MnlPb3lETEhyNU43YzZ6dW13VHFlQzJST1hpOFBOd2pGUkc0WmZLeFMyY3QyX1Jab1U3Vm5lYjhFTkt5TkJ0adIBuAFBVV95cUxPTFJDbkljUXdPeFctbFhRdjZTdDhYWW1MY0xVQ0dsdVIwYjNXTzdZMTk3WkJYRVR6dHdEdno4ZkRZak5WWW52THc3NGZfQlJyWm0xRTEtc2xqTEt1Sjc1MzZTeTJhQW9jeEZLRGxwemdxZV9UenRYd0pWcWdXcy0yWG9GbTNjcnBLc3hBT1ZIblkxTDRiYXNLQnVNMFM3NTZvRVhuR1VPQVlDbkI4LUFGdFVQdjhudkx6?oc=5",
-     "source": "WRDW",
-     "published": "2026-12-02T16:52:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "dd2ce4ce42d051e5"
-    },
-    {
-     "id": "eb6c35b837f8ffe3",
-     "title": "Google announces $17B data center investment in US state of Georgia",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2xETkxqbXU1dnFrdEw4b1JvMjRHWmZQUjZIQTIycUt6VkVTNW8wYk9NYWVmTDF1ZVNhT0puUnFuSXNISTg2V2h0Mk5PbV9ORGxnZWtGeFctV1lCOURjdElhS3N4N1dJS2Uyd0ZPWnpPbklaZFFkYUkyMU1IdEVXUi1jZkZBMWNoOHBGaWRRd3NhVWVxOFpWaHVKWnNTMktiM1FwNVZoRlAwUG8?oc=5",
-     "source": "Anadolu Ajansı",
-     "published": "2026-12-02T18:49:16+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "e5ab2605ee8cdbe9"
-    },
-    {
-     "id": "51efe7782d882150",
-     "title": "Google announced a $17 billion data center campus near Augusta, Georgia",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zak5xdWFLM1QtTlZoclQ3MGp2blBiMTV1dUVKaktaQl94SndabGRRQ0J5VzRPemctcU9pVTMyZUM3bUtGX0pPMnNoOUpfRjhKeFllbTZ3SDNvUzBNTnpOb18xLUhZZVZGcU5J?oc=5",
-     "source": "Quartz",
-     "published": "2026-12-02T20:11:23+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "e5ab2605ee8cdbe9"
-    },
-    {
-     "id": "49618d31f9b60368",
-     "title": "Google plans $17 billion Georgia data center, promises jobs and energy aid",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDltb05KSHpOdmd6d1NjN2xmMTlEbHBVbXRENjE5Z29ZcWJNZVdxRmstZmpGZVY4cXdlSVJxUDlQaUNHVUtUbG5xaFhmaHVfal9RREt3aFB6XzVtaTdpRXlNeVNWSEFZZXdRQjBIeWJ6cDBidjRvVXg3cC1nSmhodjIzUy1CUGZtQ3p0aVlTcmdPT0M0VGxocFpSckktWi1scnY1cXpBRGs?oc=5",
-     "source": "The American Bazaar",
-     "published": "2026-12-03T00:02:32+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "e5ab2605ee8cdbe9"
-    }
-   ],
+   "news": [],
    "first_seen": "2026-12-02T16:20:06+00:00",
    "utilities": [],
    "investors": [],
@@ -15968,20 +16017,15 @@
    "suppliers": [],
    "name_hints": [],
    "status": "Announced",
-   "status_history": [
-    {
-     "date": "2026-12-02T16:20:06+00:00",
-     "status": "Announced",
-     "headline_id": "e5ab2605ee8cdbe9"
-    }
-   ],
+   "status_history": [],
    "events": [],
    "capacity_mw": null,
-   "investment_usd_b": 17.0,
-   "last_news": "2026-12-03T00:02:32+00:00",
-   "sources_count": 6,
+   "investment_usd_b": null,
+   "last_news": null,
+   "sources_count": 0,
    "confidence": "low",
-   "hidden": false
+   "hidden": true,
+   "merged_into": "google-augusta-ga-2026"
   },
   {
    "id": "google-goochland-county-va-2026",
