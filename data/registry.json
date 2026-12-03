@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-03T05:13:03+00:00",
+ "updated": "2026-12-03T06:13:03+00:00",
  "count": 764,
  "visible": 640,
  "records": [
@@ -7882,6 +7882,15 @@
      "published": "2026-11-22T16:01:00+00:00",
      "stage_signal": "Expansion",
      "cluster_id": "d31f651ee1243a55"
+    },
+    {
+     "id": "b3248e33b6bd5df1",
+     "title": "Ban that could stop Amazon data center up for final approval",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSll5TzBOUFFqMm5sQnF0M1BZRFUzRFROaFpvZlhCMjktT3E0NENsODFQb3dCMmtqWkh1NjUwWWI5U0ktZmlzd3dYZURnWDlEbFYzZ0g4T09LdW1XVFByYkhTRTFUTFJENWt0TXVOa3VkRkRpenZKSUFEVlM5enYwb3B5RGxUM0xjdzlhNXJ0SHNldzFDQW5nWTJXendRa21OdXNtem5kYV9HcXJTRVhucDBJRTdHMW9rUGxJ?oc=5",
+     "source": "Cincinnati Enquirer",
+     "published": "2026-12-03T05:25:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "b3248e33b6bd5df1"
     }
    ],
    "first_seen": "2024-11-21T08:00:00+00:00",
@@ -7954,11 +7963,16 @@
      "date": "2026-11-22T16:01:00+00:00",
      "type": "Expansion",
      "headline_id": "3ec247b9e170ef3d"
+    },
+    {
+     "date": "2026-12-03T05:25:00+00:00",
+     "type": "Approval",
+     "headline_id": "b3248e33b6bd5df1"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": 17.0,
-   "last_news": "2026-11-22T16:01:00+00:00",
+   "last_news": "2026-12-03T05:25:00+00:00",
    "sources_count": 20,
    "confidence": "low",
    "hidden": false,
@@ -43348,6 +43362,15 @@
      "published": "2026-11-11T18:31:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "392f09cd3202af54"
+    },
+    {
+     "id": "b24aa8a25839243d",
+     "title": "Environmental group, neighbors sue to stop proposed data center in Fairfield",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaW5tMVBsc1otbzR5T0RVa2wzQkN0eDFDZE4xb1A4VUhtT0dDbDJsMUcxR1Q5WFZDa29rZ0ZtNVc0U0ExRFh3RG00dUVidDJySngzeXRrNWhyd0k4VlpwUDZYZVlkbkpRc3R4NWRtOVg1ZHE3NDh6Wmh6ZmVVRUM2M3RScjVnUjg2dW1lV1d1Qm1Ja2dMTDVxa2xMVWlwcmY3QVgxNw?oc=5",
+     "source": "WBRC",
+     "published": "2026-12-03T04:57:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "b24aa8a25839243d"
     }
    ],
    "first_seen": "2026-07-15T07:00:00+00:00",
@@ -43367,7 +43390,7 @@
    "events": [],
    "capacity_mw": null,
    "investment_usd_b": 0.15,
-   "last_news": "2026-11-11T18:31:00+00:00",
+   "last_news": "2026-12-03T04:57:00+00:00",
    "sources_count": 4,
    "confidence": "medium",
    "hidden": false
