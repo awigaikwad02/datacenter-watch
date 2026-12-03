@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-03T17:16:28+00:00",
+ "updated": "2026-12-03T17:18:23+00:00",
  "count": 765,
  "visible": 640,
  "records": [
@@ -45035,6 +45035,15 @@
      "published": "2026-11-30T18:14:45+00:00",
      "stage_signal": "Announced",
      "cluster_id": "5a2c86d92ddd415e"
+    },
+    {
+     "id": "d3ab70eee62d0f6d",
+     "title": "Fridley opens its files on one of Minnesota’s biggest data center pitches",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ocmRQMXFvS0VVMnhrS2d1cmRHYjJqUk44RzVMUzJ3LTVyOVpPM0o1U3NOTEFPQ1VQOTlwbDBYYVF6RENvZWhRb1RrVmJWVk0xVnVmMGJTLWZ6S0N3OS14bUFIb09XYXBqRmx5RnU5VjA4STg?oc=5",
+     "source": "Star Tribune",
+     "published": "2026-12-03T17:09:51+00:00",
+     "stage_signal": "Operational",
+     "cluster_id": "d3ab70eee62d0f6d"
     }
    ],
    "first_seen": "2026-11-23T22:34:00+00:00",
@@ -45045,19 +45054,24 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "status": "Announced",
+   "status": "Operational",
    "status_history": [
     {
      "date": "2026-11-23T22:34:00+00:00",
      "status": "Announced",
      "headline_id": "3efc38bd08d76d9d"
+    },
+    {
+     "date": "2026-12-03T17:09:51+00:00",
+     "status": "Operational",
+     "headline_id": "d3ab70eee62d0f6d"
     }
    ],
    "events": [],
    "capacity_mw": null,
    "investment_usd_b": 4.8,
-   "last_news": "2026-11-30T18:14:45+00:00",
-   "sources_count": 3,
+   "last_news": "2026-12-03T17:09:51+00:00",
+   "sources_count": 4,
    "confidence": "medium",
    "hidden": false
   },
