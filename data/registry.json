@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-04T13:23:44+00:00",
- "count": 767,
- "visible": 641,
+ "updated": "2026-12-04T13:25:34+00:00",
+ "count": 768,
+ "visible": 642,
  "records": [
   {
    "id": "amazon-georgia",
@@ -54716,6 +54716,56 @@
    "investment_usd_b": 33.0,
    "last_news": "2026-11-17T22:51:06+00:00",
    "sources_count": 2,
+   "confidence": "medium",
+   "hidden": false
+  },
+  {
+   "id": "site-pittsburgh-pa-2026",
+   "name": "Shippingport Data Center (Pittsburgh)",
+   "company": "",
+   "companies": [],
+   "location": "Pittsburgh, Pennsylvania, US",
+   "state": "PA",
+   "county": null,
+   "city": "Pittsburgh, Pennsylvania, US",
+   "lat": 40.44,
+   "lon": -79.99,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "4893f500148bd225",
+     "title": "Backers and skeptics debate $10B Shippingport data center, fuel cell power plan - Pittsburgh Business Times",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR2RnVXNGUVVpUF8xdFNkTDRIT0tVeGxTb3RHRUdmbjBDalBBS0RORTBEeldITHVLM1R5RlR4U3Z1SUloVzloWElrOEg0UjVpMUpZTm5qUUZZTVA0UklOTjZiMFJJWF9xMGU0Q1BjUXl2bjJybDBhN1J4MjVEbkx4a1RKVEg5eFFOM0UwcldDUFRVSGdkTldlaHFvT2Z2Z2wyUkE?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-04T11:08:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "5dff2efef855a3c0"
+    }
+   ],
+   "first_seen": "2026-12-04T11:08:00+00:00",
+   "name_hints": [
+    "Shippingport Data Center"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-04T11:08:00+00:00",
+     "status": "Announced",
+     "headline_id": "4893f500148bd225"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": 10.0,
+   "last_news": "2026-12-04T11:08:00+00:00",
+   "sources_count": 1,
    "confidence": "medium",
    "hidden": false
   },
