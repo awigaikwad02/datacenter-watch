@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-04T01:20:25+00:00",
- "count": 766,
- "visible": 640,
+ "updated": "2026-12-04T02:20:24+00:00",
+ "count": 767,
+ "visible": 641,
  "records": [
   {
    "id": "amazon-georgia",
@@ -16076,6 +16076,56 @@
      "from": "Detroit, Michigan, US"
     }
    ]
+  },
+  {
+   "id": "google-effingham-county-ga-2026",
+   "name": "Google Effingham County data center",
+   "company": "Google",
+   "companies": [
+    "Google"
+   ],
+   "location": "Effingham County, Georgia, US",
+   "state": "GA",
+   "county": "Effingham County, Georgia, US",
+   "city": null,
+   "lat": 32.367,
+   "lon": -81.342,
+   "precision": "county",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "5f4405fe51fb3a15",
+     "title": "Google buys industrial property in Rincon as Effingham County data center plans draw questions",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMXlVbjh5V1ptekdzMDJKeXN0RW5mWHQtZllVY3kybkRpaXA2OENrSTVXd09BMVk3VHRlQUdSUXNXaXNDV1hIVXRldWhzRWEtMTFRYU5ST1hxb3VBSlRGX091QWwyampnd3JneHB2am9tNzM1d0ZYTHRpVFY5dUh5VE1Bcw?oc=5",
+     "source": "WJCL",
+     "published": "2026-12-03T22:16:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "5f4405fe51fb3a15"
+    }
+   ],
+   "first_seen": "2026-12-03T22:16:00+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-03T22:16:00+00:00",
+     "status": "Announced",
+     "headline_id": "5f4405fe51fb3a15"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": "2026-12-03T22:16:00+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
+   "hidden": false
   },
   {
    "id": "google-ga-unnamed",
