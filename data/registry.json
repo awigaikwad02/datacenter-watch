@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-04T04:22:08+00:00",
+ "updated": "2026-12-04T05:21:57+00:00",
  "count": 767,
  "visible": 641,
  "records": [
@@ -2677,6 +2677,15 @@
      "published": "2026-12-03T21:13:36+00:00",
      "stage_signal": "Announced",
      "cluster_id": "75a3056592f881dc"
+    },
+    {
+     "id": "ceb0c65ef858b61b",
+     "title": "Generation facility approved for Meta’s El Paso data center",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc2ZpZE1PajdXN1hfYXMyNnVqQ05xbHdqRk5CdlpHdHVBMlFZYXRGOFJ2Rm9TUkxjbXM4NGxXcG5mZlo5cGJvYThTWnBNeVdQYnM0MWU3Q29obHBpS003Rk5wVVpKTUJ6WlF4NjYxSjVjVGt5cHdIakNLbnVHcFRSUkNXM2RaV3BWdWlEMTVaWkh1QnhmNk9nSHB3b3RQV2JlVjRTRkIyWkFYaXJ6Zy14MWZQRl9qUQ?oc=5",
+     "source": "KVIA",
+     "published": "2026-12-03T21:40:57+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "3726a9159476b7ef"
     }
    ],
    "first_seen": "2025-10-01",
@@ -2731,8 +2740,8 @@
    ],
    "capacity_mw": 1000,
    "investment_usd_b": 14.0,
-   "last_news": "2026-12-03T21:13:36+00:00",
-   "sources_count": 13,
+   "last_news": "2026-12-03T21:40:57+00:00",
+   "sources_count": 14,
    "confidence": "high",
    "hidden": false,
    "imported": "2026-10-26",
@@ -45238,6 +45247,15 @@
      "published": "2026-12-03T17:09:51+00:00",
      "stage_signal": "Operational",
      "cluster_id": "d3ab70eee62d0f6d"
+    },
+    {
+     "id": "8680a71578b65b6b",
+     "title": "Fridley could have one of the largest data centers in the state, if approved",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbXFHQ2RGSHRUWEs2Rmd0NlJ3OE1GMmpIeTJMcVB0WV8xazV1WTVnRkZUVmhDZ3JWM2dSdmVYNEhsMzc5TzZ5NDhmenRKRExuQUVta1BEOWIxa3lCQ3RrUmxQQnNBczRDdkw0UFFxOWkyVnpYMTg4dldVS1RMN0Exby03UkNOOWtNOGdFbnlWd0hHNDlXTTZDWTdrdGpmcml3eEFtRllMcXR6WER5SzZLeUJKR3Z3Q01HcEJR?oc=5",
+     "source": "kare11.com",
+     "published": "2026-12-04T02:59:05+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "8680a71578b65b6b"
     }
    ],
    "first_seen": "2026-11-23T22:34:00+00:00",
@@ -45261,11 +45279,17 @@
      "headline_id": "d3ab70eee62d0f6d"
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-04T02:59:05+00:00",
+     "type": "Approval",
+     "headline_id": "8680a71578b65b6b"
+    }
+   ],
    "capacity_mw": null,
    "investment_usd_b": 4.8,
-   "last_news": "2026-12-03T17:09:51+00:00",
-   "sources_count": 5,
+   "last_news": "2026-12-04T02:59:05+00:00",
+   "sources_count": 6,
    "confidence": "medium",
    "hidden": false
   },
@@ -53030,6 +53054,15 @@
     {
      "id": "a52e4489751e2d4c",
      "title": "Nashville Zoo sees historic win as zoning board blocks planned data center nearby in unanimous vote",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRmRHbDdhYWRTYmt5MWlJVVp4QnlRZjRLcEItTFVNSEFIaEM5R0Nya2xpUWttdXJlNFBYR3VMQm9lMGpoMnpFWVpTVlpyN2xwa2x3aDc1S29iX0pOTlJjVVNjdlhqcWVFM3VQNW1iaHRyMDVPSXdxb25jVmxIeDQ2czFLc0tNdGVjVGlGTmgwWE1FX2NPS1BqSGhNWmFaYjNFSUJTS2lmUkxyQWFNeTdaU2RncDd5UFpiTUdNQVV4SVdzQjFF?oc=5",
+     "source": "WSMV",
+     "published": "2026-12-03T23:55:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "a52e4489751e2d4c"
+    },
+    {
+     "id": "f52f03166f8c1bfb",
+     "title": "Nashville Zoo sees win as zoning board blocks planned data center nearby in unanimous vote",
      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRmRHbDdhYWRTYmt5MWlJVVp4QnlRZjRLcEItTFVNSEFIaEM5R0Nya2xpUWttdXJlNFBYR3VMQm9lMGpoMnpFWVpTVlpyN2xwa2x3aDc1S29iX0pOTlJjVVNjdlhqcWVFM3VQNW1iaHRyMDVPSXdxb25jVmxIeDQ2czFLc0tNdGVjVGlGTmgwWE1FX2NPS1BqSGhNWmFaYjNFSUJTS2lmUkxyQWFNeTdaU2RncDd5UFpiTUdNQVV4SVdzQjFF?oc=5",
      "source": "WSMV",
      "published": "2026-12-03T23:55:00+00:00",
