@@ -58,8 +58,8 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-03T23:20:23+00:00",
- "count": 765,
+ "updated": "2026-12-04T00:20:22+00:00",
+ "count": 766,
  "visible": 640,
  "records": [
   {
@@ -2659,6 +2659,15 @@
      "published": "2026-11-13T01:42:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "ac1402d036298575"
+    },
+    {
+     "id": "3726a9159476b7ef",
+     "title": "El Paso Electric’s McCloud Generation Facility approved to serve Meta data center",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVERvcVpnU3dFLTN5TnU4eExWTnQwN25mSjdXWk02TmdMLXpPb1Y0bWZKaGc5VFI0V19OZ0pPUm9jTUhhVzBxZW5aZU5wblpTclB4eTJlTVUwVnYzS3BvbG9CVXh2RFBDY2tqMkw4bkdRSFJVMzh5QlZHZTBKeG9fNUlwb1RXcjNYVGY0X2NkVkl0bEQ1R0NmbDlXTE95SDdZVnRoX2lhZS1UaHFCbWhMbHlVZXpwMDhJNkt1aHdR?oc=5",
+     "source": "KTSM 9 News",
+     "published": "2026-12-03T20:28:56+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "3726a9159476b7ef"
     }
    ],
    "first_seen": "2025-10-01",
@@ -2704,12 +2713,17 @@
      "date": "2026-06-09T07:00:00+00:00",
      "type": "Cancelled",
      "headline_id": "e3c7cd904075ac61"
+    },
+    {
+     "date": "2026-12-03T20:28:56+00:00",
+     "type": "Approval",
+     "headline_id": "3726a9159476b7ef"
     }
    ],
    "capacity_mw": 1000,
    "investment_usd_b": 14.0,
-   "last_news": "2026-11-13T01:42:00+00:00",
-   "sources_count": 12,
+   "last_news": "2026-12-03T20:28:56+00:00",
+   "sources_count": 13,
    "confidence": "high",
    "hidden": false,
    "imported": "2026-10-26",
@@ -30757,6 +30771,71 @@
    "hidden": false
   },
   {
+   "id": "qts-augusta-ga-2026",
+   "name": "QTS Augusta data center",
+   "company": "QTS",
+   "companies": [
+    "QTS"
+   ],
+   "location": "Augusta, Georgia, US",
+   "state": "GA",
+   "county": null,
+   "city": "Augusta, Georgia, US",
+   "lat": 33.471,
+   "lon": -81.9748,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "547213b46471a413",
+     "title": "QTS files to expand Fayetteville data center campus in Georgia",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUm9kTmpXN3phaVlpR2NnU0ZXRDI3NEVrR25kRnZ4R3phWjRtQ01KWUZLdnQzTnAyT2F6eUUyZDRMX0dTYWx3VE9nc2dfTDRlZ0R5UmpTaklOM214VlZGWlhrVzNZRUdLcUw1bjhhTkpobnRBd0tYMmdaY2MwUExHVlh5bm5CZG1yUTlTMmxHOXRkNDd0MGI2b24wYVF5X2ZrUXd1Q3htMVB6Zw?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2026-01-15T08:00:00+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "547213b46471a413"
+    },
+    {
+     "id": "2ed9fae1ae07c935",
+     "title": "What to know about proposed air permit for Augusta’s QTS data center",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnJqb0tXb0l0bUM3dFlhS19hdnJDM3pzcUdCWDdjUFJhX0hDR0tCRm0zWjVvV0stcnpmSURrdzJhM1piV2RiTTRhc0NPZzAxRC01dHdkb0FEaWNrcEV2V0pnVzBlRHRwOV9hSHdFYWp5SDhWUGk0QVZLVmZ0YVRKS2dialFsMFQxTnRFd18taXRFd0NqWmZIOGowOHhBZHVT?oc=5",
+     "source": "WRDW",
+     "published": "2026-12-03T23:56:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "2ed9fae1ae07c935"
+    }
+   ],
+   "first_seen": "2026-01-15T08:00:00+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-01-15T08:00:00+00:00",
+     "status": "Announced",
+     "headline_id": "547213b46471a413"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-01-15T08:00:00+00:00",
+     "type": "Expansion",
+     "headline_id": "547213b46471a413"
+    }
+   ],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": "2026-12-03T23:56:00+00:00",
+   "sources_count": 2,
+   "confidence": "high",
+   "hidden": false
+  },
+  {
    "id": "qts-bessemer-al-2026",
    "name": "QTS Bessemer data center",
    "company": "QTS",
@@ -31234,44 +31313,23 @@
    "notes": "",
    "umbrella": true,
    "umbrella_company": "QTS",
-   "news": [
-    {
-     "id": "547213b46471a413",
-     "title": "QTS files to expand Fayetteville data center campus in Georgia",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUm9kTmpXN3phaVlpR2NnU0ZXRDI3NEVrR25kRnZ4R3phWjRtQ01KWUZLdnQzTnAyT2F6eUUyZDRMX0dTYWx3VE9nc2dfTDRlZ0R5UmpTaklOM214VlZGWlhrVzNZRUdLcUw1bjhhTkpobnRBd0tYMmdaY2MwUExHVlh5bm5CZG1yUTlTMmxHOXRkNDd0MGI2b24wYVF5X2ZrUXd1Q3htMVB6Zw?oc=5",
-     "source": "Data Center Dynamics",
-     "published": "2026-01-15T08:00:00+00:00",
-     "stage_signal": "Expansion",
-     "cluster_id": "547213b46471a413"
-    }
-   ],
+   "news": [],
    "first_seen": "2026-01-15T08:00:00+00:00",
    "utilities": [],
    "status": "Announced",
-   "status_history": [
-    {
-     "date": "2026-01-15T08:00:00+00:00",
-     "status": "Announced",
-     "headline_id": "547213b46471a413"
-    }
-   ],
-   "events": [
-    {
-     "date": "2026-01-15T08:00:00+00:00",
-     "type": "Expansion",
-     "headline_id": "547213b46471a413"
-    }
-   ],
+   "status_history": [],
+   "events": [],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-01-15T08:00:00+00:00",
-   "sources_count": 1,
+   "last_news": null,
+   "sources_count": 0,
    "confidence": "low",
-   "hidden": false,
+   "hidden": true,
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "name_hints": []
+   "name_hints": [],
+   "merged_into": "qts-augusta-ga-2026"
   },
   {
    "id": "qts-hall-county-tx-2026",
@@ -52873,6 +52931,24 @@
      "published": "2026-11-30T23:44:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "4d1ef1e4a7ff7822"
+    },
+    {
+     "id": "085619558d5a6514",
+     "title": "Nashville Zoo gets zoning victory in fight against proposed data center",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPU2hPb3BWVGxFMEg3VWx1TmFzV09MUi0xekNSWWdMWjFKTmdENTU3dE1SUkNNSTNPQlNXNXFBQ2lYSXFwT243VHpEbEk2ZmxpWFV5YjRfZEpHZzRoY0xLOGpKN1lRZmtJZ3hIbE5IWVF5MFRJazhaa1hmeUQ0TmIxNVZONVY4NFoyREtjQndUaWZyR2ZyclpNVDhCVmlHeE1nZVIzTEFMMUJsQXZ6VkF5dGQwdnZhRmQ0OXB3b09ndW4xbFhmSkRRSnFXbThfb2ZNRjBYU1J4aHhfQQ?oc=5",
+     "source": "News Channel 5 Nashville",
+     "published": "2026-12-03T23:04:57+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "085619558d5a6514"
+    },
+    {
+     "id": "a52e4489751e2d4c",
+     "title": "Nashville Zoo sees historic win as zoning board blocks planned data center nearby in unanimous vote",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRmRHbDdhYWRTYmt5MWlJVVp4QnlRZjRLcEItTFVNSEFIaEM5R0Nya2xpUWttdXJlNFBYR3VMQm9lMGpoMnpFWVpTVlpyN2xwa2x3aDc1S29iX0pOTlJjVVNjdlhqcWVFM3VQNW1iaHRyMDVPSXdxb25jVmxIeDQ2czFLc0tNdGVjVGlGTmgwWE1FX2NPS1BqSGhNWmFaYjNFSUJTS2lmUkxyQWFNeTdaU2RncDd5UFpiTUdNQVV4SVdzQjFF?oc=5",
+     "source": "WSMV",
+     "published": "2026-12-03T23:55:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "a52e4489751e2d4c"
     }
    ],
    "first_seen": "2026-05-18T07:00:00+00:00",
@@ -52894,7 +52970,7 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": 0.4,
-   "last_news": "2026-11-30T23:44:00+00:00",
+   "last_news": "2026-12-03T23:55:00+00:00",
    "sources_count": 12,
    "confidence": "medium",
    "hidden": false,
