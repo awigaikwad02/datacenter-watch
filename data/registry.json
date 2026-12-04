@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-04T19:27:02+00:00",
- "count": 768,
- "visible": 642,
+ "updated": "2026-12-04T20:27:01+00:00",
+ "count": 769,
+ "visible": 643,
  "records": [
   {
    "id": "amazon-georgia",
@@ -10181,6 +10181,62 @@
    "hidden": false
   },
   {
+   "id": "cologix-eagan-mn-2026",
+   "name": "Cologix Eagan data center",
+   "company": "Cologix",
+   "companies": [
+    "Cologix"
+   ],
+   "location": "Eagan, Minnesota, US",
+   "state": "MN",
+   "county": null,
+   "city": "Eagan, Minnesota, US",
+   "lat": 44.8041,
+   "lon": -93.1669,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "8ec9350ddcf6ef5a",
+     "title": "Ryan, Cologix win Eagan approval for 10-megawatt data center",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc080Q3VSelQtdUduX0RJWWZrZV9Bb0dnb1dIbXdGbmNKclNtaDRYa3NqenRTaWpzYzdqVkNEMVVWR1c2ZGtfWDBPZUNNTVRubWV0VHdadU5jcUd0ajZfVkF2aUV0UGJlVE9PbTN4V3RzLW5xRXptUEFTcVd4dWswS1lfZw?oc=5",
+     "source": "Finance & Commerce",
+     "published": "2026-12-04T20:09:17+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "8ec9350ddcf6ef5a"
+    }
+   ],
+   "first_seen": "2026-12-04T20:09:17+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-04T20:09:17+00:00",
+     "status": "Announced",
+     "headline_id": "8ec9350ddcf6ef5a"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-04T20:09:17+00:00",
+     "type": "Approval",
+     "headline_id": "8ec9350ddcf6ef5a"
+    }
+   ],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": "2026-12-04T20:09:17+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
+   "hidden": false
+  },
+  {
    "id": "cologix-oh-unnamed",
    "name": "Cologix, Ohio (site not yet named)",
    "company": "Cologix",
@@ -15182,6 +15238,15 @@
      "cluster_id": "e5ab2605ee8cdbe9"
     },
     {
+     "id": "9edf07422a094e8e",
+     "title": "Google announces $17 billion investment to develop a new data center campus in Columbia County, Georgia",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSzlSNU12eUZVcF9aaWZ6NDEzUmFQRWVtN2p1UWdOQTlPd2N4S2pQMDJtOXBmdWlEazJtVkhNVHYweEZUVEN5Nk12UVdMN1lVcVNGSEcxX1pHZjVkRWRmS3dKUDlhOG9HV1N1NHk2cTNZT1A3ckU1U3pZdmtLeWY3VXV6LVRxbFpUNHNVSExzcVdLNDVwUnA1Zng2ZkdrZ3J5RHEydHBsY1ZKbWxuLXF5VDEyQ0NhZnJHLUNGVklDVlZHQWotWVBHZ2ExdWdwZTduVzNZTzhydmtyQ2tOQW84?oc=5",
+     "source": "AllOnGeorgia",
+     "published": "2026-12-03T13:05:56+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e5ab2605ee8cdbe9"
+    },
+    {
      "id": "8f6fc1c1e12cc744",
      "title": "Google Buys Rincon Property, Eyes Effingham Data Center Campus",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVENnQnBXcDg5emN0dVFlVU9hcTBhN1VIbV80TVB2R1VKbDdMWlVqX2FhOGRaUllCVlpCUUN1d3JXdDdibktDSU1ndGpEbXFROE9oanFROVExZkw2SHdkeUthTkgtUXhrOG5qTkRsMkRoWDBMZjI5Z0VpQjN5ZjZuaFpMN1laTDRDQ0xNR1pMQm14a1ZHRFBDSHQ1aGRoaEZZZE1Nc2t2ZjdzNW1wNjZnNDYzT0FCdw?oc=5",
@@ -15227,7 +15292,7 @@
    "capacity_mw": null,
    "investment_usd_b": 17.0,
    "last_news": "2026-12-04T14:31:00+00:00",
-   "sources_count": 13,
+   "sources_count": 14,
    "confidence": "high",
    "hidden": false
   },
@@ -53193,6 +53258,15 @@
      "published": "2026-12-03T23:55:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "a52e4489751e2d4c"
+    },
+    {
+     "id": "0a9a96d9b7362182",
+     "title": "‘We won!’ Nashville Zoo celebrates zoning decision blocking proposed data center next door",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY0RMaDlzLTZiTnNhT0ZWUnNFd05nWU1fWTJJaWdCcENrRkZPT0dsbm5VelB2dkEwS2VkX1JkNDFMWUVfeElqWUlFQm0zYlZkb191anhCcUhvbVFJQzZKZWJWYjBUNjk2VEMwV2FfV1BmNC01Q1ZjMDdmWlVqbmQxZ2FUMU1ydWUycEJSVzBOWTA4eGFyaDk0S09SNkl6RWZ5Y3ZTT0dMeHFlaGNQTGQwdEozYlpCVVBLQTl5YQ?oc=5",
+     "source": "WSMV",
+     "published": "2026-12-04T19:56:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "0a9a96d9b7362182"
     }
    ],
    "first_seen": "2026-05-18T07:00:00+00:00",
@@ -53214,7 +53288,7 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": 0.4,
-   "last_news": "2026-12-03T23:55:00+00:00",
+   "last_news": "2026-12-04T19:56:00+00:00",
    "sources_count": 12,
    "confidence": "medium",
    "hidden": false,
