@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-04T18:27:01+00:00",
+ "updated": "2026-12-04T19:27:02+00:00",
  "count": 768,
  "visible": 642,
  "records": [
@@ -2686,6 +2686,15 @@
      "published": "2026-12-03T21:40:57+00:00",
      "stage_signal": "Announced",
      "cluster_id": "3726a9159476b7ef"
+    },
+    {
+     "id": "e1cb7d4bc5f0e8b5",
+     "title": "Texas PUC approves El Paso Electric’s $500M gas plant to serve Meta data center",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdmVPY01mSTVxanJ2ZmRxMzdET2FIVDd4NXdUSnUxamktVUV6RE50R2pvWjQ3NWd6QXRBS041ZG9sR3kySVpWZ2xTZEZOc2VwMXVkNVYyd3FqTXoxYTVPNGZPY0N6MkotU2hiaGE4RjIzX1hZeTRHemJPZUtHeXdLcEk4Sk5vWkZUXzdibnkzMlJDV2xsQTdISEFndy1NazRDaUVXallKMkpMeWRWRWJ1TEJLUlQ?oc=5",
+     "source": "Utility Dive",
+     "published": "2026-12-04T18:26:41+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "75a3056592f881dc"
     }
    ],
    "first_seen": "2025-10-01",
@@ -2736,12 +2745,17 @@
      "date": "2026-12-03T20:28:56+00:00",
      "type": "Approval",
      "headline_id": "3726a9159476b7ef"
+    },
+    {
+     "date": "2026-12-04T18:26:41+00:00",
+     "type": "Approval",
+     "headline_id": "e1cb7d4bc5f0e8b5"
     }
    ],
    "capacity_mw": 1000,
    "investment_usd_b": 14.0,
-   "last_news": "2026-12-03T21:40:57+00:00",
-   "sources_count": 14,
+   "last_news": "2026-12-04T18:26:41+00:00",
+   "sources_count": 15,
    "confidence": "high",
    "hidden": false,
    "imported": "2026-10-26",
@@ -12775,6 +12789,15 @@
      "published": "2026-11-25T11:18:20+00:00",
      "stage_signal": "Announced",
      "cluster_id": "8a5277916d604b9a"
+    },
+    {
+     "id": "098a9fbb0b1553df",
+     "title": "Digital Realty plans to raze 485,000-square-foot Chicago-area office building for data center campus",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWFlMQ2hPSVNVVjIxZUdIeFJCUDFtajM4Ti04RHBUdHdaLUFtTmtMLW9GeU9nY0M4VUhySzFTY0FlS2d1amoxREMxOWYyVmpid0pCYUNOellRV0E3OF9rMUdBcnpCbWpHR2tsXzRtX2h1eTFzX0hfTE9IT3YyVFhLSF9aTDNDcHR6REZNbllMVWljMC1pQVk1UmhvY3hMZ2NB?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-04T13:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "098a9fbb0b1553df"
     }
    ],
    "first_seen": "2026-11-25T11:18:20+00:00",
@@ -12794,8 +12817,8 @@
    "events": [],
    "capacity_mw": 156,
    "investment_usd_b": null,
-   "last_news": "2026-11-25T11:18:20+00:00",
-   "sources_count": 1,
+   "last_news": "2026-12-04T13:00:00+00:00",
+   "sources_count": 2,
    "confidence": "low",
    "hidden": false
   },
