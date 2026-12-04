@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-04T07:22:01+00:00",
+ "updated": "2026-12-04T08:21:57+00:00",
  "count": 767,
  "visible": 641,
  "records": [
@@ -43431,7 +43431,7 @@
   },
   {
    "id": "site-fairfax-county-va-2025",
-   "name": "Fairfax County data center (48 MW, under construction 2025)",
+   "name": "Fairfax County data center (48 MW, cancelled 2025)",
    "company": "",
    "companies": [],
    "location": "Fairfax County, Virginia, US",
@@ -43489,16 +43489,32 @@
      "published": "2026-12-03T05:13:20+00:00",
      "stage_signal": "Announced",
      "cluster_id": "c6cca687b72fdf83"
+    },
+    {
+     "id": "4fbfe78a8c2d92d9",
+     "title": "Fairfax County planning commission rejects Dominion substation tied to Starwood's Plaza 500 data centers, defying staff",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbVlXemRZZzhnU0VtanltaVZhSldOMkEzS0txSFJucE1XYktNaERtZVowbzZpR1RoRDUxUVpLOERVQ252MldqQ0pQN0lReTZaNXRzYk1sVEp6aExXNnhSMWdJT0FvcTZJRHlialpsWTVtaUJtY1BwcDJZYXJ6enF1YWtzQ3Y3elBKVjBVckszVVRSbU8tQVpfYjdja3lFc2ZSd1BV?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-04T05:30:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "4fbfe78a8c2d92d9"
     }
    ],
    "first_seen": "2025-10-24T07:00:00+00:00",
-   "utilities": [],
-   "status": "Under construction",
+   "utilities": [
+    "Dominion Energy"
+   ],
+   "status": "Cancelled / Blocked",
    "status_history": [
     {
      "date": "2025-10-24T07:00:00+00:00",
      "status": "Under construction",
      "headline_id": "1568a134feab60f1"
+    },
+    {
+     "date": "2026-12-04T05:30:00+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "4fbfe78a8c2d92d9"
     }
    ],
    "events": [
@@ -43506,12 +43522,17 @@
      "date": "2026-03-20T07:00:00+00:00",
      "type": "Approval",
      "headline_id": "78ad58a09e89d82a"
+    },
+    {
+     "date": "2026-12-04T05:30:00+00:00",
+     "type": "Cancelled",
+     "headline_id": "4fbfe78a8c2d92d9"
     }
    ],
    "capacity_mw": 48,
    "investment_usd_b": null,
-   "last_news": "2026-12-03T05:13:20+00:00",
-   "sources_count": 5,
+   "last_news": "2026-12-04T05:30:00+00:00",
+   "sources_count": 6,
    "confidence": "medium",
    "hidden": false,
    "investors": [],
