@@ -11,27 +11,27 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "checked_at": "2026-12-04T20:58:03+00:00",
+ "checked_at": "2026-12-05T07:59:30+00:00",
  "overall": "fail",
  "context": "full",
  "checks": [
   {
    "name": "Last data commit within 3h",
    "status": "pass",
-   "value": "30m ago",
-   "detail": "2026-12-04T20:27:38Z"
+   "value": "29m ago",
+   "detail": "2026-12-05T07:30:28Z"
   },
   {
    "name": "Workflow runs (last 10)",
    "status": "pass",
-   "value": "8/8 succeeded, 0 superseded, avg 41s",
+   "value": "8/8 succeeded, 0 superseded, avg 28s",
    "detail": ""
   },
   {
    "name": "Feeds all returned data (status.json)",
    "status": "pass",
    "value": "12/12",
-   "detail": "run at 2026-12-04T20:26:37+00:00, 22 new"
+   "detail": "run at 2026-12-05T07:29:16+00:00, 8 new"
   },
   {
    "name": "Fetcher runs on sample feed",
@@ -54,19 +54,19 @@
   {
    "name": "news.json under 3 MB",
    "status": "pass",
-   "value": "1789 KB",
+   "value": "1768 KB",
    "detail": ""
   },
   {
    "name": "news.json updated within 3h",
    "status": "pass",
-   "value": "31m ago",
-   "detail": "2026-12-04T20:26:37+00:00"
+   "value": "30m ago",
+   "detail": "2026-12-05T07:29:16+00:00"
   },
   {
    "name": "News items well formed",
    "status": "pass",
-   "value": "3094 items, 0 problems",
+   "value": "3054 items, 0 problems",
    "detail": ""
   },
   {
@@ -84,13 +84,13 @@
   {
    "name": "No category above 30%",
    "status": "pass",
-   "value": "top: New Announcement 19.9%",
-   "detail": "New Announcement 617, Policy / Permits 547, Power / Utility 330, Community 257, Deals / Investment 223, General 223, AI Infrastructure 164, Environment 140, Construction 134, Cancelled / Blocked 125, Analysis / Opinion 112, Politics 56, Markets / Earnings 48, Expansion 46, Economy / Jobs 42, Operations 17, Land Acquisition 13"
+   "value": "top: New Announcement 20.0%",
+   "detail": "New Announcement 612, Policy / Permits 540, Power / Utility 334, Community 248, General 225, Deals / Investment 217, AI Infrastructure 158, Environment 140, Construction 129, Cancelled / Blocked 123, Analysis / Opinion 112, Markets / Earnings 49, Politics 48, Expansion 45, Economy / Jobs 44, Operations 17, Land Acquisition 13"
   },
   {
    "name": "General under 10% of headlines",
    "status": "pass",
-   "value": "7.2%",
+   "value": "7.4%",
    "detail": ""
   },
   {
@@ -102,19 +102,19 @@
   {
    "name": "At least 55% of headlines located",
    "status": "fail",
-   "value": "1679/3094 (54.3%)",
-   "detail": "with a company: 354"
+   "value": "1660/3054 (54.4%)",
+   "detail": "with a company: 349"
   },
   {
    "name": "No non-U.S. locations in headlines",
    "status": "pass",
-   "value": "0 of 3084 items",
+   "value": "0 of 3044 items",
    "detail": ""
   },
   {
    "name": "Archive ids unique across all months",
    "status": "pass",
-   "value": "28357 ids, 0 in two months",
+   "value": "28429 ids, 0 in two months",
    "detail": ""
   },
   {
@@ -126,7 +126,7 @@
   {
    "name": "Archive consistent with news.json",
    "status": "pass",
-   "value": "29 month(s), 28357 headlines, earliest 2019-11-18",
+   "value": "29 month(s), 28429 headlines, earliest 2019-11-18",
    "detail": ""
   },
   {
@@ -162,7 +162,7 @@
   {
    "name": "Registry news all in the archive",
    "status": "pass",
-   "value": "3001 attached headlines, 0 missing",
+   "value": "3006 attached headlines, 0 missing",
    "detail": ""
   },
   {
@@ -216,7 +216,7 @@
   {
    "name": "Project pages under 5 MB",
    "status": "pass",
-   "value": "764 pages, 4371 KB",
+   "value": "764 pages, 4373 KB",
    "detail": ""
   },
   {
@@ -306,7 +306,7 @@
   {
    "name": "Tests pass (pytest)",
    "status": "pass",
-   "value": "251 passed in 1.73s",
+   "value": "251 passed in 1.76s",
    "detail": ""
   },
   {
@@ -378,8 +378,8 @@
   {
    "name": "Browser: Freshness badge shows news.json time",
    "status": "pass",
-   "value": "Updated 33m ago",
-   "detail": "expected Updated 33m ago or Updated 32m ago, title \"Data last updated Dec 4, 2026\""
+   "value": "Updated 31m ago",
+   "detail": "expected Updated 31m ago or Updated 30m ago, title \"Data last updated Dec 5, 2026\""
   },
   {
    "name": "Browser: /radar @1280px loads cleanly",
@@ -490,5 +490,5 @@
    "detail": ""
   }
  ],
- "browser_checked_at": "2026-12-04T20:59:51+00:00"
+ "browser_checked_at": "2026-12-05T08:01:16+00:00"
 }
