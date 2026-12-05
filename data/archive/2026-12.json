@@ -39,7 +39,7 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 1307,
+ "count": 1309,
  "items": [
   {
    "id": "62062bcbec30ea3d",
@@ -1456,6 +1456,45 @@
    "suppliers": [],
    "cluster_id": "198626b5f5f3e419",
    "cluster_title": "Goldman Sachs: 208,000 layoffs blamed on AI, 319,000 data-center construction jobs"
+  },
+  {
+   "id": "de6475001c348a4d",
+   "title": "Amazon, QTS sign agreements for four data center projects, including two in Luzerne County",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ0V2QWJjMmlXMzdNVVUxTnZlVFN5YktGTGVNSEVFakZteVktUTVEZmJubkpfc2gtS1k4Y3QzeTd0Z0o5RUQ0UktwWDctVnl6X09MUkdveVpLbU5zcXk0QWRxNGFkSVVZX0FCLUp4dnpnMnFjeFpkSDM0WTA0QjdLM3dmazEzM0U1YmZpazFDWkM2d0Uxc19GZXVRQ0dFenFjMGctajJwV3BSWEo2SDEtU0dOOVBzRHhE?oc=5",
+   "source": "fox56.com",
+   "published": "2026-12-04T21:03:05+00:00",
+   "feed": "Google News: Mid-Atlantic and Southeast",
+   "category": "AI Infrastructure",
+   "tags": [
+    "AI Infrastructure",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Luzerne County, Pennsylvania, US",
+     "lat": 41.18,
+     "lon": -75.99,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "PA"
+   ],
+   "state": "PA",
+   "county": "Luzerne County, Pennsylvania, US",
+   "location_precision": "county",
+   "companies": [
+    "Amazon",
+    "QTS"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "de6475001c348a4d",
+   "cluster_title": "Amazon, QTS sign agreements for four data center projects, including two in Luzerne County"
   },
   {
    "id": "63c8c95dfaeeaf0b",
@@ -19912,6 +19951,52 @@
    "suppliers": [],
    "cluster_id": "66faa2bb0ff35947",
    "cluster_title": "Union approves 90-foot height variance for data center as ban petition moves forward"
+  },
+  {
+   "id": "65406787826da311",
+   "title": "Google Commits $17B to Columbia County Georgia Data Center",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZVA5VnJWSEVkay16QjFJY0ZNM2U0YXRGVW1yNDZxUGJXR0tzanI4T0YyZTY1bno1ZU5lLTZvQV9vRlV5YkxVRDV5YjZBQ2lLbWRHNkpGMTROenZxWGJmOEJZbTVnanJqcDJ1eWF2am1XVW1WQWgzVEVFNkxqajczcXVBUnJPQmNaQXp0WQ?oc=5",
+   "source": "AI Weekly",
+   "published": "2026-12-02T21:30:37+00:00",
+   "feed": "Google News: South and Texas",
+   "category": "AI Infrastructure",
+   "tags": [
+    "AI Infrastructure"
+   ],
+   "locations": [
+    {
+     "name": "Columbia County, Georgia, US",
+     "lat": 33.544,
+     "lon": -82.264,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    },
+    {
+     "name": "Georgia, US",
+     "lat": 32.7,
+     "lon": -83.4,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
+   "county": "Columbia County, Georgia, US",
+   "location_precision": "county",
+   "companies": [
+    "Google"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "investment_usd_b": 17.0,
+   "cluster_id": "e5ab2605ee8cdbe9",
+   "cluster_title": "Google announces $17B data center campus in Columbia County, Georgia"
   },
   {
    "id": "ffcb0773c2cf7438",
