@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-07T11:45:40+00:00",
+ "updated": "2026-12-07T16:53:38+00:00",
  "count": 784,
  "visible": 639,
  "records": [
@@ -3009,6 +3009,15 @@
      "published": "2026-12-04T18:26:41+00:00",
      "stage_signal": "Announced",
      "cluster_id": "75a3056592f881dc"
+    },
+    {
+     "id": "684afe2f18c2e86c",
+     "title": "Texas PUC approves 366MW natural gas facility for up to 1GW Meta data center in El Paso, Texas",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYWlXMFNobnVzNTdPT1NvNElMVVZZc0dxYVo5RV9heFJieVdxT1Y5TnR4dGRUWUppd3luanRtVXFMem9RMF9mODVHdW9ya2s3bl9sMS1JVTVUNTRLamtEU0Q1a0YySWROMFRYQ3VDRjl3MmhuRGhUU2tHeVA2ZVNqZjBDaEFFTTJWS2FqNkVWSzJZQ1RjYWdLbEpEcDZSaVBFNDk2LXdCSmxIV0laaVdScDBUeXlFNHhpQWVhOW9mbXQ3U3RycmVGbGVZTjZuVW5wMV9n?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2026-12-07T11:04:33+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "75a3056592f881dc"
     }
    ],
    "first_seen": "2025-10-01",
@@ -3064,11 +3073,16 @@
      "date": "2026-12-04T18:26:41+00:00",
      "type": "Approval",
      "headline_id": "e1cb7d4bc5f0e8b5"
+    },
+    {
+     "date": "2026-12-07T11:04:33+00:00",
+     "type": "Approval",
+     "headline_id": "684afe2f18c2e86c"
     }
    ],
    "capacity_mw": 1000,
    "investment_usd_b": 14.0,
-   "last_news": "2026-12-04T18:26:41+00:00",
+   "last_news": "2026-12-07T11:04:33+00:00",
    "sources_count": 15,
    "confidence": "high",
    "hidden": false,
