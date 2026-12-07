@@ -245,3 +245,22 @@ def test_set_location_override_is_never_moved_back():
     rec = {"id": "x", "location": "Platte County, Missouri, US", "precision": "county", "location_locked": True,
            "news": [{"id": "h1", "title": "t", "published": it["published"]}]}
     assert reg.relocate({"x": rec}, {"h1": it}) == 0
+
+
+def test_set_location_override_moves_the_state_too():
+    rec = {"id": "x", "name": "x", "location": "DeKalb, Illinois, US", "state": "IL", "lat": 41.93, "lon": -88.75,
+           "precision": "city", "news": [], "companies": []}
+    m = reg.Matcher({"x": rec}, {})
+    applied, problems = reg.apply_overrides(m, [{"op": "set_location", "id": "x", "lat": 33.768, "lon": -84.225,
+                                                 "location": "DeKalb County, Georgia, US", "precision": "county"}])
+    assert (applied, problems) == (1, [])
+    assert rec["state"] == "GA" and rec["county"] == "DeKalb County, Georgia, US" and rec["location_locked"]
+
+
+def test_split_into_a_record_without_operator_takes_the_headlines_operator():
+    head = {"id": "h1", "title": "Ribbon-cutting ceremony held for new Amazon data center in Clinton", "published": "2026-06-09T00:00:00+00:00"}
+    src = {"id": "a", "name": "a", "location": "Mississippi, US", "news": [head], "companies": ["Amazon"]}
+    dst = {"id": "b", "name": "b", "location": "Clinton, Mississippi, US", "news": [], "companies": []}
+    m = reg.Matcher({"a": src, "b": dst}, {})
+    assert reg.apply_overrides(m, [{"op": "split", "id": "a", "headline_ids": ["h1"], "new_id": "b"}]) == (1, [])
+    assert dst["companies"] == ["Amazon"] and not src["news"]

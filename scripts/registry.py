@@ -553,6 +553,10 @@ def apply_overrides(m, ops):
                     if k in op:
                         r[k] = op[k]
                 r["city"], r["county"] = place_fields(r["location"], r.get("precision"))
+                # The state follows the new place: "DeKalb County, Georgia, US" -> GA.
+                st = fn.STATE_CODES.get(r["location"].split(", ")[-2]) if r["location"].count(", ") >= 1 else None
+                if st:
+                    r["state"] = st
                 r["location_locked"] = True  # relocate() never moves it again
                 if r.get("precision") in ("city", "county"):
                     r.pop("umbrella", None)
@@ -579,6 +583,13 @@ def apply_overrides(m, ops):
                     cos = sorted(set(named), key=lambda c: fn.COMPANY_ORDER.get(c, 99)) or list(src.get("companies", []))
                     rec[op["new_id"]].update({"id": op["new_id"], "name": src["name"] + " (split)", "news": [], "curated": False,
                                               "companies": cos, "company": ", ".join(cos)})
+                elif not rec[op["new_id"]].get("companies"):
+                    # Moving into an existing record that names no operator: take its headlines' operators (also on later
+                    # runs, when the headlines have already moved).
+                    named = sorted({c for n in rec[op["new_id"]]["news"] + moving for c in fn.find_companies(n["title"])},
+                                   key=lambda c: fn.COMPANY_ORDER.get(c, 99))
+                    if named:
+                        rec[op["new_id"]].update({"companies": named, "company": ", ".join(named)})
                 rec[op["new_id"]]["news"].extend(moving)
                 src["news"] = [n for n in src["news"] if n["id"] not in ids]
                 for n in moving:
