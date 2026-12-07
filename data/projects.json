@@ -14,7 +14,7 @@
    "state": "TX",
    "lat": 32.45,
    "lon": -99.73,
-   "status": "Under construction",
+   "status": "Operational",
    "capacity_mw": 1200,
    "announced": "2025-01",
    "notes": "Flagship Stargate campus, first buildings energized in 2025 with more under way.",
@@ -121,7 +121,7 @@
    "state": "WI",
    "lat": 42.7,
    "lon": -87.89,
-   "status": "Under construction",
+   "status": "Operational",
    "investment_usd_b": 7,
    "announced": "2024-05",
    "notes": "AI datacenter on the former Foxconn site, first phase due online in 2026 with a second phase announced.",
@@ -141,6 +141,11 @@
      "date": "2026-06-23",
      "event": "First Fairwater datacenter fully operational, ahead of schedule",
      "url": "https://spectrumnews1.com/wi/milwaukee/news/2026/06/23/construction-data-center-facility-microsoft-mount-pleasant-.html"
+    },
+    {
+     "date": "2026-06-24",
+     "event": "Microsoft’s US$ 3.3 billion Wisconsin data center goes live ahead of schedule",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTFVnblpWZzBtaGpwTTZFR19ZUHJoRGlCdUpGMWotcEJ1TmJNbklZZ2Q3Z0ZxY3dXeWtQb21rYjFzb3RnZVIxenVQdXlFeTlmS0tnSS1IbEJCQnc2UTVaUU5KU0ZRLWhhYjZjNUtFcDZ4ZHczYjY4a0hWRkJTUXhkaUZvQ3RPaEhoNXpTczdzbHQ3ZXRfdW1R?oc=5"
     }
    ]
   },
@@ -153,8 +158,8 @@
    ],
    "location": "New Carlisle, Indiana, US",
    "state": "IN",
-   "lat": 41.7,
-   "lon": -86.17,
+   "lat": 41.7003,
+   "lon": -86.5095,
    "status": "Under construction",
    "investment_usd_b": 11,
    "announced": "2024-04",
@@ -191,10 +196,17 @@
    "state": "NM",
    "lat": 32.35,
    "lon": -106.83,
-   "status": "Announced",
+   "status": "Under construction",
    "announced": "2025-09",
    "notes": "One of the five Stargate sites announced in September 2025.",
-   "verified": false
+   "verified": false,
+   "timeline": [
+    {
+     "date": "2026-10-28",
+     "event": "First Building Tops Out at the $165bn ‘Project Jupiter’ Data Center Campus in New Mexico",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQXZvVGRqSllJSVByZGZhNTNVdnhINERva0w3QjZnVmtxT29zTUk2SlR1bEs0cW5yNkUzUVFzTGtJUnZWallobDBkSUJzcUloYk9YYXgyaV9WTmV1LXFxMkctQmRPem8zelh0U3IzNTZXZ1NGNlpGTFNHNWkwWGh0cGxZaWVGNTFXVkZjYlVZZzAyQlBhVUdCYVBWdXdlQlFWcnFvQTlKTDNvRjZROEhTSm9rR2k5MFRSRGt3ZFFpZVU?oc=5"
+    }
+   ]
   },
   {
    "id": "stargate-lordstown",
@@ -241,10 +253,17 @@
    "state": "MI",
    "lat": 42.14,
    "lon": -83.84,
-   "status": "Announced",
+   "status": "Under construction",
    "capacity_mw": 1400,
    "announced": "2025-10",
-   "verified": false
+   "verified": false,
+   "timeline": [
+    {
+     "date": "2026-06-02",
+     "event": "OpenAI and Oracle celebrate first building completion at $16 billion Stargate campus in Michigan",
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMmQ4MFJPdGVhUzNZa3NFSFlERTRwY3hMcjNfNUlnZ2ZocXhzc2VKOHQ5T1VteE9uazNRX0s5Y3cyY2szNE54QXlJWWxXTGVMRV91Q0s2alBxN3FjOFRPTUM5a2gyT3ltc3RtTnpjd2F0OERCX2RJbkI5MmZSVFNGWjl3UjVubWNQZGRmNWV3NFRBTnBMemRwVU5yTzQ4RjFZcGZCZmxzamlBeTFvbEkzbUVvSS1iY2gwVXJCMEFnU3R2MzZwTVE?oc=5"
+    }
+   ]
   },
   {
    "id": "aws-richmond-county",
@@ -257,10 +276,17 @@
    "state": "NC",
    "lat": 35.0,
    "lon": -79.75,
-   "status": "Announced",
+   "status": "Under construction",
    "investment_usd_b": 10,
    "announced": "2025-06",
-   "verified": false
+   "verified": false,
+   "timeline": [
+    {
+     "date": "2025-10-31",
+     "event": "Amazon breaks ground on $10bn data center complex in Richmond County, North Carolina",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSHRRUEhneUZaRUkxa3VSWnlHeTlpMVU4cGRBaFc2NmpfbFlOZGVoUGpqaEJBbFBOMDc2N01tZ2t1U1ZMQkpWLUYzRHRYbG9NOFI2ZXpvOXVLS3d3WVd5V0xzUzZ0eDByUkgwd3JnRWdaeVVpVDdNV1ZNVGt1VmFmZUhwMEdocE5wbkFBMGRkaURKQURiT3oxbDBBTFNNMDUyUWQ0MmZncDRMWnhxWFM1dklNd1dOMnUxdzJyNVJxQ21yRjls?oc=5"
+    }
+   ]
   },
   {
    "id": "aws-pennsylvania",
@@ -306,11 +332,18 @@
    "state": "OK",
    "lat": 36.31,
    "lon": -95.32,
-   "status": "Under construction",
+   "status": "Operational",
    "investment_usd_b": 9,
    "announced": "2025-08",
    "notes": "Expansion of the existing Pryor campus plus a new Stillwater site.",
-   "verified": false
+   "verified": false,
+   "timeline": [
+    {
+     "date": "2026-06-12",
+     "event": "Lessons learned from Pryor, OK, 15 years after Google opened data center",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZEhUYWFkdldXY1JGcXEzVzZtLW1ZNE5GVGdpZ0pVR1ltMWxQYXZ4dENmZDVwSC1XWGFhbXVfcWdCd3JvTWJLeGxVTXVELUhJT0VNbHJNM2EwNWtMQUh2R2FIX0tKU01Pc3FIcktTNXZHUldpS2xYWVlCN0p5S2lVbVZ1TlRHYU11bXpxbnN3?oc=5"
+    }
+   ]
   },
   {
    "id": "google-fort-wayne",
@@ -323,10 +356,17 @@
    "state": "IN",
    "lat": 41.08,
    "lon": -85.14,
-   "status": "Under construction",
+   "status": "Operational",
    "investment_usd_b": 2,
    "announced": "2024-04",
-   "verified": false
+   "verified": false,
+   "timeline": [
+    {
+     "date": "2025-12-11",
+     "event": "Google's $2bn data center now operational in Fort Wayne, Indiana",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRXdzRWZCdzRTN05YSTFfb1pPNkhlQ1czZDBmNTh4RktsLTZ5bFVLRGx0a3VSUElxck5xQ183bGV6Q0hOR0pYSjQ2VnZGVzhSeVRHZVVKYWdkU2xXSVJxenQ1QVBaSURBbUQyT2xQWnFIUm1GcncxVFozSGdSTExmNGNiRVowMFItU05lb1lFREtUMnhPdzNDY1JfMks1Y01PUk5sR0JfeXQ?oc=5"
+    }
+   ]
   },
   {
    "id": "google-kansas-city",
@@ -504,11 +544,18 @@
    "state": "WI",
    "lat": 43.39,
    "lon": -87.88,
-   "status": "Announced",
+   "status": "Under construction",
    "capacity_mw": 1000,
    "announced": "2025-10",
    "notes": "Stargate site developed by Vantage for OpenAI and Oracle, reported at close to a gigawatt.",
-   "verified": false
+   "verified": false,
+   "timeline": [
+    {
+     "date": "2025-12-22",
+     "event": "Vantage Breaks Ground on $15B Stargate Campus in Wisconsin",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTzZWVHNGWW9zR1ZyQjNid0U4TnNJTERhVHl3SF9LcHNud1VnSnBWdl9UeG9YTG14d2VKUDhkVVQ5SVBJTmtNcXB2YmxwSjItSlIwS0h0dElPQVNmWFprQjZyTEpYaGgzRVN5dEZuOVB1Z1ZmbTExMW9JZXJjMGk1MEp3Y3BSTExXX1c4U0VHYmhIczZ0SDJGYWMzYmN2NjFXX2RlMTBiZTdrb2VYdjdrc0l1X0pJYjVSX3c?oc=5"
+    }
+   ]
   },
   {
    "id": "meta-el-paso",
@@ -573,11 +620,18 @@
    "state": "ND",
    "lat": 46.0,
    "lon": -98.53,
-   "status": "Under construction",
+   "status": "Operational",
    "capacity_mw": 400,
    "announced": "2024-11",
    "notes": "AI factory campus leased to CoreWeave; first buildings energized in 2025.",
-   "verified": false
+   "verified": false,
+   "timeline": [
+    {
+     "date": "2024-12-19",
+     "event": "Applied Digital's Ellendale HPC data center now energized",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTG93aTdVZ1hMTEVTNHdTVHN6V2NZWTNuWnF3YVpfUmJRam1kUEE0NkJRR1Q0RkF3dzlYZ1VuMHNkVXlGZ3lRUmhuSUp0UXRtblZaY0JwRUxjcXpmZF96amJhcXhUaDd1TlE5eTc4OWM2d3o3SDlTbC1ZZmlTQXdjUEo3SUR3NUFNYVozcWs4bWdCUnhjVWhJY1NR?oc=5"
+    }
+   ]
   },
   {
    "id": "google-west-memphis",
@@ -590,11 +644,18 @@
    "state": "AR",
    "lat": 35.15,
    "lon": -90.18,
-   "status": "Announced",
+   "status": "Under construction",
    "investment_usd_b": 4,
    "announced": "2025-10",
    "notes": "Google's first data center in Arkansas.",
-   "verified": false
+   "verified": false,
+   "timeline": [
+    {
+     "date": "2025-10-02",
+     "event": "Google breaks ground on $4B West Memphis, AR data center",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpWlNEYkhuMGZVQnpPdmxOS3I5YVY5eUJUUExheVBnOGstZkhvcVBpQWRQVU9ZaVUzd2tQQmFSRDE2M1Q1X0dtd2FRamt2VkZSbTVuSllmY2pJRFZCUlRmRVlMNEQ4RnNhS19aMm5Na2xsempkel9fSXZFVXRjd9IBgwFBVV95cUxNT21rQ2dSYzRHYWkwMGcyb1EwVXV5TzVZZ2VLQnlKVTNjcEFRM2s1Uzh5VGpwNlVvcDY0ak96VjNZVG1zZWhNdk40UUZzQUNPcWptc0Q5UTA0cDlwYzdfdXM2bmpCRjNnOW5MYTZVTjNBUmhERnR2c0hwc2NLWkNQRW9lRQ?oc=5"
+    }
+   ]
   },
   {
    "id": "amazon-georgia",

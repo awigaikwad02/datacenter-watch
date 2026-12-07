@@ -18,6 +18,361 @@
    "op": "merge",
    "from": "aws-walla-walla-move-2026",
    "into": "aws-walla-walla-county-wa-2026"
+  },
+  {
+   "op": "merge",
+   "from": "site-albuquerque-nm-2025-2",
+   "into": "stargate-do-a-ana-county"
+  },
+  {
+   "op": "merge",
+   "from": "site-el-paso-tx-2025",
+   "into": "stargate-do-a-ana-county"
+  },
+  {
+   "op": "merge",
+   "from": "site-el-paso-tx-2025-3",
+   "into": "stargate-do-a-ana-county"
+  },
+  {
+   "op": "merge",
+   "from": "site-bessemer-al-2025",
+   "into": "qts-bessemer-al-2026"
+  },
+  {
+   "op": "merge",
+   "from": "site-bessemer-al-2025-2",
+   "into": "qts-bessemer-al-2026"
+  },
+  {
+   "op": "set_location",
+   "id": "qts-bessemer-al-2026",
+   "lat": 33.4,
+   "lon": -86.95,
+   "location": "Bessemer, Alabama, US",
+   "precision": "city"
+  },
+  {
+   "op": "merge",
+   "from": "apple-charlotte-nc-2025",
+   "into": "apple-maiden"
+  },
+  {
+   "op": "merge",
+   "from": "apple-raleigh-nc-2025",
+   "into": "apple-maiden"
+  },
+  {
+   "op": "merge",
+   "from": "apple-nc-unnamed",
+   "into": "apple-maiden"
+  },
+  {
+   "op": "set_location",
+   "id": "apple-ia-unnamed",
+   "lat": 41.6117,
+   "lon": -93.8852,
+   "location": "Waukee, Iowa, US",
+   "precision": "city"
+  },
+  {
+   "op": "rename",
+   "id": "apple-ia-unnamed",
+   "name": "Apple Waukee data center"
+  },
+  {
+   "op": "merge",
+   "from": "nebius-mo-unnamed",
+   "into": "site-kansas-city-mo-2026-3"
+  },
+  {
+   "op": "split",
+   "id": "meta-tx-unnamed",
+   "headline_ids": [
+    "8343fff0c0be98c0",
+    "936115f05d17edc5",
+    "e1f42729a738acae",
+    "8af1769ddbbfe3ad"
+   ],
+   "new_id": "meta-los-angeles-ca-2026"
+  },
+  {
+   "op": "split",
+   "id": "meta-los-angeles-ca-2026",
+   "headline_ids": [
+    "5af77f771aade722"
+   ],
+   "new_id": "meta-tx-unnamed"
+  },
+  {
+   "op": "split",
+   "id": "meta-tx-unnamed",
+   "headline_ids": [
+    "2101a1ed74b851a3",
+    "35a859dbe9962d22",
+    "d2afa66333ebbd94",
+    "dd42488221b60f86",
+    "04caf631b022a1f4"
+   ],
+   "new_id": "stargate-abilene"
+  },
+  {
+   "op": "split",
+   "id": "meta-tx-unnamed",
+   "headline_ids": [
+    "c6dc2600cd8f51bb"
+   ],
+   "new_id": "prometheus-hyperscale-dallas-tx-2026"
+  },
+  {
+   "op": "set_location",
+   "id": "prometheus-hyperscale-dallas-tx-2026",
+   "lat": 32.7767,
+   "lon": -96.797,
+   "location": "Dallas, Texas, US",
+   "precision": "city"
+  },
+  {
+   "op": "rename",
+   "id": "prometheus-hyperscale-dallas-tx-2026",
+   "name": "Prometheus Hyperscale Dallas data center"
+  },
+  {
+   "op": "split",
+   "id": "site-dekalb-il-2026",
+   "headline_ids": [
+    "45f38e4f247a3e8b",
+    "2a136b18f44409be",
+    "b7c33b95e93a6ec6",
+    "299c009f046b794a",
+    "4fe174f3483a0f3f",
+    "b531779f9694b9d1",
+    "b38e36ae0ed7f7e5",
+    "73d962c98e8deb8a",
+    "eec5f3fddf2fff65",
+    "3694b3546ca4a7cf",
+    "bcb651b5f6661ec1"
+   ],
+   "new_id": "site-dekalb-county-ga-2025"
+  },
+  {
+   "op": "set_location",
+   "id": "site-dekalb-county-ga-2025",
+   "lat": 33.768,
+   "lon": -84.225,
+   "location": "DeKalb County, Georgia, US",
+   "precision": "county"
+  },
+  {
+   "op": "rename",
+   "id": "site-dekalb-county-ga-2025",
+   "name": "Ellenwood data center (DeKalb County)"
+  },
+  {
+   "op": "split",
+   "id": "site-dekalb-il-2026",
+   "headline_ids": [
+    "2699cac2c656bb93"
+   ],
+   "new_id": "site-dekalb-county-in-2026"
+  },
+  {
+   "op": "hide",
+   "id": "site-dekalb-county-in-2026"
+  },
+  {
+   "op": "rename",
+   "id": "site-dekalb-il-2026",
+   "name": "Endeavour Energy DeKalb data center"
+  },
+  {
+   "op": "split",
+   "id": "site-leesburg-va-2025",
+   "headline_ids": [
+    "d83a3d5b1f279e4d"
+   ],
+   "new_id": "site-leesburg-in-2025"
+  },
+  {
+   "op": "set_location",
+   "id": "site-leesburg-in-2025",
+   "lat": 41.3317,
+   "lon": -85.8497,
+   "location": "Leesburg, Indiana, US",
+   "precision": "city"
+  },
+  {
+   "op": "rename",
+   "id": "site-leesburg-in-2025",
+   "name": "Leesburg data center (Kosciusko County)"
+  },
+  {
+   "op": "set_status",
+   "id": "site-leesburg-in-2025",
+   "status": "Cancelled / Blocked",
+   "date": "2025-04-22"
+  },
+  {
+   "op": "split",
+   "id": "site-st-louis-mo-2026",
+   "headline_ids": [
+    "b07c2c0c2e47698b"
+   ],
+   "new_id": "washu-research-data-center"
+  },
+  {
+   "op": "hide",
+   "id": "washu-research-data-center"
+  },
+  {
+   "op": "split",
+   "id": "digital-realty-charlotte-nc-2025",
+   "headline_ids": [
+    "3192c5d9e164030b"
+   ],
+   "new_id": "san-diego-moratorium-2026"
+  },
+  {
+   "op": "hide",
+   "id": "san-diego-moratorium-2026"
+  },
+  {
+   "op": "hide",
+   "id": "site-charlotte-nc-2026"
+  },
+  {
+   "op": "split",
+   "id": "project-matador",
+   "headline_ids": [
+    "496a292694991076"
+   ],
+   "new_id": "site-amarillo-tx-2025-edge"
+  },
+  {
+   "op": "rename",
+   "id": "site-amarillo-tx-2025-edge",
+   "name": "Edge data center (Amarillo)"
+  },
+  {
+   "op": "set_location",
+   "id": "meta-new-carlisle-in-2025",
+   "lat": 41.7003,
+   "lon": -86.5095,
+   "location": "New Carlisle, Indiana, US",
+   "precision": "city"
+  },
+  {
+   "op": "hide",
+   "id": "site-amarillo-tx-2025-edge"
+  },
+  {
+   "op": "merge",
+   "from": "meta-mo-unnamed",
+   "into": "meta-kansas-city-mo-2025"
+  },
+  {
+   "op": "split",
+   "id": "meta-tn-unnamed",
+   "headline_ids": [
+    "a423dc017bb1e5af"
+   ],
+   "new_id": "meta-gallatin-tn-2024"
+  },
+  {
+   "op": "set_location",
+   "id": "meta-gallatin-tn-2024",
+   "lat": 36.3884,
+   "lon": -86.4467,
+   "location": "Gallatin, Tennessee, US",
+   "precision": "city"
+  },
+  {
+   "op": "rename",
+   "id": "meta-gallatin-tn-2024",
+   "name": "Meta Gallatin data center"
+  },
+  {
+   "op": "split",
+   "id": "aws-ms-unnamed",
+   "headline_ids": [
+    "93b78a7129bb110a",
+    "c7dcc935e526bba9",
+    "dbe484b510ceda4d",
+    "cb3d9cd8c16070d7",
+    "057625cfcfad2398",
+    "72af759eba537adb",
+    "ce9be9d8a5db342a"
+   ],
+   "new_id": "aws-vicksburg-ms-2025"
+  },
+  {
+   "op": "set_location",
+   "id": "aws-vicksburg-ms-2025",
+   "lat": 32.3526,
+   "lon": -90.8779,
+   "location": "Vicksburg, Mississippi, US",
+   "precision": "city"
+  },
+  {
+   "op": "rename",
+   "id": "aws-vicksburg-ms-2025",
+   "name": "Amazon Vicksburg data center"
+  },
+  {
+   "op": "split",
+   "id": "aws-ms-unnamed",
+   "headline_ids": [
+    "15336a46a2f72b52",
+    "5f1821c434742837",
+    "ab00bc2d03e2dabd"
+   ],
+   "new_id": "site-clinton-ms-2026"
+  },
+  {
+   "op": "rename",
+   "id": "site-clinton-ms-2026",
+   "name": "Amazon Clinton data center"
+  },
+  {
+   "op": "split",
+   "id": "aws-ms-unnamed",
+   "headline_ids": [
+    "afd13eb9baf5cf19"
+   ],
+   "new_id": "aws-mississippi"
+  },
+  {
+   "op": "split",
+   "id": "microsoft-wi-unnamed",
+   "headline_ids": [
+    "2c6504aef1105513",
+    "9de234ab7ee2d74f",
+    "fb093cbadc7e46e5",
+    "29a27fa3c9fa1955",
+    "ce4f833aaa89e8de",
+    "56992070cb8cab7e",
+    "00212d39238488aa",
+    "b465e1f5acce90f8"
+   ],
+   "new_id": "microsoft-kenosha-wi-2025"
+  },
+  {
+   "op": "set_location",
+   "id": "microsoft-kenosha-wi-2025",
+   "lat": 42.58,
+   "lon": -87.82,
+   "location": "Kenosha, Wisconsin, US",
+   "precision": "city"
+  },
+  {
+   "op": "rename",
+   "id": "microsoft-kenosha-wi-2025",
+   "name": "Microsoft Kenosha data center"
+  },
+  {
+   "op": "merge",
+   "from": "microsoft-wi-unnamed",
+   "into": "fairwater"
   }
  ]
 }
