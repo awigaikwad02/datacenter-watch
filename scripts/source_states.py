@@ -30,7 +30,9 @@ MIN_LOCATED = 3
 SHARE = 0.8
 NOT_LOCAL = {"Crusoe", "Entergy", "McGuireWoods", "WUSA9", "DC News Now", "Applied Digital Corporation (APLD)",
              "Pipeline and Gas Journal", "The Gazette", "The Mercury", "Leader Publications",
-             "Appalachian Voices"}
+             "Appalachian Voices", "Barron's", "Blockspace Media", "Commercial Observer", "Marvell Technology",
+             "TIKR.com", "Technology Org", "Yahoo Finance Singapore", "The Business Journal", "BIC Magazine",
+             "FOX 5 DC"}
 FIXED = {
     "Portland Press Herald - Maine Sunday Telegram": "ME", "Columbus Ledger-Enquirer": "GA",
     "decaturish.com": "GA", "WCBD News 2": "SC", "WTVG": "OH", "Maryland Matters": "MD",
@@ -43,7 +45,7 @@ FIXED = {
     "KARK": "AR", "Sioux County Radio": "IA", "San Diego Union-Tribune": "CA", "NBC 7 San Diego": "CA",
     "San Gabriel Valley Tribune": "CA", "Capital Gazette": "MD", "The Citizens' Voice": "PA",
     "Delco Times": "PA", "Denton Record-Chronicle": "TX", "Hutch Post": "KS", "Tompkins Weekly": "NY",
-    "WNDU": "IN", "The Fayetteville Observer": "NC",
+    "WNDU": "IN", "The Fayetteville Observer": "NC", "95.5 WSB": "GA", "WSB-TV": "GA", "InkFreeNews.com": "IN", "WCAX": "VT", "WTVM.com": "GA",
 }
 
 

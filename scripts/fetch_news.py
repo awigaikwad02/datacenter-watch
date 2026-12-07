@@ -258,11 +258,18 @@ STAGE_FUTURE = re.compile(r"\b(to|will|would|could|may|might|plans? to|planning 
 # An opening or completion about something other than the data center or its construction:
 # "Crusoe opens second Tulsa plant", "Texas solar farm opens to power Google data centers",
 # "Flexential completes Atlanta data center purchase", "Amazon completes its application".
+# "AG opens inquiry into Google's planned data center", "Fridley opens its files on ...", "Stream Data
+# Center Opens Dialogue on Young County Project", "Public comment period opens for proposed ...".
 OPENS_OTHER = re.compile(r"\b(plant|factory|manufacturing|hub|solar|farm|wind|substation|office|headquarters|"
-                         r"warehouse|store|school|training|recycling|pipeline|mine)s?\b", re.I)
+                         r"warehouse|store|school|training|recycling|pipeline|mine|inquir(?:y|ie)|investigation|probe|"
+                         r"file|dialogue|discussion|talk|comment|hearing|lawsuit|mouth|period|window|portal|bid|"
+                         r"bidding|registration|conversation|debate)s?\b", re.I)
 COMPLETES_OTHER = re.compile(r"^\W*(?:[\w$.,'’-]+\W+){0,4}?(application|purchase|acquisition|sale|deal|financing|"
                              r"transaction|merger|review|study|annexation|agreement|rezoning|filing|survey|"
                              r"funding|offering|ipo|loan)\b", re.I)
+# "Amazon's proposed data center application deemed complete": the thing completed comes first.
+COMPLETED_BEFORE = re.compile(r"\b(application|purchase|acquisition|sale|deal|financing|review|study|filing|"
+                              r"agreement|rezoning|annexation|survey|paperwork|process)s?\W+(?:\w+\W+){0,2}$", re.I)
 
 # Organisations. Patterns are case-sensitive whole words. A name that is also a common word only
 # matches with a qualifying next word (a "guard"): "Stream Data Centers" but not "a stream of",
@@ -1196,7 +1203,19 @@ def classify(title):
 
 
 NOT_INVESTMENT = re.compile(r"^\s*(?:in\s+)?(?:\w+\s+){0,2}(?:tax\b|incentives?|abatements?|subsid\w*|rebates?|credits?|"
-                            r"fees?|fines?|settlements?)", re.I)
+                            r"fees?|fines?|settlements?|capex\b|capital (?:plan|spending|budget|expenditure)s?\b)", re.I)
+# A company's nationwide or statewide total is not one site's investment: "part of Apple's $500 billion
+# expansion plan across the US", "Google announces Chesterfield data center as part of $9B expansion in
+# Virginia", "Amazon plans Bucks County data center as part of $20 billion Pennsylvania investment".
+# A site's own figure stays: "opens 2 data centers as part of $3.5 billion investment in New Albany".
+_SCOPE = r"(?:the\s+)?(?:US|U\.S\.|United States|America|country|nation|" + "|".join(sorted(STATE_CODES, key=len, reverse=True)) + r")"
+NATIONAL_BEFORE = re.compile(r"\bpart of [A-Z][\w&.-]*['’]s\s+(?:new\s+|planned\s+|latest\s+)?$")
+NATIONAL_AFTER = re.compile(r"^\s*(?:(?:[\w-]+\s+){0,3}?(?:across|throughout)\s+" + _SCOPE + r"\b|\s*(?:[\w-]+\s+){0,2}?nationwide\b|"
+                            r"\s*(?:additional\s+)?" + _SCOPE + r"\s+(?:AI\s+)?(?:investment|plan|commitment|expansion|pledge|"
+                            r"manufacturing|spend|program|buildout)\b|"
+                            r"\s*(?:\w+\s+){0,1}(?:investment|expansion|spend|plan|program)s?\s+in\s+" + _SCOPE +
+                            r"(?:\s*,|\s+including\b|\s+data centers\b)|"
+                            r"\s*Stargate\s+(?:AI\s+)?(?:project|program|initiative|deal|venture)\b)", re.I)
 
 
 def extract_numbers(title):
@@ -1212,7 +1231,8 @@ def extract_numbers(title):
         if m:
             out["capacity_mw"] = round(float(m.group(1).replace(",", "")))
     # "$229 million in tax breaks for a $1.4 billion data center": a tax break is not the investment.
-    m = next((x for x in MONEY_RE.finditer(title) if not NOT_INVESTMENT.match(title[x.end():])), None)
+    m = next((x for x in MONEY_RE.finditer(title) if not NOT_INVESTMENT.match(title[x.end():])
+              and not NATIONAL_BEFORE.search(title[:x.start()]) and not NATIONAL_AFTER.match(title[x.end():])), None)
     if m:
         val = float(m.group(1).replace(",", ""))
         unit = m.group(2).lower()
@@ -1239,6 +1259,8 @@ def stage_counts(status, m, title):
         # The thing that opens is named just before or after the verb, or opens the headline.
         near = " ".join(before.split()[:3]) + " " + " ".join(before.split()[-3:]) + " " + " ".join(after.split()[:3])
         if OPENS_OTHER.search(near) or COMPLETES_OTHER.search(after):
+            return False
+        if m.group(0).lower().startswith("complet") and COMPLETED_BEFORE.search(before):
             return False
     return True
 

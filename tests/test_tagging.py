@@ -215,6 +215,16 @@ STAGES = [
     ("Data center supplier opens $7.4M factory in rural Orangeburg County", None),
     ("Flexential Completes Atlanta Data Center Purchase", None),
     ("Amazon completes its application for a data center in Walla Walla County", None),
+    ("Amazon’s proposed data center application deemed complete by Walla Walla County", "Announced"),
+    ("AG opens inquiry into Google’s planned data center in Lea County", "Announced"),
+    ("NMDOJ opens investigation into Google data center project in Lea County", None),
+    ("Fridley opens its files on one of Minnesota’s biggest data center pitches", None),
+    ("Stream Data Center Opens Dialogue on Young County Project", None),
+    ("Commission opens ethics investigation into Carroll County data center project", None),
+    ("Company spending $36B on data centers in Birmingham opens its mouth", None),
+    ("Public comment period opens for proposed Amazon data center in Wallula", "Announced"),
+    ("Meta opens Huntsville data center doors amid local concerns over water and power", "Operational"),
+    ("CoreSite completes new data center to serve New York City market", "Operational"),
     ("CBJ Newsmakers: First QTS data center buildings near completion", "Under construction"),
     ("Amazon opens $11 billion AI data center in rural Indiana as rivals race to break ground", "Operational"),
     ("Microsoft data centers coming to Heath, Hebron after groundbreaking", "Under construction"),
@@ -373,6 +383,21 @@ def test_suburb_names_that_are_not_places(title, source):
     assert not it or not any(l["name"].startswith(("University", "Jones", "Oracle", "Herald")) for l in it["locations"])
 
 
+@pytest.mark.parametrize("title,numbers", [
+    ("North Carolina data center is part of Apple’s $500 billion expansion plan across the US", {}),
+    ("Data center in Waukee to expand as part of Apple’s new $500 billion U.S. investment plan", {}),
+    ("Duke Energy sets record $103 billion capital plan, fueled by data center demand", {}),
+    ("Lea County approves $130B Google data center deal", {"investment_usd_b": 130.0}),
+    ("Google announces $9 billion investment in Virginia, including a Chesterfield data center", {}),
+    ("Port Washington data center to house OpenAI and Oracle as part of $500B Stargate program", {}),
+    ("Vantage Breaks Ground on $15B Stargate Campus in Wisconsin", {"investment_usd_b": 15.0}),
+    ("Core Scientific plans monster $135M investment in Alabama data center", {"investment_usd_b": 0.135}),
+    ("Amazon Web Services opens 2 data centers as part of $3.5 billion investment in New Albany", {"investment_usd_b": 3.5}),
+])
+def test_company_wide_totals_are_not_a_site_investment(title, numbers):
+    assert fn.extract_numbers(title) == numbers
+
+
 def test_tax_break_is_not_the_investment():
     assert fn.extract_numbers("Liberty approves $229 million in tax breaks for huge new $1.4 billion data center") == {"investment_usd_b": 1.4}
 
@@ -381,3 +406,14 @@ def test_lowercase_project_name_in_sentence_case():
     gaz, _ = fn.load_gazetteer()
     assert fn.name_hint("Independence AI data center to move forward after city approves $6.2B tax breaks", gaz) == "Independence AI Data Center"
     assert fn.name_hint("The Kansas City data center plan advances", gaz) is None
+
+
+@pytest.mark.parametrize("title,source,state", [
+    ("South DeKalb residents oppose Ellenwood data center proposal", "decaturish.com", "GA"),
+    ("DeKalb extends data center moratorium through September", "95.5 WSB", "GA"),
+    ("560-acre data center proposed in DeKalb", "Shaw Local", "IL"),
+    ("Kosciusko County Commissioners say no to a proposed data center in Leesburg", "WNDU", "IN"),
+    ("Meta goes live in Temple with $1.2 billion AI data center", "KWTX", "TX"),
+])
+def test_same_name_places_follow_the_outlet(title, source, state):
+    assert tag(title, source)["state"] == state
