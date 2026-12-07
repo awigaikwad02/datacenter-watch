@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-07T20:53:37+00:00",
- "count": 784,
- "visible": 639,
+ "updated": "2026-12-07T21:53:37+00:00",
+ "count": 785,
+ "visible": 640,
  "records": [
   {
    "id": "amazon-georgia",
@@ -50922,6 +50922,60 @@
    "name_hints": []
   },
   {
+   "id": "site-licking-county-oh-2026",
+   "name": "Licking County data center ($2B, proposed 2026)",
+   "company": "",
+   "companies": [],
+   "location": "Licking County, Ohio, US",
+   "state": "OH",
+   "county": "Licking County, Ohio, US",
+   "city": null,
+   "lat": 40.092,
+   "lon": -82.483,
+   "precision": "county",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "8d92c7327c8a89d0",
+     "title": "Energy project for $2B data center campus in Licking County approved for construction",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdGgzUmpHMl9aMUI3c2xhRWUxZVROSnhJMVRGZlBDQ3RJaVpOLXJfemN3dEFmaG95WDFCQ0JHb28xRlVTZTh5Qi1QOVFEY3dQUnl4Qy1PVFV1YWQ0QXlNRE1uZU51aEhmdHhlYlduWlg4eWRMTHRpbGhRRE5mSDVhRmhqMEFzeEJyN1lDZXltVTFmR3psMDAzMEY0aFJIZHpOSFhZ?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-07T21:03:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "8d92c7327c8a89d0"
+    }
+   ],
+   "first_seen": "2026-12-07T21:03:00+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-07T21:03:00+00:00",
+     "status": "Announced",
+     "headline_id": "8d92c7327c8a89d0"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-07T21:03:00+00:00",
+     "type": "Approval",
+     "headline_id": "8d92c7327c8a89d0"
+    }
+   ],
+   "capacity_mw": null,
+   "investment_usd_b": 2.0,
+   "last_news": "2026-12-07T21:03:00+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
+   "hidden": false
+  },
+  {
    "id": "site-little-rock-ar-2025",
    "name": "Little Rock data center (proposed 2025)",
    "company": "",
@@ -57435,6 +57489,15 @@
      "published": "2026-11-21T02:00:00+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "61e8cc314b7a974b"
+    },
+    {
+     "id": "c0528a4eaff8283c",
+     "title": "Federal judge denies injunction in Pulaski County data center dispute",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWs5SlNid1EtUWlfVk16N0lUbFBCRVJaYmtGWklrLVhBQktmY01BRUV2bzhCMGhwV25aUVM3ckY2Rk5JY0JuNkY4eWtmelNJbGNsTlZLdHhFbVBLSFhwcmlRd05NOTJnakZKd2I2cF9fdVdtQUxMdEhZWHVYT0g5MExOWGdEMVNMY0dCTjc2TFpvYVYzQlA4TU5VY2xlVUhZX2h3X1NBQ201Q0NyaWp2VWNB?oc=5",
+     "source": "KARK",
+     "published": "2026-12-07T21:20:23+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "c0528a4eaff8283c"
     }
    ],
    "first_seen": "2026-01-12T08:00:00+00:00",
@@ -57480,7 +57543,7 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": 6.0,
-   "last_news": "2026-11-21T02:00:00+00:00",
+   "last_news": "2026-12-07T21:20:23+00:00",
    "sources_count": 5,
    "confidence": "medium",
    "hidden": false,
