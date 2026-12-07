@@ -2573,6 +2573,14 @@
    ],
    "locations": [
     {
+     "name": "Leesburg, Indiana, US",
+     "lat": 41.3317,
+     "lon": -85.8497,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    },
+    {
      "name": "Kosciusko County, Indiana, US",
      "lat": 41.244,
      "lon": -85.861,
@@ -2586,7 +2594,7 @@
    ],
    "state": "IN",
    "county": "Kosciusko County, Indiana, US",
-   "location_precision": "county",
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -3085,11 +3093,23 @@
    "feed": "Backfill: construction",
    "category": "General",
    "tags": [],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Glendale, Arizona, US",
+     "lat": 33.5386,
+     "lon": -112.186,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "Phoenix"
+    }
+   ],
+   "states": [
+    "AZ"
+   ],
+   "state": "AZ",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -7640,18 +7660,29 @@
    "tags": [
     "New Announcement"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Arizona, US",
+     "lat": 34.3,
+     "lon": -111.7,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "AZ"
+   ],
+   "state": "AZ",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
    "builders": [],
    "suppliers": [],
    "cluster_id": "d96c7ea894e04efb",
-   "cluster_title": "PhoenixNAP set to build its second Valley data center"
+   "cluster_title": "PhoenixNAP set to build its 2nd Valley data center"
   },
   {
    "id": "019476e6156ad1de",
@@ -8921,7 +8952,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "d96c7ea894e04efb",
-   "cluster_title": "PhoenixNAP set to build its second Valley data center"
+   "cluster_title": "PhoenixNAP set to build its 2nd Valley data center"
   },
   {
    "id": "4766f1e0b55e1f0a",

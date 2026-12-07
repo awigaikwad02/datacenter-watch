@@ -249,20 +249,21 @@
    ],
    "locations": [
     {
-     "name": "DeKalb, Illinois, US",
-     "lat": 41.93,
-     "lon": -88.75,
+     "name": "DeKalb County, Georgia, US",
+     "lat": 33.768,
+     "lon": -84.225,
      "level": 3,
-     "precision": "city",
-     "country": "US"
+     "precision": "county",
+     "country": "US",
+     "metro": "Atlanta"
     }
    ],
    "states": [
-    "IL"
+    "GA"
    ],
-   "state": "IL",
-   "county": null,
-   "location_precision": "city",
+   "state": "GA",
+   "county": "DeKalb County, Georgia, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -944,11 +945,22 @@
     "New Announcement",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Indiana, US",
+     "lat": 39.9,
+     "lon": -86.3,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IN"
+   ],
+   "state": "IN",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -1840,8 +1852,8 @@
    "locations": [
     {
      "name": "New Carlisle, Indiana, US",
-     "lat": 41.7,
-     "lon": -86.17,
+     "lat": 41.7003,
+     "lon": -86.5095,
      "level": 3,
      "precision": "city",
      "country": "US"
@@ -5047,8 +5059,8 @@
    "locations": [
     {
      "name": "Santa Teresa, New Mexico, US",
-     "lat": 36.1534,
-     "lon": -106.6795,
+     "lat": 31.8559,
+     "lon": -106.6392,
      "level": 3,
      "precision": "city",
      "country": "US"
@@ -5149,7 +5161,6 @@
    ],
    "builders": [],
    "suppliers": [],
-   "investment_usd_b": 500.0,
    "cluster_id": "4884acad96086a7f",
    "cluster_title": "Gov. Abbott: Texas poised for massive AI data center boom beyond $500B Stargate Project"
   },
@@ -5763,7 +5774,6 @@
    ],
    "builders": [],
    "suppliers": [],
-   "investment_usd_b": 500.0,
    "cluster_id": "3195170530746f5a",
    "cluster_title": "Stargate Expands: OpenAI, Oracle, and SoftBank announce five new AI data center sites, including Ohio"
   },
@@ -5891,7 +5901,6 @@
    ],
    "builders": [],
    "suppliers": [],
-   "investment_usd_b": 500.0,
    "cluster_id": "788d47c812e6f844",
    "cluster_title": "OpenAI's first data center in $500 billion Stargate project is open in Texas, with sites coming in New Mexico and Ohio"
   },
@@ -6481,7 +6490,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "585096de7cda38ff",
+   "cluster_id": "438acee9947b5d1e",
    "cluster_title": "Google withdraws rezoning proposal for 468-acre data center project in Franklin Township, Indiana"
   },
   {
@@ -8216,11 +8225,22 @@
     "Policy / Permits",
     "Analysis / Opinion"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Indiana, US",
+     "lat": 39.9,
+     "lon": -86.3,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IN"
+   ],
+   "state": "IN",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [
     "Google"
    ],
@@ -8229,7 +8249,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "438acee9947b5d1e",
-   "cluster_title": "Google withdraws Franklin Township rezoning proposal; future of potential data center uncertain"
+   "cluster_title": "Google withdraws rezoning proposal for 468-acre data center project in Franklin Township, Indiana"
   },
   {
    "id": "ae86acefb6a2c430",
@@ -8903,7 +8923,6 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "name_hint": "Temple Data Center",
    "cluster_id": "db175f01e721d32d",
    "cluster_title": "700-plus acre Temple data center could open in 2026"
   },
@@ -9160,11 +9179,22 @@
     "New Announcement",
     "AI Infrastructure"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Sulphur Springs, Texas, US",
+     "lat": 33.1384,
+     "lon": -95.6011,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -9224,8 +9254,8 @@
    "locations": [
     {
      "name": "Santa Teresa, New Mexico, US",
-     "lat": 36.1534,
-     "lon": -106.6795,
+     "lat": 31.8559,
+     "lon": -106.6392,
      "level": 3,
      "precision": "city",
      "country": "US"
@@ -9748,11 +9778,11 @@
    ],
    "locations": [
     {
-     "name": "Texas, US",
-     "lat": 31.5,
-     "lon": -99.3,
-     "level": 2,
-     "precision": "source",
+     "name": "Temple, Texas, US",
+     "lat": 31.0982,
+     "lon": -97.3428,
+     "level": 3,
+     "precision": "city",
      "country": "US"
     }
    ],
@@ -9761,7 +9791,7 @@
    ],
    "state": "TX",
    "county": null,
-   "location_precision": "source",
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -12870,8 +12900,8 @@
    "locations": [
     {
      "name": "New Carlisle, Indiana, US",
-     "lat": 41.7,
-     "lon": -86.17,
+     "lat": 41.7003,
+     "lon": -86.5095,
      "level": 3,
      "precision": "city",
      "country": "US"
@@ -13877,8 +13907,8 @@
    "locations": [
     {
      "name": "Santa Teresa, New Mexico, US",
-     "lat": 36.1534,
-     "lon": -106.6795,
+     "lat": 31.8559,
+     "lon": -106.6392,
      "level": 3,
      "precision": "city",
      "country": "US"
@@ -14935,11 +14965,22 @@
    "feed": "Backfill: announced",
    "category": "General",
    "tags": [],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Columbia County, Georgia, US",
+     "lat": 33.544,
+     "lon": -82.264,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
+   "county": "Columbia County, Georgia, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -18427,8 +18468,8 @@
    "locations": [
     {
      "name": "New Carlisle, Indiana, US",
-     "lat": 41.7,
-     "lon": -86.17,
+     "lat": 41.7003,
+     "lon": -86.5095,
      "level": 3,
      "precision": "city",
      "country": "US"
@@ -19166,18 +19207,30 @@
     "Cancelled / Blocked",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Clayton County, Georgia, US",
+     "lat": 33.543,
+     "lon": -84.357,
+     "level": 3,
+     "precision": "county",
+     "country": "US",
+     "metro": "Atlanta"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
+   "county": "Clayton County, Georgia, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "510ce66c4ecb78fc",
-   "cluster_title": "Clayton County Commission approve data center moratorium through end of 2025"
+   "cluster_id": "a8cf6714503610fb",
+   "cluster_title": "Clayton County commissioners pass data center moratorium through end of year"
   },
   {
    "id": "73bcef7ff8f738e4",

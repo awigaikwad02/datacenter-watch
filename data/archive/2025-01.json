@@ -1770,11 +1770,22 @@
    "tags": [
     "Analysis / Opinion"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Iowa, US",
+     "lat": 42.1,
+     "lon": -93.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IA"
+   ],
+   "state": "IA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [
     "Alliant Energy"
@@ -2716,8 +2727,8 @@
    "locations": [
     {
      "name": "New Carlisle, Indiana, US",
-     "lat": 41.7,
-     "lon": -86.17,
+     "lat": 41.7003,
+     "lon": -86.5095,
      "level": 3,
      "precision": "city",
      "country": "US"

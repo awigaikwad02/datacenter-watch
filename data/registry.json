@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-07T03:44:05+00:00",
- "count": 780,
- "visible": 638,
+ "updated": "2026-12-07T03:52:18+00:00",
+ "count": 784,
+ "visible": 639,
  "records": [
   {
    "id": "amazon-georgia",
@@ -193,7 +193,9 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "name_hints": []
+   "name_hints": [
+    "RTP campus"
+   ]
   },
   {
    "id": "apple-mesa",
@@ -1576,7 +1578,8 @@
    "builders": [],
    "suppliers": [],
    "name_hints": [
-    "Mount Pleasant campus"
+    "Mount Pleasant campus",
+    "Mt. Pleasant Data Center"
    ]
   },
   {
@@ -3721,7 +3724,26 @@
   },
   {
    "id": "qts-fayetteville",
-   "news": [],
+   "news": [
+    {
+     "id": "547213b46471a413",
+     "title": "QTS files to expand Fayetteville data center campus in Georgia",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUm9kTmpXN3phaVlpR2NnU0ZXRDI3NEVrR25kRnZ4R3phWjRtQ01KWUZLdnQzTnAyT2F6eUUyZDRMX0dTYWx3VE9nc2dfTDRlZ0R5UmpTaklOM214VlZGWlhrVzNZRUdLcUw1bjhhTkpobnRBd0tYMmdaY2MwUExHVlh5bm5CZG1yUTlTMmxHOXRkNDd0MGI2b24wYVF5X2ZrUXd1Q3htMVB6Zw?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2026-01-15T08:00:00+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "547213b46471a413"
+    },
+    {
+     "id": "2ed9fae1ae07c935",
+     "title": "What to know about proposed air permit for Augusta’s QTS data center",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnJqb0tXb0l0bUM3dFlhS19hdnJDM3pzcUdCWDdjUFJhX0hDR0tCRm0zWjVvV0stcnpmSURrdzJhM1piV2RiTTRhc0NPZzAxRC01dHdkb0FEaWNrcEV2V0pnVzBlRHRwOV9hSHdFYWp5SDhWUGk0QVZLVmZ0YVRKS2dialFsMFQxTnRFd18taXRFd0NqWmZIOGowOHhBZHVT?oc=5",
+     "source": "WRDW",
+     "published": "2026-12-03T23:56:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "2ed9fae1ae07c935"
+    }
+   ],
    "first_seen": "2022-06-01",
    "name": "QTS Fayetteville",
    "company": "QTS",
@@ -3753,12 +3775,18 @@
      "by": "curated"
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-01-15T08:00:00+00:00",
+     "type": "Expansion",
+     "headline_id": "547213b46471a413"
+    }
+   ],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": null,
-   "sources_count": 0,
-   "confidence": "medium",
+   "last_news": "2026-12-03T23:56:00+00:00",
+   "sources_count": 2,
+   "confidence": "high",
    "hidden": false,
    "imported": "2026-10-26",
    "investors": [],
@@ -6596,6 +6624,18 @@
      "date": "2026-12-02T16:25:16+00:00",
      "type": "Approval",
      "headline_id": "9b990fb3e1e204af"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Schuylkill County",
+     "headline_id": "e0a58149cf5424e3",
+     "from": "Berwick, Pennsylvania, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Berwick",
+     "headline_id": "386acecb6285f62c",
+     "from": "Schuylkill County, Pennsylvania, US"
     }
    ],
    "capacity_mw": null,
@@ -6603,7 +6643,21 @@
    "last_news": "2026-12-02T16:25:16+00:00",
    "sources_count": 10,
    "confidence": "high",
-   "hidden": false
+   "hidden": false,
+   "location_events": [
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Schuylkill County",
+     "headline_id": "e0a58149cf5424e3",
+     "from": "Berwick, Pennsylvania, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Berwick",
+     "headline_id": "386acecb6285f62c",
+     "from": "Schuylkill County, Pennsylvania, US"
+    }
+   ]
   },
   {
    "id": "aws-bucks-county-pa-2025",
@@ -7724,10 +7778,28 @@
    "notes": "",
    "news": [
     {
+     "id": "f8ba115a36755cc3",
+     "title": "Residents resist proposed Amazon development, data center projects in Montgomery County",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTzZOZ3pULVZmZDdFS0Jtb3hMeHVETFRlRmstcFowYzhjQjlLSnBsSTh5MlpzMG1CUnljUnNXRjlTUG5Kb3VTQzNoYmlyT1h6ajI3NEtlVDQ1VXJkZFJVRHlWMVE1dmZrcFJKX3FPeGxLdUhiTDI2YkpsZ01FS2RENXZhX3BrbXR0a0F3bHpCRkxubzBSemQ3T2tTd2FvaWFlSFViNGdCMHkyRHdpaFRobHRLTXBBQ3c?oc=5",
+     "source": "KRCG",
+     "published": "2025-12-10T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "f8ba115a36755cc3"
+    },
+    {
      "id": "02d3f3840e48baa1",
      "title": "Amazon, Missouri officials announce $10B Montgomery County data center plan",
      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbG1oM2U1d3NTdm4zQS1fejVDU1pKMTQ3b1ZHMjJTUGN5VndDVWh4TWQweVZkdDRFb0Fab1lEV3h5Q1dYWjd0SmdIdDRsNTNfUDE3am1BM1pZWS1FRGRSZHVlZE5BREJhMFkyc0ZpVHhHMHVOQjMxLU54VzRvbVZkZnlqdEIxRFRyUkdlS0E3RGpSd1RmbVdxV2xqN3NmT0czcmdJV3IwMjlWMUFFTHN1UXZ1d2FOd29LWXhjeUhRQlVCQ0Y5ZmRLMEZqcWYyT2l3RUZfWDVTMDBfdFVjaUtlREkyQ0JSSm9EcDZ2Rm5pQWNXRVF3RGNqWg?oc=5",
      "source": "KOMU 8",
+     "published": "2026-06-15T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "02d3f3840e48baa1"
+    },
+    {
+     "id": "0ac3bf286de166a8",
+     "title": "Kehoe announces Amazon to build $10b data center in Montgomery County",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOVhDQ1NaeXVJeURpdnpHay0zRFV1WUctQXpwSnlXZC1Md0k5Z0h6eFV1bGNnbFJyQUJEV1JmcVRUZXJfbGJiWlBqRXVRdTNDZGszX2tNMFFQSndIRFRkYTdlTDN3VmVRaTc5YVVsYVFZTGQ1NzFNWUhocVdsS1RETGhuS2ZHMFFBdENTcVQwWUlSRWpyNHpnRFNWbWlqdm8?oc=5",
+     "source": "KRCG",
      "published": "2026-06-15T07:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "02d3f3840e48baa1"
@@ -7778,14 +7850,14 @@
      "cluster_id": "c13dab96a5a2152e"
     }
    ],
-   "first_seen": "2026-06-15T07:00:00+00:00",
+   "first_seen": "2025-12-10T08:00:00+00:00",
    "utilities": [],
    "status": "Announced",
    "status_history": [
     {
-     "date": "2026-06-15T07:00:00+00:00",
+     "date": "2025-12-10T08:00:00+00:00",
      "status": "Announced",
-     "headline_id": "02d3f3840e48baa1"
+     "headline_id": "f8ba115a36755cc3"
     }
    ],
    "events": [
@@ -9787,6 +9859,15 @@
      "cluster_id": "4c5bcee04d80112e"
     },
     {
+     "id": "ff9f59cda806a567",
+     "title": "Curious about Eastern WA data center plan? Amazon offering open house",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ocFo1T0s1YktiQ1VyeXVoYzJIZzZ5X0RQdGlvdm92amdZZXotUFhJYWk4Y2hGckQzYmh3ODlBR0x0UWh0M0UyWEhnM2N3TjdzcFhZYUlOYV94MDUwTDhaTEJaZWxKZldVdFBJNU1sSklFQ2FR0gF0QVVfeXFMTkN2Y05WbGwtS2dfUUplODdiNFJmOU9zbGNzcDZQRUpLTVFNbHdqMC0tcEZrNVZMMGtzbnJTQ2g1S1pJMHl5V0JJRjNRaFBsWmVRbXBodU9qdldqaVFzRnRxdmMtdnZtek1EcVV6MHpPQjZlVnU?oc=5",
+     "source": "Tri-City Herald",
+     "published": "2026-07-29T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "ff9f59cda806a567"
+    },
+    {
      "id": "3de91e24cde64c47",
      "title": "Amazon will build up to 21 data centers on West Richland land it paid $264M for",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE03SHZ4NHNEMmVVYnB2SVJrQVhDNGlCRmZKWVM5MFRLSFhqTXVKU1lGeWxxYWxyQ2NUSnhvcG52Tjg2RUZZY1VzbXNzTm0tVmI5Qm1uOTdJLUVqcXpKUmN2blNRUDZFWGo1SVdzSXJfSEU0ZFNp0gF0QVVfeXFMTk02SEF5R19SU0ZSdElVWGdYMTU4Q0RXbTdING1sNVV3VEs2UVZCbzF5N1ZtM0VOSWVXOF9HdWNUaVQ5RktIOTZRWmJTT3VFOGdNZ3FwMFUydVhuQTNIZ2xBUE1DYnNJRkhBUHJENHlWek0zSXM?oc=5",
@@ -9897,7 +9978,8 @@
    ],
    "first_seen": "2025-06-09T07:00:00+00:00",
    "name_hints": [
-    "As Data Center"
+    "As Data Center",
+    "Eastern WA Data Center"
    ],
    "utilities": [],
    "investors": [],
@@ -10078,6 +10160,15 @@
      "published": "2026-03-30T07:00:00+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "e92dafef83560b91"
+    },
+    {
+     "id": "b036fdfd83f108a5",
+     "title": "Developer scraps plan for Coweta data center dubbed Project Atlas",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMzYtVGhJck9jYVM5OGNBMW1zNHFwcjVsdG5ESWVxQ0pyVGU0U3I5QmxWVEZVandQdEpkcE1KeWQxZEZVZVNiMlVnZDRUQllmWE9PZVdlM0pxdkxKVERHbWlwSEpSRy00Z2d4UUxwMjVPTkRiSFl0Q3NESTBIRWY5cE42YmNWcXlTRU9sS3luMDF0aTlaMU9j?oc=5",
+     "source": "Tulsa World",
+     "published": "2026-03-31T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "b036fdfd83f108a5"
     }
    ],
    "first_seen": "2026-01-06T08:00:00+00:00",
@@ -10110,8 +10201,8 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-03-30T07:00:00+00:00",
-   "sources_count": 2,
+   "last_news": "2026-03-31T07:00:00+00:00",
+   "sources_count": 3,
    "confidence": "low",
    "hidden": false
   },
@@ -15363,6 +15454,15 @@
    "umbrella_company": "Google",
    "news": [
     {
+     "id": "2b0d68b41bd5a60d",
+     "title": "Google announces big expansion for Jackson County data center",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOdUtLX2ltZkJlYjlmQ1ROQ0d5R1A1dmpkNTNCT3NlTG9oRm9OdFNiUnZrTjE1S3BTcHVDNlZtejNRc2dKRUZiUVY5RXNaOERINUFfbG1NNENNeVNHdXFzWFVHRTZoa3dMRk85V2s4Mmk1Ym44aVhQd0pzMU5Ja3RCQzM2NVo5Y1NuMWhiZkdhbl95cWNJNGlsZmJzR1RjXzhwVmE1U0liMDV5RllvbkpreHhWTldBNXZ2c1YyMkZjTzltVFFYRk1OZ3E5d2tmTDk3U1FrLTFEaUdSWloxYWtQbHBFVQ?oc=5",
+     "source": "rocketcitynow.com",
+     "published": "2026-06-15T07:00:00+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "2b78cef788a0f213"
+    },
+    {
      "id": "2b78cef788a0f213",
      "title": "Google announces $1.5 billion Alabama data center expansion, says it's covering energy costs",
      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd1UtSUpIaU92NGRHc1AtdGotak9TTC1LMWVOcDJ3MG5OTURVNFVDQUNjX2pMM2JCNWVRSl9mbGFVYjMyaE5mZ25Nc2E2T1JDME1WdnVEQ0lvbS1WaEVBbTM0YmRHRzg3MGR3Zml5cnk5MkphYTBWN0lKUEtvSDRLd0tmY2pkSGhrM3JSdG9mekZ0TnRCLVRadmk0X1VrbHQ3OW9IbWlR?oc=5",
@@ -15379,6 +15479,15 @@
      "published": "2026-06-15T07:00:00+00:00",
      "stage_signal": "Expansion",
      "cluster_id": "8fe76b2b3fb869f7"
+    },
+    {
+     "id": "a0918dd7890a97fd",
+     "title": "Google announces massive data center expansion in Jackson County",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVEtLWmlFVTZKM2dKWUZ3N2l4S2tSWTNRR3pDcWUwRmZEX0c3bXdpQzNzeWRTUTViY3lJRjk1VFNxMUpjdERWMkxvN3hIWjExb3R1LTVxUEota0RkTnU0TkxqMkVhRXFwYjFlYmdrXzV2Ti0xZWtyX1lSRnVNS0pVM2tQcXMzWV9DT0U3MGl5emJDZ3h1a1ZvOVdMbG43YUw3OUdNcGdQWjViOHZjT25EeG56eW1LT3hsdUhaNVJVMC1JbWFXMk5CTldQZGFTeGhyZ2hzV2RCSnp1SFZTVHU2anNvZTUzT1VWdXc?oc=5",
+     "source": "rocketcitynow.com",
+     "published": "2026-06-15T07:00:00+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "2b78cef788a0f213"
     },
     {
      "id": "e930e64706f73e8e",
@@ -15406,14 +15515,14 @@
     {
      "date": "2026-06-15T07:00:00+00:00",
      "status": "Announced",
-     "headline_id": "2b78cef788a0f213"
+     "headline_id": "2b0d68b41bd5a60d"
     }
    ],
    "events": [
     {
      "date": "2026-06-15T07:00:00+00:00",
      "type": "Expansion",
-     "headline_id": "2b78cef788a0f213"
+     "headline_id": "2b0d68b41bd5a60d"
     },
     {
      "date": "2026-06-16T07:00:00+00:00",
@@ -15424,7 +15533,7 @@
    "capacity_mw": null,
    "investment_usd_b": 1.5,
    "last_news": "2026-06-16T07:00:00+00:00",
-   "sources_count": 4,
+   "sources_count": 5,
    "confidence": "low",
    "hidden": false,
    "investors": [],
@@ -16299,6 +16408,15 @@
      "published": "2026-03-13T07:00:00+00:00",
      "stage_signal": "Expansion",
      "cluster_id": "7964a26ec3b326ce"
+    },
+    {
+     "id": "aef900a50af51818",
+     "title": "Google to invest $1 billion in WNC data center expansion",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWlBtSEZNcEdKNjlKeFl4eFBkdGJzUVZZV3FKLU1odGRLOEszb1JWUm1vMVFvQS0zTWVRbFpDWEVucHduNW1COTRwQ1ZqVFFkWHF3cS1IWnNXSGpHd012b2EwaFBaM1U0Z0RxaGk3OURNalNTdVBZS0pNbHhMdkRJTmlSMTRDY21zRTFUQlNFZF9GMGc1cjB4Rnk4VFhLN0VFc0w0OFBpUkljVS1GMjAzNTR6cnlZQTQxTFZ3RTdhMzhqODByMDRrdkw2djkzQQ?oc=5",
+     "source": "The Asheville Citizen Times",
+     "published": "2026-03-13T07:00:00+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "aef900a50af51818"
     }
    ],
    "first_seen": "2024-10-24T07:00:00+00:00",
@@ -16337,13 +16455,15 @@
    "capacity_mw": null,
    "investment_usd_b": 1.0,
    "last_news": "2026-03-13T07:00:00+00:00",
-   "sources_count": 2,
+   "sources_count": 3,
    "confidence": "low",
    "hidden": false,
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "name_hints": [],
+   "name_hints": [
+    "WNC Data Center"
+   ],
    "location_events": [
     {
      "date": "2026-11-01",
@@ -17165,6 +17285,15 @@
      "cluster_id": "c45d03e7c40c26ae"
     },
     {
+     "id": "d3b7f7b67a212467",
+     "title": "Judge rules against Botetourt County over data center agreement",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcUQ1VkRXWDBXdEVoX25YUFY4QkpWcGR3SGVfRUhMekxNRlNxRkR6ZDVLMTVnNG5uMVV6Sm16MndoVXQwSHgzbEt0TEVncjFwYXUyelhwTkhHdnNQVjR6ZkNMTkJnNEE4ZGFVWWkwRi0tZGRrLXJqblUydEZGMVA4dzA0bGpqejl0aEhud3ZDZnBNcmN6MW5uUC1MV3FUZHk1SzFtb0FUWdIBrAFBVV95cUxOaGNBdTRlcERJdWhWWXpOTWVlc2I0SUkxVWNzYkZPbUhveDZDYVlvS3dmNHBSWkFHTUhKazhUYVR6cmtJV1lXa19SX2txRlVCX0d4VGZLUUtEWWFqOWVIRjE3M211UkotT29ydHFJNHFIQ3BQWHBseW44a1lZbGlyWlFtTFhJX2ljcEk2RHJheUVsQ3B0eXFOZk5pVmk4bkc3MWp6cGNVS3VzaXhZ?oc=5",
+     "source": "WFXRtv",
+     "published": "2026-11-23T20:36:14+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "c45d03e7c40c26ae"
+    },
+    {
      "id": "de7807fb72dc9911",
      "title": "Google paused data centers in Belgium and Virginia in the same week, exposing a transatlantic AI policy split",
      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeUZMVzlhaURwZFZ2WjBtRUN2RVczMnF6RGdpcnhNRk1yY3NfOW9MeGEzN25mc2VTN1RXdERmNEQycmx1X1VsVDhCNzM5S3hTOEI0cTBJa0dVY20zd0hBbDRGS2IwWldmUk1TMkY4eDE3UVlzZFhWWVB2WnloaTdjcUw4cm50bkpwRkg4?oc=5",
@@ -17262,12 +17391,24 @@
      "type": "Moved to Goochland",
      "headline_id": "cc2165c32a3196b5",
      "from": "Chesterfield, Virginia, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Chesterfield",
+     "headline_id": "09a156f623a8f9ed",
+     "from": "Goochland, Virginia, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Goochland",
+     "headline_id": "acd091afae327c6f",
+     "from": "Chesterfield, Virginia, US"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": 9.0,
    "last_news": "2026-11-29T20:02:05+00:00",
-   "sources_count": 17,
+   "sources_count": 18,
    "confidence": "high",
    "hidden": false,
    "location_events": [
@@ -17293,6 +17434,18 @@
      "date": "2026-11-14",
      "type": "Moved to Goochland",
      "headline_id": "cc2165c32a3196b5",
+     "from": "Chesterfield, Virginia, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Chesterfield",
+     "headline_id": "09a156f623a8f9ed",
+     "from": "Goochland, Virginia, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Goochland",
+     "headline_id": "acd091afae327c6f",
      "from": "Chesterfield, Virginia, US"
     }
    ]
@@ -18248,140 +18401,23 @@
    "notes": "",
    "umbrella": true,
    "umbrella_company": "Google",
-   "news": [
-    {
-     "id": "b4a9d25bd4c346d7",
-     "title": "Google pulls Franklin Township data center plan minutes before council vote",
-     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYmlvZHJHcWlGemYwUmxSU0JuX2dvYUxTSkotMkhVOU9hcDNOTUoxcW9Wb3cteVlqYVFKSm5hOS1VR1RiOUR2aHR3SVhBTnE0OHBPS0dkUTVLcGpUVmFwaUVNbnBWWGtXSG04dmZVYlVybWZaUDljUFpCWmxyTWVyUzBnOXRZdE9fVG1xQ1ZKeVdTYU81MDF1eGp0TXV1SDZoZHBCdWsxRXctUURzVmhkMElhM1FUb1llUExXbDRiOFA2X1oxS041YnlidTBac1J0M1o4TXhCUlJnMXpfZnVTWXREcnhYbXAxX29RR3hGa0pfWkxUTDRVbDZ3cXM1NkR3a1F5Qmt0WG1mSEE?oc=5",
-     "source": "wthr.com",
-     "published": "2025-09-22T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "b4a9d25bd4c346d7"
-    },
-    {
-     "id": "d2cd2005e570351f",
-     "title": "Google backs down from proposed data center after months of community pushback",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONndfS0ttVFdDNjY4NjZjXzFkcHBiNWZRSkxrYlVzRTh0V19XVWkxNlU2ME9PS2NodnItSHFlcXBrUXlqbGVPOE5hYklzdnhkMkFibENkWWFwbXlwQmRUSDFPMjlLcDd4aHJoZ1h3STE5LWdveGpoaXhPbjZxSUIyTHRXandTYlNLQ1RtOENybFNJeE4wZENLTkhoV0M?oc=5",
-     "source": "WFYI",
-     "published": "2025-09-22T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "d2cd2005e570351f"
-    },
-    {
-     "id": "585096de7cda38ff",
-     "title": "Google withdraws rezoning proposal for 468-acre data center project in Franklin Township, Indiana",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORmYwNXcxVWs4M0V6OG1IbDZhQUM2cDBCbkFUR29zbHN6TXBFNWMyeWlERHlyUUluYkhVVm9XZHU1U0RJd2ZENTlIcXNWV0FKSjFGRmxzS1Uya2w3c1FlUEdCcjBYZE1KLWQzSWVwR09TbWxZN3dSa2hETk14RUQtelVTQ2lPNEF4cEE2V2lqRExQYnVTRVUyd3o0WjVJMHQyby1SbE05dWJOUzJLc1ZRU0IxakphZ0RHcGVJZTJxZm9yN3Q2VGg0Y3hvU280WnAtcTlydWZVdktkeHVoZ0E?oc=5",
-     "source": "Data Center Dynamics",
-     "published": "2025-09-23T07:00:00+00:00",
-     "stage_signal": "Cancelled / Blocked",
-     "cluster_id": "585096de7cda38ff"
-    },
-    {
-     "id": "c8726259d60d8786",
-     "title": "Franklin Township rejects Google data center location",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSFpPSlB2MlhuZFFKdDQ5akZtWndYWXJQbGtBSHA1bjUwWXVYaTB3am1Dbms3dWVlR0QwRFZISU5KTnQxZFcyX2g0Wlh2NVBuNWMtNWhoSXZDejYwSTZLUGRCcnNjTFpFc0RVYVNKU0ZqMVUxbjRud1FBUzZ5UGszUGxQMkV5N2kzYldweVpLYS1lUlNMMzgyVEpjM3ZGc0dtb2s4RjRBZ0JGcmZqUjRlRzlPMDF1YVZTZTNYWnJERzBXbVlwcy1icVlsdFlyZGh3ME4w?oc=5",
-     "source": "IndyStar",
-     "published": "2025-10-21T07:00:00+00:00",
-     "stage_signal": "Cancelled / Blocked",
-     "cluster_id": "c8726259d60d8786"
-    },
-    {
-     "id": "ad9e015a8cd70fb9",
-     "title": "Google confirms it is behind data center plan in rural Morgan County",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYlJrNGZCVWtXa0NHUnZvSkpYVkhXUHZ0ZWNMUzF6VmFxSmxNV01xZFpnd0FyNkZTcUo4Q3YtRVA2SktUcUxPZ3RfM3h4a1FMc0FUMHEyZFp5eFh2cWVkZnpaMnE3d0h5Z1JXek5TRU1uMTVGcEhQSlU4N2VRMzdOUDdQUGU1QWt3N0I0SkhFTUJHZEhaM3ZDYUY4MA?oc=5",
-     "source": "WRTV",
-     "published": "2025-11-06T08:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "ad9e015a8cd70fb9"
-    },
-    {
-     "id": "871c8fb81ece1100",
-     "title": "'Who is holding them accountable?' | Community concern as Google details plans for new, 550-acre data center campus in Morgan County",
-     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORFBNbDNjbGNfQWlVMzB0X2FrYnp0Ti1DSklGUWRwdEVDYUJ6TDEtTzZLYndPZlFQSS1VVnd1N2xMVVRxV2JBZTZEelhkVG1MRXVjYldvVEZfSmt3TWFBMHJrTkg0S3dCc1haSlJFRjg0X1RTbXpnZlhYQ196OHFvUS1lQkkyZjRrell5cEt4VXl5b1dXMThaMkFHQVoxTG90UTNjendjSlZ0X0czeHZyMXZxdkxXTmZTcFBnODc3SktOQ2U3WFlSbkN4bWwxX0ZMLVA5ei1lclAtV19rbEZjX0MxcnprMUFyaDdsb2g5RWg4TXlSVkJpaWt3?oc=5",
-     "source": "wthr.com",
-     "published": "2025-12-10T08:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "871c8fb81ece1100"
-    },
-    {
-     "id": "42f50cb5bf881eba",
-     "title": "AES Indiana details plan to power proposed Google data center",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc1ltREtQWkdWeHVhckZDcUNsdXJnM0NpWmM1UUdhellUdlVVZ28yeklFdXVLa0taRmFEQnlXOS1wdDNYM1ZNRDlDT3dTRDFjMl9COFVjTlpWT0RNYldRby1wTU13ajlKelBRbjhib0NuZk81UTh5V1VyUld1UnhMeEhJb2tndjdjZzQ5dGJXc0RlMTZuQS1xclhJUzhvWWdFTlVlTV9zd0ZYLXlQ?oc=5",
-     "source": "Inside INdiana Business",
-     "published": "2026-04-23T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "42f50cb5bf881eba"
-    },
-    {
-     "id": "043a0a7f07b93b06",
-     "title": "IURC approves AES plan to power Google data center in Morgan County",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUxubTNxY0c5UHJuVFE5bHZVZHFlSDF2RHlIVm9Za0l0cDhDU2M2S3cxSVdRck8tR3dRdlNaNzEtLUNmUUdzQXVLamNyUEl5S3ZXVFVDZkZ3ZE1VS0pYQnFIcm5EZURtaENPQmYxdTE4OVhYN1RBcVVpSHVLVmNobDJodGwxamNGeVR2di1VNWRRNVJVTDJPYUd3dkNuVDZiLUU3N2VNRHlBMWdDREJvMUkwX1o?oc=5",
-     "source": "Inside INdiana Business",
-     "published": "2026-10-07T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "043a0a7f07b93b06"
-    },
-    {
-     "id": "2107d73799f3aa7c",
-     "title": "Indiana approves AES plan to power Google data center in Monrovia",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDhMRWlLME45dWJCLTE4a3hEdm1BdTgwRzNabFNVUUMyYi1mUFZsRTB5MGUwQ2RBX0Q2SEF0M0lhakFIcEh4NFB3YlFuRzhQNW1GWi1EaHpKa1hZYlI1SkFUN3A1cjBhd0pBclhUbU11M2N2dGtLUk1lRmhQTkhuVUxJemZaQlNRbzl0M1ozY3d1V0lQNjJTRnRRYjBYWE1lYjBTNkN3ODhkMDQ?oc=5",
-     "source": "WFYI",
-     "published": "2026-10-12T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "043a0a7f07b93b06"
-    },
-    {
-     "id": "7a02046d8e017548",
-     "title": "‘Do you want your grandkids living here?’: Coalition, residents meet to establish game plan of activism over Google data center",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQjhqQU5HY29Hb2pzRlo4bXZuUHRLX0JIUlR5RFZja2tLb3VMU0NIN1YyRVVWVThIOVF2M2lFYXRXMVhPVU1Lam5wbEFMaWNDdEFZcGN6ZGJOWVEtQWRrVlBPUWtELTFJSC0zRERVNmhvZnNwcHlIZWJibnhEb2RObEJaRlJTc3NRTUxUbjRCdTNhMGZwUFdpZGE5LWVIZncwUTM4ZHVLZkpSRFc2SGpjbTBiYmFJZ2FpdDhOV0Z1NU5XLVpienFoYVRobHXSAdIBQVVfeXFMTkNnLTZpX0ZKZkZFa2hzWnZuOU83ZEZBZlNoNGU3V2FUX3VNV0FHZjJ3Q2t4Y29zOC1ZZEJZZ0JnYi1PUFlOdHk3WGVwemdwejdSWnVZT1NyQ1BTVFJRNER4TXlZcEl1a1hzQWNoWmdWQ0YxbU9HUkZvRUtmcHZiRWdLYVlwMjB3dXJtV19rRkswNUFpSVQzdktveTVMbkZpSnpkTDlMMkE5Y1Q4RUFDVzc3M2Z2SDJuU081TnF3VU4tZWV6ek9uQTRqMlA5Rmh0eGpn?oc=5",
-     "source": "WANE 15",
-     "published": "2026-10-26T02:56:38+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "7a02046d8e017548"
-    }
-   ],
+   "news": [],
    "first_seen": "2025-09-22T07:00:00+00:00",
    "utilities": [],
-   "status": "Cancelled / Blocked",
-   "status_history": [
-    {
-     "date": "2025-09-22T07:00:00+00:00",
-     "status": "Announced",
-     "headline_id": "b4a9d25bd4c346d7"
-    },
-    {
-     "date": "2025-09-23T07:00:00+00:00",
-     "status": "Cancelled / Blocked",
-     "headline_id": "585096de7cda38ff"
-    }
-   ],
-   "events": [
-    {
-     "date": "2025-09-23T07:00:00+00:00",
-     "type": "Cancelled",
-     "headline_id": "585096de7cda38ff"
-    },
-    {
-     "date": "2026-10-07T07:00:00+00:00",
-     "type": "Approval",
-     "headline_id": "043a0a7f07b93b06"
-    },
-    {
-     "date": "2026-10-12T07:00:00+00:00",
-     "type": "Approval",
-     "headline_id": "2107d73799f3aa7c"
-    }
-   ],
+   "status": "Announced",
+   "status_history": [],
+   "events": [],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-10-26T02:56:38+00:00",
-   "sources_count": 7,
+   "last_news": null,
+   "sources_count": 0,
    "confidence": "low",
-   "hidden": false,
+   "hidden": true,
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "name_hints": []
+   "name_hints": [],
+   "merged_into": "google-morgan-county-in-2025"
   },
   {
    "id": "google-indianapolis-in-2025",
@@ -19072,6 +19108,208 @@
    "name_hints": []
   },
   {
+   "id": "google-morgan-county-in-2025",
+   "name": "Google Monrovia data center",
+   "company": "Google",
+   "companies": [
+    "Google"
+   ],
+   "location": "Monrovia, Indiana, US",
+   "state": "IN",
+   "county": null,
+   "city": "Monrovia, Indiana, US",
+   "lat": 39.5789,
+   "lon": -86.4822,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "438acee9947b5d1e",
+     "title": "Google withdraws Franklin Township rezoning proposal; future of potential data center uncertain",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPejZNV0FqQk5Qbm1wd29QMy1rZmFVQWRvLTNYOFNjOHdCY0x0akZ3V2U1QTZRZkpZbElNUkhXR2ZfcmhSR0VQbGhkblliUDJUSUNzUEJ1aHc3Y3RjbTdraXFwbVVLMVJMY0xtVVlObHJmWU92VGcwUjU0VkZBNm95WGRVX0NBNVdqa3UzQUs3WnY4ZVZaTWMzN21wT1JibElBdlNfdDQ5TUx0ZlJ3WTUyblZpMUp1TzRnQkHSAb8BQVVfeXFMTWlfSk0zY0dzdUdqRTlTNWMzRkNaQi1pcTc4UmhwZjg1OTVrRW85MHJnWHh1SThRdjVxemF0ak1pcmtMUlRuZ3dBZXBfVlI0RWR2SS12dU5sNUotdVA0Ym5hY1pCQV82WU5Jb1Uzd0s4Tm1DTnE3RzNoZGltaVI4WDZxa1dCZWZZbFgxazNOWVFhWExXRHFiU2tHSHpxZ19uZ29RUFo0Z2lSOVZHa0gxRlFxc1JPcm9HZFVoeGlvUTA?oc=5",
+     "source": "Fox 59",
+     "published": "2025-09-22T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "438acee9947b5d1e"
+    },
+    {
+     "id": "b4a9d25bd4c346d7",
+     "title": "Google pulls Franklin Township data center plan minutes before council vote",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOYmlvZHJHcWlGemYwUmxSU0JuX2dvYUxTSkotMkhVOU9hcDNOTUoxcW9Wb3cteVlqYVFKSm5hOS1VR1RiOUR2aHR3SVhBTnE0OHBPS0dkUTVLcGpUVmFwaUVNbnBWWGtXSG04dmZVYlVybWZaUDljUFpCWmxyTWVyUzBnOXRZdE9fVG1xQ1ZKeVdTYU81MDF1eGp0TXV1SDZoZHBCdWsxRXctUURzVmhkMElhM1FUb1llUExXbDRiOFA2X1oxS041YnlidTBac1J0M1o4TXhCUlJnMXpfZnVTWXREcnhYbXAxX29RR3hGa0pfWkxUTDRVbDZ3cXM1NkR3a1F5Qmt0WG1mSEE?oc=5",
+     "source": "wthr.com",
+     "published": "2025-09-22T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "b4a9d25bd4c346d7"
+    },
+    {
+     "id": "d2cd2005e570351f",
+     "title": "Google backs down from proposed data center after months of community pushback",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONndfS0ttVFdDNjY4NjZjXzFkcHBiNWZRSkxrYlVzRTh0V19XVWkxNlU2ME9PS2NodnItSHFlcXBrUXlqbGVPOE5hYklzdnhkMkFibENkWWFwbXlwQmRUSDFPMjlLcDd4aHJoZ1h3STE5LWdveGpoaXhPbjZxSUIyTHRXandTYlNLQ1RtOENybFNJeE4wZENLTkhoV0M?oc=5",
+     "source": "WFYI",
+     "published": "2025-09-22T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "d2cd2005e570351f"
+    },
+    {
+     "id": "585096de7cda38ff",
+     "title": "Google withdraws rezoning proposal for 468-acre data center project in Franklin Township, Indiana",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxORmYwNXcxVWs4M0V6OG1IbDZhQUM2cDBCbkFUR29zbHN6TXBFNWMyeWlERHlyUUluYkhVVm9XZHU1U0RJd2ZENTlIcXNWV0FKSjFGRmxzS1Uya2w3c1FlUEdCcjBYZE1KLWQzSWVwR09TbWxZN3dSa2hETk14RUQtelVTQ2lPNEF4cEE2V2lqRExQYnVTRVUyd3o0WjVJMHQyby1SbE05dWJOUzJLc1ZRU0IxakphZ0RHcGVJZTJxZm9yN3Q2VGg0Y3hvU280WnAtcTlydWZVdktkeHVoZ0E?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2025-09-23T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "585096de7cda38ff"
+    },
+    {
+     "id": "054eb039f0c5e298",
+     "title": "Morgan County commissioners approve rezoning more farmland for data center project",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNC1EdzZ4TW1pWlpNbTJPT29YWXNhdURZY3A1aEZGNWF4QkJsaEdfTnV5cjFlblVjeGYxeHpUQUpHYTExV1RZa1RuRmgxUVNJcXNRa2J0VUJLNlZIZTVvelVhMl9idjlLaXVFeXVGRnNlTlctVXJJMUdOTEpNUHZkSDFUU20zR2ZTNVpabk5id1lTVU1XUVh2c2xmTW5Majh0SFVTRXp6RE5MNFJzMHc?oc=5",
+     "source": "WRTV",
+     "published": "2025-10-06T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "2d0fab779b8f03b8"
+    },
+    {
+     "id": "1a7a3f137a4ddcdb",
+     "title": "AES Indiana plans 1,200-megawatt substation for Morgan County data center",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeEN5WnM0bkw0Y055TlZEaWRXRXFjUWVrRzhnc3pBbzBPaXJCaHZ0V0ZUY2hRbW12NlpaSE1fNm40OHNTeVBQT2xxV0taZzVHeG5WMzVwVlhtTHhyZGJSV2tYVlNqZEhoanAzaWpQQmgxOEQ1WlplV1Z6aHVzZDBVVG5qRnlXX1dsNmR3MHdGak1mdEJoYW5xS2VXUTRaOG1aSG9N?oc=5",
+     "source": "Indianapolis Business Journal",
+     "published": "2025-10-16T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "1a7a3f137a4ddcdb"
+    },
+    {
+     "id": "86cb9c32d0ba25e6",
+     "title": "Google confirmed to be developer behind proposed Morgan County data center",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOclJLQ0ZKLUNmVUlVN0xxa1BlZDZtbzRhdTZrTS1OQzBndHdRTlJScFBwQTN5YnFFTHZuOVVuZWhxWFBzUFp4cXZVSEhDODhNbVZ6cjBPaExQTXFoN3BicGJDUzJPcTQ0ZVVUSU9NUVlUSmFOOVN2Tm1IUmxfX1lnWHQ5RUR2VmEyT1NqWDZyeXZKNmtFTHdxaFE0aEl4QTTSAaQBQVVfeXFMTVN2anhZVmZXVWJBWnFCYVZLZl8zUzd3QXJsTHJhb2VhTy13V2czOUVBQ0gyZmcyWEFRNnZPSTFlV25FSWZOaEg4dk52SUJ5OTN5Z0dwSldvVUphc3FrOExLSWY5MzZ6eEdqRzNTU0ZtVXU3aGhSOEdCSVl3Zm1yMjl4V0JGa1NEN1JCdlc4NDVrRVJkRmpBc29VbGJMT05UdS1mU2U?oc=5",
+     "source": "Fox 59",
+     "published": "2025-10-21T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "86cb9c32d0ba25e6"
+    },
+    {
+     "id": "c8726259d60d8786",
+     "title": "Franklin Township rejects Google data center location",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSFpPSlB2MlhuZFFKdDQ5akZtWndYWXJQbGtBSHA1bjUwWXVYaTB3am1Dbms3dWVlR0QwRFZISU5KTnQxZFcyX2g0Wlh2NVBuNWMtNWhoSXZDejYwSTZLUGRCcnNjTFpFc0RVYVNKU0ZqMVUxbjRud1FBUzZ5UGszUGxQMkV5N2kzYldweVpLYS1lUlNMMzgyVEpjM3ZGc0dtb2s4RjRBZ0JGcmZqUjRlRzlPMDF1YVZTZTNYWnJERzBXbVlwcy1icVlsdFlyZGh3ME4w?oc=5",
+     "source": "IndyStar",
+     "published": "2025-10-21T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "c8726259d60d8786"
+    },
+    {
+     "id": "ad9e015a8cd70fb9",
+     "title": "Google confirms it is behind data center plan in rural Morgan County",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYlJrNGZCVWtXa0NHUnZvSkpYVkhXUHZ0ZWNMUzF6VmFxSmxNV01xZFpnd0FyNkZTcUo4Q3YtRVA2SktUcUxPZ3RfM3h4a1FMc0FUMHEyZFp5eFh2cWVkZnpaMnE3d0h5Z1JXek5TRU1uMTVGcEhQSlU4N2VRMzdOUDdQUGU1QWt3N0I0SkhFTUJHZEhaM3ZDYUY4MA?oc=5",
+     "source": "WRTV",
+     "published": "2025-11-06T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "ad9e015a8cd70fb9"
+    },
+    {
+     "id": "871c8fb81ece1100",
+     "title": "'Who is holding them accountable?' | Community concern as Google details plans for new, 550-acre data center campus in Morgan County",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORFBNbDNjbGNfQWlVMzB0X2FrYnp0Ti1DSklGUWRwdEVDYUJ6TDEtTzZLYndPZlFQSS1VVnd1N2xMVVRxV2JBZTZEelhkVG1MRXVjYldvVEZfSmt3TWFBMHJrTkg0S3dCc1haSlJFRjg0X1RTbXpnZlhYQ196OHFvUS1lQkkyZjRrell5cEt4VXl5b1dXMThaMkFHQVoxTG90UTNjendjSlZ0X0czeHZyMXZxdkxXTmZTcFBnODc3SktOQ2U3WFlSbkN4bWwxX0ZMLVA5ei1lclAtV19rbEZjX0MxcnprMUFyaDdsb2g5RWg4TXlSVkJpaWt3?oc=5",
+     "source": "wthr.com",
+     "published": "2025-12-10T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "871c8fb81ece1100"
+    },
+    {
+     "id": "42f50cb5bf881eba",
+     "title": "AES Indiana details plan to power proposed Google data center",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPc1ltREtQWkdWeHVhckZDcUNsdXJnM0NpWmM1UUdhellUdlVVZ28yeklFdXVLa0taRmFEQnlXOS1wdDNYM1ZNRDlDT3dTRDFjMl9COFVjTlpWT0RNYldRby1wTU13ajlKelBRbjhib0NuZk81UTh5V1VyUld1UnhMeEhJb2tndjdjZzQ5dGJXc0RlMTZuQS1xclhJUzhvWWdFTlVlTV9zd0ZYLXlQ?oc=5",
+     "source": "Inside INdiana Business",
+     "published": "2026-04-23T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "42f50cb5bf881eba"
+    },
+    {
+     "id": "043a0a7f07b93b06",
+     "title": "IURC approves AES plan to power Google data center in Morgan County",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOUxubTNxY0c5UHJuVFE5bHZVZHFlSDF2RHlIVm9Za0l0cDhDU2M2S3cxSVdRck8tR3dRdlNaNzEtLUNmUUdzQXVLamNyUEl5S3ZXVFVDZkZ3ZE1VS0pYQnFIcm5EZURtaENPQmYxdTE4OVhYN1RBcVVpSHVLVmNobDJodGwxamNGeVR2di1VNWRRNVJVTDJPYUd3dkNuVDZiLUU3N2VNRHlBMWdDREJvMUkwX1o?oc=5",
+     "source": "Inside INdiana Business",
+     "published": "2026-10-07T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "043a0a7f07b93b06"
+    },
+    {
+     "id": "2107d73799f3aa7c",
+     "title": "Indiana approves AES plan to power Google data center in Monrovia",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSDhMRWlLME45dWJCLTE4a3hEdm1BdTgwRzNabFNVUUMyYi1mUFZsRTB5MGUwQ2RBX0Q2SEF0M0lhakFIcEh4NFB3YlFuRzhQNW1GWi1EaHpKa1hZYlI1SkFUN3A1cjBhd0pBclhUbU11M2N2dGtLUk1lRmhQTkhuVUxJemZaQlNRbzl0M1ozY3d1V0lQNjJTRnRRYjBYWE1lYjBTNkN3ODhkMDQ?oc=5",
+     "source": "WFYI",
+     "published": "2026-10-12T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "043a0a7f07b93b06"
+    },
+    {
+     "id": "7a02046d8e017548",
+     "title": "‘Do you want your grandkids living here?’: Coalition, residents meet to establish game plan of activism over Google data center",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQjhqQU5HY29Hb2pzRlo4bXZuUHRLX0JIUlR5RFZja2tLb3VMU0NIN1YyRVVWVThIOVF2M2lFYXRXMVhPVU1Lam5wbEFMaWNDdEFZcGN6ZGJOWVEtQWRrVlBPUWtELTFJSC0zRERVNmhvZnNwcHlIZWJibnhEb2RObEJaRlJTc3NRTUxUbjRCdTNhMGZwUFdpZGE5LWVIZncwUTM4ZHVLZkpSRFc2SGpjbTBiYmFJZ2FpdDhOV0Z1NU5XLVpienFoYVRobHXSAdIBQVVfeXFMTkNnLTZpX0ZKZkZFa2hzWnZuOU83ZEZBZlNoNGU3V2FUX3VNV0FHZjJ3Q2t4Y29zOC1ZZEJZZ0JnYi1PUFlOdHk3WGVwemdwejdSWnVZT1NyQ1BTVFJRNER4TXlZcEl1a1hzQWNoWmdWQ0YxbU9HUkZvRUtmcHZiRWdLYVlwMjB3dXJtV19rRkswNUFpSVQzdktveTVMbkZpSnpkTDlMMkE5Y1Q4RUFDVzc3M2Z2SDJuU081TnF3VU4tZWV6ek9uQTRqMlA5Rmh0eGpn?oc=5",
+     "source": "WANE 15",
+     "published": "2026-10-26T02:56:38+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "7a02046d8e017548"
+    }
+   ],
+   "first_seen": "2025-09-22T07:00:00+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Cancelled / Blocked",
+   "status_history": [
+    {
+     "date": "2025-09-22T07:00:00+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "438acee9947b5d1e"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-09-22T07:00:00+00:00",
+     "type": "Cancelled",
+     "headline_id": "438acee9947b5d1e"
+    },
+    {
+     "date": "2025-10-06T07:00:00+00:00",
+     "type": "Approval",
+     "headline_id": "054eb039f0c5e298"
+    },
+    {
+     "date": "2026-10-07T07:00:00+00:00",
+     "type": "Approval",
+     "headline_id": "043a0a7f07b93b06"
+    },
+    {
+     "date": "2026-10-12T07:00:00+00:00",
+     "type": "Approval",
+     "headline_id": "2107d73799f3aa7c"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Monrovia",
+     "headline_id": "2107d73799f3aa7c",
+     "from": "Morgan County, Indiana, US"
+    }
+   ],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": "2026-10-26T02:56:38+00:00",
+   "sources_count": 9,
+   "confidence": "high",
+   "hidden": false,
+   "location_events": [
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Monrovia",
+     "headline_id": "2107d73799f3aa7c",
+     "from": "Morgan County, Indiana, US"
+    }
+   ]
+  },
+  {
    "id": "google-nc-unnamed",
    "name": "Google, North Carolina (site not yet named)",
    "company": "Google",
@@ -19673,6 +19911,15 @@
      "cluster_id": "f9e9563de89d2919"
     },
     {
+     "id": "49766a8338600a1b",
+     "title": "Google unveils new Pine Island school investments at event as data center remains on hold",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMVVvVFpBZVpSbDlqcGhIcmhMR1c1ZlQ4ZGZwQlh2UmtLR0dMTFRfYVVvbDBhQmtRc0RJdV81elJJUnpnc3RfR0QyT0w2MnhqUU1EZmlJbkpFcmo3OUhuRnRKLUdNOEcxOVQwLVZGczU0RTlVRHN0bDNNeVRVTURIUDFOU1BYSS1fdHZvdHBPS1ZZYUEwZWlDVjVCQ18xR2lsWXJEZ1FDcDAtYVJpbVdJZl9kd9IBxwFBVV95cUxQZnVZLUViUkd3dmJLcmZWTUxQdXRCek1qQjlsZWNiSDIxcEJWQUxHMUlCQllTUFBUeXF1NDN0czJkeEJycEw5cXUyQ1hRY0Q5VnJfME9QMnRVSmFUYnVFcUNKOWtWRVhrNVVzRVJyTThvbGd0QnV6VHFWLXFkZkJxT2FfQmRvMzdjZ0NRY3hvY1lkUm0ybWNCcXhWdE9JdTdqc3BhVFBCNXh5VE1QRXl1WFF1RElDTzMxS1Q4TXk1Ml9nUWFOWXA0?oc=5",
+     "source": "KTTC",
+     "published": "2026-08-19T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "49766a8338600a1b"
+    },
+    {
      "id": "ab18e490f8239df9",
      "title": "Rochester Area Chamber of Commerce announces support of Pine Island data center project with Google",
      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaGFfOXFJcjM5MVpZQktxRS1KSlBLTVpnNUJWeHZPTk9PZzlOdy1ZR0l2dldUY2Z0VzBlSnM2RHFXY3Y3U1JvX2R4Y18zQlpndHJfN0VVQ2tpNUsxM0tRcG1uZjBRZHhvUmdadkxwMC1EYmhVb0c3SHFFdWs4eDZpRjlLUGVjdDhqOEx1NjQyUWpraTV3V29pXzlvVWEzVVZBTHRvV1h0RzlHT2V2OE4zRVFfZ2dkckMxTkVjTHVvWUl3SXZxaW04?oc=5",
@@ -19700,7 +19947,7 @@
    "capacity_mw": null,
    "investment_usd_b": null,
    "last_news": "2026-10-06T07:00:00+00:00",
-   "sources_count": 2,
+   "sources_count": 3,
    "confidence": "high",
    "hidden": false
   },
@@ -19829,6 +20076,18 @@
      "type": "Moved to West Virginia",
      "headline_id": "fe4f2e39572da484",
      "from": "Putnam County, West Virginia, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Putnam County",
+     "headline_id": "35321850c1d85043",
+     "from": "West Virginia, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to West Virginia",
+     "headline_id": "fe4f2e39572da484",
+     "from": "Putnam County, West Virginia, US"
     }
    ],
    "capacity_mw": null,
@@ -19840,6 +20099,18 @@
    "location_events": [
     {
      "date": "2026-12-01",
+     "type": "Moved to West Virginia",
+     "headline_id": "fe4f2e39572da484",
+     "from": "Putnam County, West Virginia, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Putnam County",
+     "headline_id": "35321850c1d85043",
+     "from": "West Virginia, US"
+    },
+    {
+     "date": "2026-12-07",
      "type": "Moved to West Virginia",
      "headline_id": "fe4f2e39572da484",
      "from": "Putnam County, West Virginia, US"
@@ -23748,18 +24019,18 @@
   },
   {
    "id": "meta-los-angeles-ca-2026",
-   "name": "Meta Texas data center",
+   "name": "Meta Temple data center",
    "company": "Meta",
    "companies": [
     "Meta"
    ],
-   "location": "Texas, US",
+   "location": "Temple, Texas, US",
    "state": "TX",
    "county": null,
-   "city": null,
-   "lat": 31.5,
-   "lon": -99.3,
-   "precision": "state",
+   "city": "Temple, Texas, US",
+   "lat": 31.0982,
+   "lon": -97.3428,
+   "precision": "city",
    "curated": false,
    "verified": false,
    "notes": "",
@@ -23831,24 +24102,38 @@
      "type": "Moved to Texas",
      "headline_id": "5af77f771aade722",
      "from": "Los Angeles, California, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Temple",
+     "headline_id": "8343fff0c0be98c0",
+     "from": "Texas, US"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": 1.2,
    "last_news": "2026-08-05T07:00:00+00:00",
    "sources_count": 4,
-   "confidence": "low",
+   "confidence": "high",
    "hidden": false,
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "name_hints": [],
+   "name_hints": [
+    "Temple Data Center"
+   ],
    "location_events": [
     {
      "date": "2026-11-01",
      "type": "Moved to Texas",
      "headline_id": "5af77f771aade722",
      "from": "Los Angeles, California, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Temple",
+     "headline_id": "8343fff0c0be98c0",
+     "from": "Texas, US"
     }
    ]
   },
@@ -27144,6 +27429,18 @@
      "type": "Moved to Indiana",
      "headline_id": "db44daa25ec68629",
      "from": "St. Joseph County, Indiana, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to La Porte",
+     "headline_id": "efb74543d09b2f57",
+     "from": "Indiana, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Indiana",
+     "headline_id": "db44daa25ec68629",
+     "from": "La Porte, Indiana, US"
     }
    ],
    "capacity_mw": null,
@@ -27158,6 +27455,18 @@
      "type": "Moved to Indiana",
      "headline_id": "db44daa25ec68629",
      "from": "St. Joseph County, Indiana, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to La Porte",
+     "headline_id": "efb74543d09b2f57",
+     "from": "Indiana, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Indiana",
+     "headline_id": "db44daa25ec68629",
+     "from": "La Porte, Indiana, US"
     }
    ]
   },
@@ -28175,6 +28484,60 @@
    "last_news": "2026-10-29T09:37:30+00:00",
    "sources_count": 1,
    "confidence": "medium",
+   "hidden": false
+  },
+  {
+   "id": "northmark-sc-unnamed",
+   "name": "NorthMark, South Carolina (site not yet named)",
+   "company": "NorthMark",
+   "companies": [
+    "NorthMark"
+   ],
+   "location": "South Carolina, US",
+   "state": "SC",
+   "county": null,
+   "city": null,
+   "lat": 33.9,
+   "lon": -80.9,
+   "precision": "state",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "umbrella": true,
+   "umbrella_company": "NorthMark",
+   "news": [
+    {
+     "id": "67677db10abdd32c",
+     "title": "NorthMark Cloud and Compute data center is under construction",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPZkpRR0pZbkhVeDViNTJPaHBIMnprYmtwbG5sZWhMZDdtdVpaS1dHTTNGLTNsRmx5X0x5TEVSVFN4U29YNC14VUhjSjNJRC11QjJhUUFNX0NOazZiRnJiV0kwa2FXYUFmcUgxb01FMUFyR2pReGxzcEQ5RkNMM3lJWVhXZkZNNVBkOHp0dm5YZkV1TEFVVnVvRjZlT3c3a25RdExBNFZvTEhtNVFtRmdCNWNrcDlsRkFfSm11RFlsSXI0SWVxbGhjcFNyRXJ1TC1aZEoyQ0haajNFbjdnbW96RTlCVFc?oc=5",
+     "source": "Greenville Online",
+     "published": "2026-07-07T07:00:00+00:00",
+     "stage_signal": "Under construction",
+     "cluster_id": "67677db10abdd32c"
+    }
+   ],
+   "first_seen": "2026-07-07T07:00:00+00:00",
+   "name_hints": [
+    "Compute Data Center"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Under construction",
+   "status_history": [
+    {
+     "date": "2026-07-07T07:00:00+00:00",
+     "status": "Under construction",
+     "headline_id": "67677db10abdd32c"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": "2026-07-07T07:00:00+00:00",
+   "sources_count": 1,
+   "confidence": "low",
    "hidden": false
   },
   {
@@ -31313,41 +31676,22 @@
   },
   {
    "id": "qts-augusta-ga-2026",
-   "name": "QTS Augusta data center",
+   "name": "QTS Fayetteville data center",
    "company": "QTS",
    "companies": [
     "QTS"
    ],
-   "location": "Augusta, Georgia, US",
+   "location": "Fayetteville, Georgia, US",
    "state": "GA",
    "county": null,
-   "city": "Augusta, Georgia, US",
-   "lat": 33.471,
-   "lon": -81.9748,
+   "city": "Fayetteville, Georgia, US",
+   "lat": 33.4487,
+   "lon": -84.4549,
    "precision": "city",
    "curated": false,
    "verified": false,
    "notes": "",
-   "news": [
-    {
-     "id": "547213b46471a413",
-     "title": "QTS files to expand Fayetteville data center campus in Georgia",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUm9kTmpXN3phaVlpR2NnU0ZXRDI3NEVrR25kRnZ4R3phWjRtQ01KWUZLdnQzTnAyT2F6eUUyZDRMX0dTYWx3VE9nc2dfTDRlZ0R5UmpTaklOM214VlZGWlhrVzNZRUdLcUw1bjhhTkpobnRBd0tYMmdaY2MwUExHVlh5bm5CZG1yUTlTMmxHOXRkNDd0MGI2b24wYVF5X2ZrUXd1Q3htMVB6Zw?oc=5",
-     "source": "Data Center Dynamics",
-     "published": "2026-01-15T08:00:00+00:00",
-     "stage_signal": "Expansion",
-     "cluster_id": "547213b46471a413"
-    },
-    {
-     "id": "2ed9fae1ae07c935",
-     "title": "What to know about proposed air permit for Augusta’s QTS data center",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWnJqb0tXb0l0bUM3dFlhS19hdnJDM3pzcUdCWDdjUFJhX0hDR0tCRm0zWjVvV0stcnpmSURrdzJhM1piV2RiTTRhc0NPZzAxRC01dHdkb0FEaWNrcEV2V0pnVzBlRHRwOV9hSHdFYWp5SDhWUGk0QVZLVmZ0YVRKS2dialFsMFQxTnRFd18taXRFd0NqWmZIOGowOHhBZHVT?oc=5",
-     "source": "WRDW",
-     "published": "2026-12-03T23:56:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "2ed9fae1ae07c935"
-    }
-   ],
+   "news": [],
    "first_seen": "2026-01-15T08:00:00+00:00",
    "name_hints": [],
    "utilities": [],
@@ -31355,26 +31699,30 @@
    "builders": [],
    "suppliers": [],
    "status": "Announced",
-   "status_history": [
-    {
-     "date": "2026-01-15T08:00:00+00:00",
-     "status": "Announced",
-     "headline_id": "547213b46471a413"
-    }
-   ],
+   "status_history": [],
    "events": [
     {
-     "date": "2026-01-15T08:00:00+00:00",
-     "type": "Expansion",
-     "headline_id": "547213b46471a413"
+     "date": "2026-12-07",
+     "type": "Moved to Fayetteville",
+     "headline_id": "547213b46471a413",
+     "from": "Augusta, Georgia, US"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-12-03T23:56:00+00:00",
-   "sources_count": 2,
-   "confidence": "high",
-   "hidden": false
+   "last_news": null,
+   "sources_count": 0,
+   "confidence": "medium",
+   "hidden": true,
+   "location_events": [
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Fayetteville",
+     "headline_id": "547213b46471a413",
+     "from": "Augusta, Georgia, US"
+    }
+   ],
+   "merged_into": "qts-fayetteville"
   },
   {
    "id": "qts-bessemer-al-2026",
@@ -31526,7 +31874,9 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "name_hints": [],
+   "name_hints": [
+    "Project Marvel"
+   ],
    "location_locked": true
   },
   {
@@ -32835,6 +33185,56 @@
    "name_hints": []
   },
   {
+   "id": "sabey-decatur-in-2025",
+   "name": "Sabey Decatur data center",
+   "company": "Sabey",
+   "companies": [
+    "Sabey"
+   ],
+   "location": "Decatur, Indiana, US",
+   "state": "IN",
+   "county": null,
+   "city": "Decatur, Indiana, US",
+   "lat": 40.8306,
+   "lon": -84.9291,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "7fc205930eae80da",
+     "title": "Washington-based Sabey aims to build 900,000-square-foot data center campus in Decatur Township",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWlBGcGlSSzZjVW5UMFdUdVE3V2diY0V4Rkl4UjBkNVVFcndGaE00d1U3dzRVbkd2MjFoam5WSkJiLTJEM3VDbGxNRXN3T1NNZG51bDQ3Y0J6c3hZNnpxR000NlhFMHo1bVdldVV3X2hkcktYTWlXekNDRkVyeUp4c2VwbmJUSXdZMzlYZm9ZcEExOVZvWmlTZGJHTjlpMURfX2ZjOUxOem9Tc3BTMUhGNjdma0owczdqZmfSAb8BQVVfeXFMTWJBUzVQbmUxampUQk1vUzNISTVOQ2oxMDVKcV9vMHd2bVlhRllHYTQ3UVcwaWVhazJ1WXRZdU14cmZjYk04UndCTkVTQWNvZmFGLTVnR0ZBRDVQRzhCT09EeUNNZVA4TldVVnVGaUZVSEVCc0NqZllrQ1FDTzJKVFRQU04zYmFuRGYyYkVRX2o3RjRKakJrN0t2QW5uc3FKbGYtOGpTamUtYkdjTVY2VlpXaHhmcGpCSTB4UTBQeW8?oc=5",
+     "source": "Fox 59",
+     "published": "2025-11-18T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "7fc205930eae80da"
+    }
+   ],
+   "first_seen": "2025-11-18T08:00:00+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2025-11-18T08:00:00+00:00",
+     "status": "Announced",
+     "headline_id": "7fc205930eae80da"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": "2025-11-18T08:00:00+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
+   "hidden": false
+  },
+  {
    "id": "sabey-indianapolis-in-2026",
    "name": "Sabey Indianapolis data center",
    "company": "Sabey",
@@ -33128,7 +33528,7 @@
   },
   {
    "id": "site-abilene-tx-2026",
-   "name": "Abilene data center ($160M, proposed 2026)",
+   "name": "Abilene data center ($160M, operational 2025)",
    "company": "",
    "companies": [],
    "location": "Abilene, Texas, US",
@@ -33143,6 +33543,24 @@
    "notes": "",
    "news": [
     {
+     "id": "81393c412d696aff",
+     "title": "An Inside Look: Abilene data center opens doors for facility tour",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZm9YU3pQMzYxVTd4N1JRR2pOa3g4V3NjWF9ScGRPYXZJUnNSQ0tHalM4WC1TbnFqeDhPZ3Q3N2Eta2pqTndHcGVGTDBUUVhRZUJ0RGhLRzRqNlFnbjU0RE40M1dJWmdUNjZjbi04YkpITTk3NU9BU1llODZTTlVWRnNKY1N4U2sxVmJMWTJrRjZsYjVucWRaV3dUa2JMZXBXSi1GYmxSQUp1Ny1KZFM4clBVakRHQXY1OGZpdkQwNNIBxAFBVV95cUxPNnBxbV9HNWRNLUNWRWI1NXRZNkIteS1WdWRpeHUyM1NBZ0hqbnZOMXVhWTZyNjlMZzlLTEIxTjliOVR0WmhZQlJXNXRDQU5Ea3B1bEl5LVp3bDZCWV9Sc3hOcnNVRUh1Tl9YMDhPU1Q5TkF6RUQ3Q25KdXhON0hBQXQtZEZtbDQxQlNEb1FVdGJZUHhqcDBmdXB2SjhEeXBuNmpNZHFPOWdaRGlVb0d4b0cyTkxCb3pPY3JXMTRsaGQ1LWV3?oc=5",
+     "source": "BigCountryHomepage.com",
+     "published": "2025-09-23T07:00:00+00:00",
+     "stage_signal": "Operational",
+     "cluster_id": "81393c412d696aff"
+    },
+    {
+     "id": "52300b9a71e44405",
+     "title": "Natural Gas-Powered Data Center Planned for Abilene",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMXJwY1VMNzEtS01SakRqMXVhel9pMURlajRhT3NPZVExNHNTQkZIbVNhT08xTC11VXBZdTdRSzJ0Y0FEb3Q0ZHJaSU9PZTBKYVpnNVRWeWItMVk3RlBpY3AtbTBxNnEzYkZRTDYxWmlPUFdMenlMd0RscnJuQ0hmMTNnR1NCS29RbktDS3p3?oc=5",
+     "source": "Texas Scorecard",
+     "published": "2026-08-04T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "52300b9a71e44405"
+    },
+    {
      "id": "80c3e547dc646c07",
      "title": "Abilene data center campus eyes $160M expansion",
      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbGIwNEpTaWQyY1d0dGsyZUF0RDFnaHI1LUZIbDNwLUVsdHBkejQ2YnJ0YUZuMGEteUNOWU5KY0VjRDRWYmFoR3lMZnZCaWtscElLQTRtM1doVFZUbl9vQXBVam5yVTRrb0xDNVFVSFRXNWFHRDFYN2RfZjZVYW1ab0J1UDRFLUVkY0ExYTBMQkpnQmhuRlBKb0tkTzR3UnFWYlZuM3VxX2toTjhCYzNDOWRUS1I2WVVE?oc=5",
@@ -33152,18 +33570,18 @@
      "cluster_id": "80c3e547dc646c07"
     }
    ],
-   "first_seen": "2026-11-19T20:10:00+00:00",
+   "first_seen": "2025-09-23T07:00:00+00:00",
    "name_hints": [],
    "utilities": [],
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "status": "Announced",
+   "status": "Operational",
    "status_history": [
     {
-     "date": "2026-11-19T20:10:00+00:00",
-     "status": "Announced",
-     "headline_id": "80c3e547dc646c07"
+     "date": "2025-09-23T07:00:00+00:00",
+     "status": "Operational",
+     "headline_id": "81393c412d696aff"
     }
    ],
    "events": [
@@ -33176,7 +33594,7 @@
    "capacity_mw": null,
    "investment_usd_b": 0.16,
    "last_news": "2026-11-19T20:10:00+00:00",
-   "sources_count": 1,
+   "sources_count": 3,
    "confidence": "medium",
    "hidden": false
   },
@@ -34828,6 +35246,15 @@
      "cluster_id": "f34a19233e82ddd3"
     },
     {
+     "id": "510ce66c4ecb78fc",
+     "title": "Clayton County Commission approve data center moratorium through end of 2025",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVmtHSVZhWGNrRFFtWmMyMkdGTFVZZHNFLXdWZncxNHFCSzVHSDZsS3h2NkgyMVBERmFyS2xqVnVCSWY1S0t6cld0eXk5X18tWm92OHpFWmdrdi1pZEhxUWhmV2RBblVacEIybTEtanVOSDhhVDFfX3RvQW1yTkVGTjV4OWRVNkVGYTIxS0RhUTRvQVR6TXJwcXowVnJxTXVKaVNha0M5MmVkNFFwTnYzSS1JM0x4SXFydDQ4SFIwRDFRbjBNb2tVYnNVelllX3RDMjFJ0gHnAUFVX3lxTE5kcU1VNlZYZkJvRzZqMGdyOU9nZkh4dmVVZ00tSFRoblFzZUNJRTZvTFFiQ1k3VkV0V2FGZldkUHlhOUJvdUNFSnJwVk5HYXBzM0pJWDVXaHlkeDU2RExWTkVTa2EyMWRFQzJYd3FYUmU1WExtX2VKcVBPdXB0clBCdHNMU0l6bUg1NERjNkdqSWN5SjhEQkpXcGpxXzJxYURMQi1za3NLX1NZM2ZaQW5ZdVY5QjFDbXFCTzh3WFA2SkpxRkJZRlVQdVpjZC1Vb3RWaVA2ejRzcWNuQjlvT0hGWVBJMUlabw?oc=5",
+     "source": "95.5 WSB",
+     "published": "2025-09-03T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "a8cf6714503610fb"
+    },
+    {
      "id": "a8cf6714503610fb",
      "title": "Clayton County commissioners pass data center moratorium through end of year",
      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQLWg5eFRhb3FOV0ZwTzdFZHo0Nlg4d3AwZnJWOWFUd1RYUTdKWFVGWndvS2NQOUZjN2sxOVJNV1g3WHdDYTQ2ZXZiUjBnVkpHNF85WklVSW9oWnZsSEN2WVhITnhXcmthbWtYZWJKRndtcUJUSUFnZ3BwNlVRMVl2NnB5VHQtSndlb25aTHpUZDVQNWluTTRYMU40djUzSUVKY0VSeEVSdnc0QTV0aWNDTUptbUIyOUo3V25DUDNwRW4wWHRrc3BtYTZObTZPSy1VZDFRc2pvVGhzNEMxcGZUTnl1Z9IB9wFBVV95cUxONTdHV21iOFh5Uk9vMG5RZVpxcU1URFAyeGFGYVJmOXlWbXdXRTlUM0ZabWhNbWhaRzdyNEdKMnpLU09ZVjVpWXpOcDBGSmNfSXh3eFJULW1rV0w3MzlfSTVBVzVCYmpaOFFhUFNBd3loZkpjdjNpRzljR1RFajhpOTBzaU10NUMxOEtaa0lETGV4amV5NXhINnIwOFFlSDlCUGd4eGRBcmdFS0RyNkhPV3NpczdNajI0X25MdE8tU0J5Y2w0b3ItaUZqZjUxbFNOQlpCdW1hRmRIWjNkQU1vb09RVkFGbDhhRExTSFdlWVVTVnhreDg0?oc=5",
@@ -34849,7 +35276,7 @@
     {
      "date": "2025-09-03T07:00:00+00:00",
      "status": "Cancelled / Blocked",
-     "headline_id": "a8cf6714503610fb"
+     "headline_id": "510ce66c4ecb78fc"
     }
    ],
    "events": [
@@ -34861,7 +35288,7 @@
     {
      "date": "2025-09-03T07:00:00+00:00",
      "type": "Cancelled",
-     "headline_id": "a8cf6714503610fb"
+     "headline_id": "510ce66c4ecb78fc"
     },
     {
      "date": "2026-11-01",
@@ -34873,7 +35300,7 @@
    "capacity_mw": null,
    "investment_usd_b": 1.0,
    "last_news": "2025-09-03T07:00:00+00:00",
-   "sources_count": 2,
+   "sources_count": 3,
    "confidence": "medium",
    "hidden": false,
    "investors": [],
@@ -41311,26 +41738,21 @@
    "lat": 33.768,
    "lon": -84.225,
    "precision": "county",
-   "first_seen": "2025-09-30T07:00:00+00:00",
+   "first_seen": "2025-07-08T07:00:00+00:00",
    "utilities": [],
    "status": "Cancelled / Blocked",
    "status_history": [
     {
-     "date": "2025-09-30T07:00:00+00:00",
-     "status": "Announced",
-     "headline_id": "45f38e4f247a3e8b"
-    },
-    {
-     "date": "2025-12-16T08:00:00+00:00",
+     "date": "2025-07-08T07:00:00+00:00",
      "status": "Cancelled / Blocked",
-     "headline_id": "299c009f046b794a"
+     "headline_id": "91a0f52ef71f963c"
     }
    ],
    "events": [
     {
-     "date": "2025-12-16T08:00:00+00:00",
+     "date": "2025-07-08T07:00:00+00:00",
      "type": "Cancelled",
-     "headline_id": "299c009f046b794a"
+     "headline_id": "91a0f52ef71f963c"
     },
     {
      "date": "2026-12-07",
@@ -41342,7 +41764,7 @@
    "capacity_mw": null,
    "investment_usd_b": 1.6,
    "last_news": "2026-11-11T01:24:00+00:00",
-   "sources_count": 5,
+   "sources_count": 9,
    "confidence": "medium",
    "investors": [],
    "builders": [],
@@ -41357,6 +41779,42 @@
    ],
    "news": [
     {
+     "id": "91a0f52ef71f963c",
+     "title": "DeKalb County approves 100-day data center moratorium",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPY3plVURXdVc2SHYzcWY4TFVETVg4Nk9YYkZaZjNEWW1KTUR3bWZRYmdvODVWU19KU0pjazNtRWZzUmdWQi1GSjNaMVpROGJfVE1uZTJvcWVtR21yeFRJbXFQd3NBdEVlTHBTeDNERGlMSmROOElCNTFSN2ZjTGtKYWxfOVBNQ1lZRFJraFV0dFVnN25ONmtrTnVqSURSTFRKTndaNVA4ci1GQ2JCa2pfVE5URDdqU1hnRlZqQ2JoN24wRVVjaVc2Y2l6T2JMUHYyb0FhTUUxVDE4dw?oc=5",
+     "source": "decaturish.com",
+     "published": "2025-07-08T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "91a0f52ef71f963c"
+    },
+    {
+     "id": "0fb86613e65b4cfb",
+     "title": "DeKalb County approves 100-day moratorium on data center applications, permits",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPUng5cXdxT3NsQndBdnRzRUptUFpBeVpNanF6b3Y4Nnd5OS1PYVdoeUY5STN0Q0d1VHBSVXpRZWVSd0ViemxvSGVZUFloamt1S3YyS0dLVkhMbHpRMzFkWTJKVnh0OTZfQ0Qwd0I1Z0Rxc0J5VHc5VlNTMmV1N1JjVFpQaTFpU2FXN2t0TU1VNTFaeXZCRGFtQjc4RE1pS3dyU1dCTWZickpoMmxQZ2trT3IxWlZxcnl4QWZ3dlRjOHR0NUo3TDNETDgxSjg5UkhiLUM2NDFSM3BFaTZ2Sk9uR2Y3VdIB9wFBVV95cUxPRU01NTk1RnZ4TzlxeTEzQkJZMU5iOERKNFlJbFhFYmdOSGhrVWlyckJwV09FMDdPT0FXMUh5R0Z1Q0lzejFoLTZqVHJITktETXd5X3h0UFh5YnpRaE43ck81Q2dkS2NxcnpMZUJmemNwNFI5d0RJNmFKQVR4Ql91N0JZTEVfQXgwSnBFdFRxbHVjOEJCaFVsamJvYmJhRWw5ci1qS18zWTZRQm53SGRQbTRPZE9NSVFMNUNJTE1ER1I1VzR3TnRjc2JUMHNNaW5KeUF2QTZJMzZ6VVoxaUdrS3hGRzMtaWpEQ1gtaTRUeHVVVW9HZXJ3?oc=5",
+     "source": "WSB-TV",
+     "published": "2025-07-09T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "91a0f52ef71f963c"
+    },
+    {
+     "id": "85da7897804ab310",
+     "title": "DeKalb County pauses new data centers for 100 days",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQTUwMkJhSTA3WmdQMUNINTFJYmRnNkFMd19WOS1TcDhKbmp5QUsteWhJNTNwZDBxUkIwc3dhMDRQODhESDIzSXVuS1JwWlBxeHNNQU45T2ZsTHMwd0pzQzdqU010MXI3Q1hHZWpkei1RUktHNTNXOWp2RXN4d3lvLVlTSHJLeUxpcWo1dnZlLVA4VlVnWmNlM0NadjlFc3Q5Zy1CWHoteWVKZ2hEZ016QzRDWjJmRVpLSFd3?oc=5",
+     "source": "11Alive.com",
+     "published": "2025-07-09T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "85da7897804ab310"
+    },
+    {
+     "id": "50408c2ec4925af2",
+     "title": "DeKalb County plans zoning amendments for data centers",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcmJicUZXQ2NBLXpfaDhwV2ZPT3Q5R0lZOUtOX1ZEWG5Jbk84SUVIMEQyajc5RXZlVHJRY3k4aFZpSURoZWFOM2VabVV2WjFqV3p1d3p2aDVFTXk1QjZ3UEtmYzFqNjk5QURlSzJPczNCMUtmYmxnQmwxOWNKZ1RNbHF2alV6TnhrOU9KcFJvc0NxU0pISThpb3BZRGwxamVTeGFHeDV6RU9NTHR5TUk1RmVTYnlQTzZmaEQyN0xvUDJXei1Gd2hqWG4wVTlVblFqdHNMY0lzTQ?oc=5",
+     "source": "decaturish.com",
+     "published": "2025-07-31T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "50408c2ec4925af2"
+    },
+    {
      "id": "45f38e4f247a3e8b",
      "title": "1 million square-foot data center proposed in South DeKalb",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQU0NxTm1SWWhmUDA0b0RtTUQwenVwVlhUd1Q3NU8zZU1OTXJkX0pEaTh1RXN4OXhybDk0eHZoM2tkTUhmNUlkVjQ3Wi1oNjlKbFZsVUhYZWg2eFItbW5FYnRqcTVIUTNEYmVKTXRrZVAySkhHZ1E1M1FTNnNzemJIeFlWN050Yk9BZ3JVVjB4dWExODdHTWpKcVZCLVhncS1TUnZDTnUtMjc1Vl9VdTFhNUdJS3FQejl6OGlic1hwNnRYd1ZwdE5QdFVxRUszWWFTcU90cXlmRlA5OVg2?oc=5",
@@ -41364,6 +41822,15 @@
      "published": "2025-09-30T07:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "45f38e4f247a3e8b"
+    },
+    {
+     "id": "28be8e703cd2852d",
+     "title": "DeKalb County to hold town hall on proposed data center regulations",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWl9lNndkdm03UWhSM29BR3RvaFJ2bXkzcGpMNGZ1T3BrejdwbTBHNWVMcVlxZmphVGo0eGIzcWNqeDlSVFc3YnVtVTVFc3dQdHZLUGtMQXIwa2ZZREhqRWtRS2tycGxOLTVJdXZ0aGc4eDBmNkliWFZha1NCX0wyZF9UTWZhNjFfSzZEN3pWblNwRENtODYzSlZzMmEzUkUxanJIaXFVRGVkNnlQa3RJVVZ2dzBGVkdpdkpxQnVmVU12OEYtYU1CNmhPbXR3VkMxaGfSAeYBQVVfeXFMTjRSek4tcVlPNWhrd2dHNklwWEVmQ1lKNzVGdnFlcUFrRHZpRjZrcUF3a2YwalE0V3c3RjAwOF9qSXlLRHNDOGdXZmdtZnhNcW0yQ1R4QjcyS1Vsb01wRVpRcFBjUHlnWTFFUVlRQTJwdDRRaDZSNjdQY1N5ZmFkeXhjSVZfa1MxZkh0a185SmJmVjdxWUF3M0Q3WklMM0NTWHp6ZllxZTdpRWxKTXJYRkE2NEhnektXcEI4ajB3QUx0OHBwbjRJcE4tc1dwOG9SWVQwNUNBcUlLUmpRRmNvMkk0dC0tUGc?oc=5",
+     "source": "WSB-TV",
+     "published": "2025-11-12T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "28be8e703cd2852d"
     },
     {
      "id": "2a136b18f44409be",
@@ -41384,6 +41851,15 @@
      "cluster_id": "2a136b18f44409be"
     },
     {
+     "id": "e03e7549ed7a86ee",
+     "title": "DeKalb County neighbors rallying to fight against proposed data center",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNOUZsQjJRYmJOWTZTTllEQzkwbURRTGdRNmU1QV9Va2U1d2FSelFMc1RCOWdqMWNSQWhqTThwc3Y4SFZJN0pXQVRWZGdrZ1FnT1p6S05jZXRsT1VzYmtsYTJFVVRtTURoN0o4MklNLXFLdzJTUWpKRVdPRE1KTFd6aG0xUUVCRTlyUms4WERpZkpIcURyWVFaOUVMVndFSkRaU3cwdmwwWnBjMVduUGJEaE9QNTV6LUhXUVRKS2R4ZUxka1pDNGZYdFBPZDN5TjV0N3NJc3FUY0pBZ9IB7gFBVV95cUxPM2U1N1RpdG03c2V2UXk1QzhLeGtGWjlYckJ0Zkc3cXdkZk90b3loMFNFMWt4MnRyMWtvMklLeFp4RUZFMHlmUk5EbHJWS09kZEZSOTFCZlJGNnI0QlRHb2RCVk52YmFVQzBOVF9QZENrbHRFTmtMVFNVdTlDYXJNb1JjcnpNLXJXWGJrT25ucjNLcWZKMkpVbE8tQ3p1V2FjX2h1Zno2US1Hb3F2SmgzM19NMU5tYUJaNVVhUjdhWlZJbWJaTTdzckF5a2FwUEI4LXNWWDV3STNqSVhRYmFKTUdjbE11ekNJNEtRcDdR?oc=5",
+     "source": "WSB-TV",
+     "published": "2025-12-09T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e03e7549ed7a86ee"
+    },
+    {
      "id": "299c009f046b794a",
      "title": "DeKalb extends data center moratorium 6 months",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOV9abHM4WmZaczlCUzUtZnh3SExYWGlkbDdlUHE3N2w4MW5DbHRfb2FFdlE1c0dITXRVQVI4VWVNSW9abTZLNXZ1M0NHamdOTnlIN2tkLThHNlJJc2dxWmNxOExYOWNxaGRQai1OLXpoSEl5MktsRmtNelpYd2psajFKbkNjXzg?oc=5",
@@ -41391,6 +41867,15 @@
      "published": "2025-12-16T08:00:00+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "4fe174f3483a0f3f"
+    },
+    {
+     "id": "3e4a1f920364c140",
+     "title": "DeKalb County extends data center moratorium amid public health concerns",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yZWxJYk1PQ1liQ0FCZjgyUGctNjNTNFBXTkZhTVdFY3dRaGc0SGR1QWlEMWlSMVdJT2dHOXgzV1hTQ0tHemd3UkhjSTN1SUV4WWRRUkk2MFRJbTdhVzNmTmJQc1BUOW1aMkZQWThhbl94bExxbnltRW5uY3VFQQ?oc=5",
+     "source": "Rough Draft Atlanta",
+     "published": "2025-12-16T08:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "25dca23112b7a020"
     },
     {
      "id": "4fe174f3483a0f3f",
@@ -41402,6 +41887,15 @@
      "cluster_id": "4fe174f3483a0f3f"
     },
     {
+     "id": "0a233f15766b045e",
+     "title": "DeKalb County's proposed data center regulations explained",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZXkyN0taNWZGZXQ5ZWpTd1dmLWdWUGY5M2sybkFIYVE4M0x2WHp1QmFLOVdHYmx3dXhaLTFZZTFKTUpaUV9hZEw3MU9MNDMyRktuTmlpVzRkRy16dExKalRUNWlKeTBkMU1VWElGdk9ETTRQcVdzeUwtYmNycm5RQ0xSdmtrNzQtUmRtRUVmTFd6ZnM0SF9IYTd5d3VtZzNUMjAzSklGSkJVRS1XSmt6WVNFdUg0dEV3dzZCR3pSNHJaM3lUYUtxQkpOd2pfb3dka3oxeG1lOVdBWTQ?oc=5",
+     "source": "decaturish.com",
+     "published": "2025-12-17T02:21:51+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "25dca23112b7a020"
+    },
+    {
      "id": "b531779f9694b9d1",
      "title": "DeKalb defers Ellenwood data center proposal to July",
      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTzZyRVBJdGM2bTZzR3paV2hJanpKVDl3OXpVVnpqbklVam0tcFlRZ1JaYThOUThGb281T2dqT0NITzZfQS1rdVFNbHVNRWxqVEJfODNqVHpUaUh4ZnBYa0plV1NmcTVLb0dnTWdsUlFteFV0dFoxV3BVS2Y1WTlxSkxpUktaY3hTX2R6dkxxN2JsMW92QkJEYXVpbEU4SE1rb1lKTm0wdTVjdnk3anhCT3BUSmdySjNVbnNlOC1aWlpkeEZnOVFST1hUU1JFQXhtUWRMNkMzTzE?oc=5",
@@ -41411,6 +41905,24 @@
      "cluster_id": "b531779f9694b9d1"
     },
     {
+     "id": "0a3a6978a1534e2e",
+     "title": "DeKalb County extends data center moratorium another 100 days",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdU91R0MxT3d5MWdEcU5HdUNyQ0JnQlo4d0pLY1gyakR3elNJYUxDZDVLNTJGazNBMjNuVklMeVhBU0hvYnh6QnluazZ1THUwSWNmemo5ZENKZVdrQVNnYUM4YUlrUk16ekd0UTVzMnl2WlVEMDVnWUs1WW1SMkNwUTFlTTVDTUFiVGUtbERFRHI5OWJ2dDZfeGVLdTVJeWlqXzlOemRmUkNaX3pGdDh5S0N6cWpNN3F4UE1TX2ZJV3pYUndFODBhblVudElhclVQNWfSAeYBQVVfeXFMTVREOEpHeWpTcTBhcThNZUtvUXhoVnU2TWg3QUdIbVB4ZDlUcmRLZTg4WFU2RFoxN3AzMlNyZ2MzNzhuYjh6SDVYTm8yOTdJdFNmT0RoSDFmWTJlSEE4d05NVFUyalI5dmpSUHRVczRsNDdVTlotU1JOdkQ5bUhYYjJid0dUbEVJLVJWNzM3ajNFNGdXWWx1OWptTVVYYkVJc0prWDhxcm1fbnphZnU0ZUo2NTdBUUp6RHdGTzBXX0dnR2E4TEJkdW5hTUxPcnNlU2wtTW8ydldfZlkxVmx5RWtWR2dmU0E?oc=5",
+     "source": "WSB-TV",
+     "published": "2026-06-09T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "4cc914ee918d4fd1"
+    },
+    {
+     "id": "91ac831ed265b1dc",
+     "title": "DeKalb County extends data center moratorium",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX2NzRXVwRkVvSDl3cjhRYlZwdlhsdkhjNXg1cVZpU2hWZzlRLXJDaG1VMFIyU0xVcjRKRGU1Q2tFendRTnhxUnB4ZUhlOGhDOVE1T3lwZFF3Nl9aQUU5dFdld09fMEk5S0YxbGZlUmltWDdGbGQ1STlGQ0NtVE9FalVaVXBCQ0MzV3R0VkhYY29QdFE?oc=5",
+     "source": "Atlanta News First",
+     "published": "2026-06-09T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "4cc914ee918d4fd1"
+    },
+    {
      "id": "b38e36ae0ed7f7e5",
      "title": "DeKalb extends data center moratorium through September",
      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYjR2T0k5MDNRMVFyTkoyX0ppRVJ5UDBOU09iYnQ1UHdsX0s1MHo0OEoyRGVrYWpQQzhlb2tYbEhWVlJuczhfQ0hCMmdneS1hT21XN0JzVUM3dEdMVnBaNnZKaXI0X3ppdklyQUlLZHhZMENjMDZYQkFGeEU1RzBMcEg1UEhYamQtNHBMTXdtN21JNElUZlRyb2Z5R1F4elJha2ViUWROejR6ZFpHVkY5eEFGYXhIT2p3V3h30gHPAUFVX3lxTE5kSXVXZGNZNHRWWGJ3TENxQzRwSHotU1dpQjNTa3lxdTI1UzlrNm9CRXVfSzh1N2RCd2QwUFBBZ2pKMUFtUzVtOEZZeVpPSFlHTnoxZHF2bzB2ai1aUUV2ekdKTGlKVlpJUmQ5Z1hsOVdxRnU2ZHBKVk95RVRXVkY3S3RRa2VVS1M5bzQ3d2ttR015SnQtNkpfVU56LW4wSWRWbGZ6Z1VPNGEzYi1BSnpPQ2J2aUZWWE1NaFE5aWFuVWdMX0VsTVJWMmgxajc5Zw?oc=5",
@@ -41418,6 +41930,15 @@
      "published": "2026-06-09T07:00:00+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "b38e36ae0ed7f7e5"
+    },
+    {
+     "id": "2994ab6b9a1395e6",
+     "title": "DeKalb County Commission extends data center moratorium",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVi03ZnNIeXctR1ZldFdSLXV4b1RFQ3ZabHZoT09rUjVSd09MR2NRRWNmb0l3M3lDcE1mVU5JTUJ5a3l3cWV1WXFYT1plQ0M3WVoxZGRtVnVENEtCZ1FmczVNYU9DN1djMjNycVMzRXpfQlBxS1RoX2lkbDJOUWl2RDNYQQ?oc=5",
+     "source": "WABE",
+     "published": "2026-06-10T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "4cc914ee918d4fd1"
     },
     {
      "id": "73d962c98e8deb8a",
@@ -41447,6 +41968,24 @@
      "cluster_id": "3694b3546ca4a7cf"
     },
     {
+     "id": "bbca38f236df65e8",
+     "title": "Production studio in DeKalb County wants to build data center, filing an appeal",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOamVpbDlPV193dE12RkZuajFvOFdtUC1kMTZWTjVmSURtV0pEWGIwcFQ3OUhxbkw3YWgtVGV2blMwb1lmaUpCS01JTGVFdXFjcEFEREx1elJjR0RMTlhYb3gxUWJ1c0pPVHhlVnRvc0RCM1dvSXNDZUV0V2ladkc3MzZDa1V4cEVpZGdoQnFaV0ZHZm9hNmZLZ3c4UjNqZ1h4LVhLOU92dkRWX21kWGV2NzVUZFp3QzNHa1dqekpZbTRDUl9zUkliLVNUdDNFbHFXbzZzV3dSZVUxZw?oc=5",
+     "source": "11Alive.com",
+     "published": "2026-09-02T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "bbca38f236df65e8"
+    },
+    {
+     "id": "8a303f544195d729",
+     "title": "DeKalb County board affirms denial of data center proposal",
+     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVmF4QllTWTVvOGRqSk01TnIxSkpZRWdON2paLVZZakNxMzJINVlHWUdEMy1PZE9McUx2OTdkb3hqa0U3LTFIZjBIc3hCY0F4YUVmcTZEWmdkNllfenFDZUV5dUctd2JMNC1YNXFFVG92ZGE5YUNhNXNGV2dkckZYYTdNdWtOem1Tc240dFBlOGlsSDN5TDI2X0k4RWVvS3NHblHSAbYBQVVfeXFMUE9rT1p2YUhEUFczbVB2QWdIWU55b1hoaDkyXzBWVnpWWS1CLXdTUlZmTkc5SGtKNFRXd0lqSDVOaXN5NExVSFd6MzhidmR5YVpFSU5zbmQzZm1DZnVjQ1BNV0JtU2ZFVWtrTGlMZ0s4bzdaeUFPUDV5TGVpSWdOSGhrWU95M2FZdjBEVU5GLWtyeXFhS25SN2NCTEtYQXBXdjVod0MxRkNYc05VUHlGVTZZY0tKREE?oc=5",
+     "source": "Atlanta News First",
+     "published": "2026-09-09T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "8a303f544195d729"
+    },
+    {
      "id": "bcb651b5f6661ec1",
      "title": "DeKalb data center proposals stall amid debate over studies",
      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX2F4Yk9WN1ZTVGZuZjdUaW40MjRVOUx0LXdQaW9FcFd5OHVrTjdtVVQ1YnRFNTd4cE9KZUdxdWZ6M3VkeF9GMFlnRG9tQm1TS056cFYtTmF5c2JZV3QtaXcwcWpmNlA0eVZtRWh4WEFZVHZrdzhmX1pQalZ5cXQ4RjJmUEMtY0ZBdmhKenJpdWlNVUVCdXhpX1FXYWdTRFpiX090aDlYMEJNYWhScEdOT0JNZ01wYVBTWEh5ZV92cFpwQVZycTJwa0RuNDVtV1pEelA0Q3A1LTAtWXF1X3kzY0hB?oc=5",
@@ -41459,7 +41998,9 @@
    "curated": false,
    "location_locked": true,
    "renamed": true,
-   "name_hints": [],
+   "name_hints": [
+    "Ellenwood Data Center"
+   ],
    "hidden": false,
    "notes": "",
    "verified": false
@@ -41529,20 +42070,57 @@
    "verified": false
   },
   {
-   "id": "site-dekalb-il-2026",
+   "id": "site-dekalb-il-2025-endeavour",
    "name": "Endeavour Energy DeKalb data center",
    "company": "",
    "companies": [],
-   "location": "DeKalb County, Georgia, US",
-   "state": "GA",
-   "county": "DeKalb County, Georgia, US",
-   "city": null,
-   "lat": 33.768,
-   "lon": -84.225,
-   "precision": "county",
-   "curated": false,
-   "verified": false,
-   "notes": "",
+   "location": "DeKalb, Illinois, US",
+   "state": "IL",
+   "county": null,
+   "city": "DeKalb, Illinois, US",
+   "lat": 41.93,
+   "lon": -88.75,
+   "precision": "city",
+   "first_seen": "2025-09-02T07:00:00+00:00",
+   "utilities": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2025-09-02T07:00:00+00:00",
+     "status": "Announced",
+     "headline_id": "f73da952db23f55d"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-09-02T07:00:00+00:00",
+     "type": "Approval",
+     "headline_id": "f73da952db23f55d"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to DeKalb County",
+     "headline_id": "bcb651b5f6661ec1",
+     "from": "DeKalb, Illinois, US"
+    }
+   ],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": "2025-11-28T08:00:00+00:00",
+   "sources_count": 1,
+   "confidence": "low",
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "location_events": [
+    {
+     "date": "2026-12-07",
+     "type": "Moved to DeKalb County",
+     "headline_id": "bcb651b5f6661ec1",
+     "from": "DeKalb, Illinois, US"
+    }
+   ],
+   "location_locked": true,
    "news": [
     {
      "id": "f73da952db23f55d",
@@ -41570,46 +42148,55 @@
      "published": "2025-11-28T08:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "97c0ed3fd47fffc0"
-    },
-    {
-     "id": "8a303f544195d729",
-     "title": "DeKalb County board affirms denial of data center proposal",
-     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVmF4QllTWTVvOGRqSk01TnIxSkpZRWdON2paLVZZakNxMzJINVlHWUdEMy1PZE9McUx2OTdkb3hqa0U3LTFIZjBIc3hCY0F4YUVmcTZEWmdkNllfenFDZUV5dUctd2JMNC1YNXFFVG92ZGE5YUNhNXNGV2dkckZYYTdNdWtOem1Tc240dFBlOGlsSDN5TDI2X0k4RWVvS3NHblHSAbYBQVVfeXFMUE9rT1p2YUhEUFczbVB2QWdIWU55b1hoaDkyXzBWVnpWWS1CLXdTUlZmTkc5SGtKNFRXd0lqSDVOaXN5NExVSFd6MzhidmR5YVpFSU5zbmQzZm1DZnVjQ1BNV0JtU2ZFVWtrTGlMZ0s4bzdaeUFPUDV5TGVpSWdOSGhrWU95M2FZdjBEVU5GLWtyeXFhS25SN2NCTEtYQXBXdjVod0MxRkNYc05VUHlGVTZZY0tKREE?oc=5",
-     "source": "Atlanta News First",
-     "published": "2026-09-09T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "8a303f544195d729"
     }
    ],
+   "curated": false,
+   "renamed": true,
+   "name_hints": [],
+   "hidden": false,
+   "notes": "",
+   "verified": false
+  },
+  {
+   "id": "site-dekalb-il-2026",
+   "name": "Endeavour Energy DeKalb data center",
+   "company": "",
+   "companies": [],
+   "location": "DeKalb County, Georgia, US",
+   "state": "GA",
+   "county": "DeKalb County, Georgia, US",
+   "city": null,
+   "lat": 33.768,
+   "lon": -84.225,
+   "precision": "county",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [],
    "first_seen": "2025-09-02T07:00:00+00:00",
    "utilities": [],
    "status": "Announced",
-   "status_history": [
-    {
-     "date": "2025-09-02T07:00:00+00:00",
-     "status": "Announced",
-     "headline_id": "f73da952db23f55d"
-    }
-   ],
+   "status_history": [],
    "events": [
-    {
-     "date": "2025-09-02T07:00:00+00:00",
-     "type": "Approval",
-     "headline_id": "f73da952db23f55d"
-    },
     {
      "date": "2026-12-07",
      "type": "Moved to DeKalb County",
      "headline_id": "bcb651b5f6661ec1",
      "from": "DeKalb, Illinois, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to DeKalb",
+     "headline_id": "f73da952db23f55d",
+     "from": "DeKalb County, Georgia, US"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-09-09T07:00:00+00:00",
-   "sources_count": 2,
+   "last_news": null,
+   "sources_count": 0,
    "confidence": "low",
-   "hidden": false,
+   "hidden": true,
    "investors": [],
    "builders": [],
    "suppliers": [],
@@ -41622,9 +42209,22 @@
      "type": "Moved to DeKalb County",
      "headline_id": "bcb651b5f6661ec1",
      "from": "DeKalb, Illinois, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to DeKalb",
+     "headline_id": "f73da952db23f55d",
+     "from": "DeKalb County, Georgia, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to DeKalb County",
+     "headline_id": "8a303f544195d729",
+     "from": "DeKalb, Illinois, US"
     }
    ],
-   "renamed": true
+   "renamed": true,
+   "merged_into": "site-dekalb-county-ga-2025"
   },
   {
    "id": "site-denton-tx-2024",
@@ -43613,7 +44213,7 @@
   },
   {
    "id": "site-el-paso-tx-2024",
-   "name": "El Paso data center ($60M, proposed 2024)",
+   "name": "El Paso data center ($60M, under construction 2024)",
    "company": "",
    "companies": [],
    "location": "El Paso, Texas, US",
@@ -43635,23 +44235,82 @@
      "published": "2024-12-23T08:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "27d2a17b28f11349"
+    },
+    {
+     "id": "1f888800ad3265e4",
+     "title": "Plan to run El Paso data center on natural gas sparks concern",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcmsxMDBmZ1lQWkt1dWpLcEFPNWhWVDRXVHQtNzFXVWF1Q2hfMkx5bVRQRFg4bGx3eVJoSS1OVTZGTzJwbksyLXotTlQ2OGo1NjhPNURhVVY0dW5uYXJvM3BiOWtFNjJKX0lxbVdhYVFVY0lGeVdXQldQSXRSbkplZ0Z1akwwSDJNa0h4RExWNXhiYUc4S3NqM0dYNA?oc=5",
+     "source": "The Texas Tribune",
+     "published": "2026-01-26T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "9debacb80a9890e9"
+    },
+    {
+     "id": "47753f73360bc252",
+     "title": "Meta-Abbott agreement on data center guidelines appears to have no effect on El Paso plans",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUUdPR1R6cXREZllyY1oycm45TG40Y0t5THNkcGxTY3ByNUZzUk9YRDRVdms5WXJCMU9aeW1NcjlxakZNVjBhellUdTBBM05haTZZa01QTjVudUZlY3lLZFB3QkJzSmVLVy1SdzV3UDIxYlJnSGJnaU1wN2QzbDhsVmlqSXJZaTFlU0c5MDhZeDNXX1ZDc25WX2NyN1AtX3hJSkxyRkN3TQ?oc=5",
+     "source": "El Paso Matters",
+     "published": "2026-08-10T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "47753f73360bc252"
+    },
+    {
+     "id": "8920814fd34d7435",
+     "title": "El Paso and New Mexico spent millions on climate plans. Three new data centers could undo them.",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRkJSR29IOEJSdVlQalo3SmVNaDVsUHZvYkpkZXIxNURxaWlwTXBrZGRnZS1SdWF3TzBsWHRmSm1QcGRtR0xzNFVfSHVVYTdxUFFwZ0ZmYklfZ0FxZFhaOUdRWFYtYVItNmVxT1RCaUxVdTlNT3hzcm1qckRSY1dRZ1NWbFdVVklPdHk1MnFNemdNYWh5bTdzME1Hdw?oc=5",
+     "source": "The Texas Tribune",
+     "published": "2026-10-14T10:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "8920814fd34d7435"
+    },
+    {
+     "id": "ad4e04847e882d16",
+     "title": "El Paso and New Mexico set ambitious climate goals. Their plans didn’t account for massive new data centers",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcTI2cjVIa1RLMXdHSDZ4eHpLdE1SQkhZeFBRNzYzZWsxVDJJZmJJX09EN1lkR2lUVVpfMUdXekJVYnZWRWRvWExnSm45ZVgwZmVYNzRMaC1EQVUyU055MU5pRTJJaTJVcXVGanhsMGJfV2Z4c2xIOG15bl8tNmhNa1FLbHlhN3BCQnZFY0o5UFNYQVpyRnQyTEJhU0Y0QQ?oc=5",
+     "source": "El Paso Matters",
+     "published": "2026-10-14T10:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "ad4e04847e882d16"
+    },
+    {
+     "id": "36236c76ecba9e2e",
+     "title": "Three Data Centers Could Undo the Millions El Paso and New Mexico Spent on their Climate Plans",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWWVDNkhvT3lrV1BreTdLR0pxY3R4NEd2UkdWc1JiY1Q2QjFISk81U2tRb3djM1k5cm92cTZsMzdXQXBsUDBqamVJSEYzeWxCQTB2aG1LOXBPMnY0cVZjekhLbnd0SGJhUVpzLVdvaVB3Qk82WlA2QUFDSzdTUS1BLXEzb2NvMm01cGtrWmxR?oc=5",
+     "source": "deceleration.news",
+     "published": "2026-10-16T20:50:40+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "8920814fd34d7435"
+    },
+    {
+     "id": "98f0d0a15172beae",
+     "title": "ServerDomes breaks ground on domed data center campus outside El Paso, Texas",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRVRKX1MzY2VTR0lreEczNHBxTlNvb1hDRmVCa3VrcUMzVHZqdkNxOWljZFF4enFpTEdWZnBPRE0zWDlQOHNXRTJYbDlueDBfVTcxNHpoSS1KMjNwaXlJbkhFMVVBVTZueXN0N2lRRi1vSHA2WlBEczRJLWNVekQ4QXNBVXJCeEc0djZ3TU43Rll2MkRsV2pSNG9uUzRYNFRlYU8xX3VIZnNJclZkOXZNRW1MY3ZwVnFTYU5N?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2026-11-02T11:06:40+00:00",
+     "stage_signal": "Under construction",
+     "cluster_id": "98f0d0a15172beae"
     }
    ],
    "first_seen": "2024-12-23T08:00:00+00:00",
    "utilities": [],
-   "status": "Announced",
+   "status": "Under construction",
    "status_history": [
     {
      "date": "2024-12-23T08:00:00+00:00",
      "status": "Announced",
      "headline_id": "27d2a17b28f11349"
+    },
+    {
+     "date": "2026-11-02T11:06:40+00:00",
+     "status": "Under construction",
+     "headline_id": "98f0d0a15172beae"
     }
    ],
    "events": [],
    "capacity_mw": null,
    "investment_usd_b": 0.06,
-   "last_news": "2024-12-23T08:00:00+00:00",
-   "sources_count": 1,
+   "last_news": "2026-11-02T11:06:40+00:00",
+   "sources_count": 5,
    "confidence": "medium",
    "hidden": false,
    "investors": [],
@@ -47609,6 +48268,24 @@
      "cluster_id": "eb5689f546479ea5"
     },
     {
+     "id": "27401ef1415b1e33",
+     "title": "Martindale-Brightwood data center approved",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLOXlTVTBsNWNjWnNQVVE4andJbE15YnNyT0I4SjB4VmpuR0RBdDVnVmI5VHlfRzZvNU9vM3V0Q1RLVXliV3UwOS1qdTByZnZ3Q2lTclI2UW9OVU5XQ0lWS1JvRHVsSVd5T2lyMUtjVEVIeUh60gF6QVVfeXFMTnUwTHN2V19zMnVZUloySVdXWlZGNUlubVpzZzNLX0M4dWRuY0JCUDBnODk2VW9kVWF3c2xnRlZvWi04dTN3RXRJRXZONkxSYjQ0cXRvaXhUbHY2d1ZCM2dBc1U4QVFYM2liSjRvYnByUXU0XzhkYXdmMHc?oc=5",
+     "source": "Fox 59",
+     "published": "2026-04-01T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "71181b01d87b8632"
+    },
+    {
+     "id": "71181b01d87b8632",
+     "title": "Controversial data center is approved for Martindale-Brightwood",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLW9DVjEwUm43MGNHOUE1SFVZYnozUHAwWGs1YUx1a1g4TDRvV0dlbGJiR0V6dlhpQy1VT01jVkg0NTlYbXN0WUdGMXVQeUxXMTNEdE51Y1Y0elRqaHJNdWl6UFRKOGhFUm5TZ1RKMERQcmJERUFvTlZPZ0NVZHFQSS00NVZxVzA0UGw5SktlVTRNYzdtVUd0d1E4T0RhdVlNb1NLOW4ycWc?oc=5",
+     "source": "WFYI",
+     "published": "2026-04-01T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "71181b01d87b8632"
+    },
+    {
      "id": "92731a0c6753bd26",
      "title": "Indianapolis city leaders vote to approve Martindale-Brightwood data center",
      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNZkxmUGN1QjhLQjJOQmlFZ3JxUUpMV0p2REp6NWV6R21Qc01TLXdDRjBidDV1SEhVYWdXOWFFaklNemhock5SNDRhVVZScDJoUm90THZ4MVQzbS1kUlEwY3VoWXRhZUk1Z09Od3NlSXdxaDlfVUVHYlpwRkNxNWZmRU1ocmUzb0F2Y3BRVTRtQUhianBKV0RVem1WY2FvekZoQ2xMUUVZU2YyMUViZklWSzg5emVEblZ3OHFUUXNkaER0UXJYb0dsdWc5Qjh0UmRLaGtkdzdZcVo0bkJxU3RyeDBiT293SDNi?oc=5",
@@ -47632,7 +48309,7 @@
     {
      "date": "2026-04-01T07:00:00+00:00",
      "type": "Approval",
-     "headline_id": "92731a0c6753bd26"
+     "headline_id": "27401ef1415b1e33"
     }
    ],
    "capacity_mw": null,
@@ -47837,6 +48514,15 @@
      "cluster_id": "ca895417f813ba7d"
     },
     {
+     "id": "5f435fa1d99bd31f",
+     "title": "East side data center wins approval, despite community opposition",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa3lOMFo5amlHdVFHcFhaejZNTlcwVnYzNVY3Q1JzNzBjS2xhSVBPeE9fUlJHNjg4ZUJPRW1vREkzRDVQNm01WTF3QVdGclQ1VFJMRGZ5bFJ0UFotQWM0WE4zcklSeFZjRUNiZUJFUGo1end5VjdOVzJBNzBSWmtQNTl5MGxfeHlSam9uUExZUkcyNXFhbU1DNUxPTzdlU3hWcWE2UTBPUlloUQ?oc=5",
+     "source": "WFYI",
+     "published": "2026-07-15T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "5f435fa1d99bd31f"
+    },
+    {
      "id": "44cf0b40bce612c1",
      "title": "Indianapolis east side data center wins approval, despite community opposition",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaUZWMlhKdXdSSGliNl9qTkZ1a0tzQUNnbF9NRUVVOGppdW42WVhCNGZWaURtT0ZieHNOYXZMbGNsM3J3Y21OWVpXNV9IZGxFYXg0azdKWnpzUTZfREY5Y2pLZVNWZG5xWjYwbV94cXh3SUNEMDRVWDlTdTVxRFlNYXQ0TWJXTG83aThadWExblk5YlowcUJlZTdUakItY3Y3b1ZjMzhmLWdPMUlHWlE?oc=5",
@@ -47945,6 +48631,11 @@
      "date": "2026-07-11T07:00:00+00:00",
      "type": "Approval",
      "headline_id": "ca895417f813ba7d"
+    },
+    {
+     "date": "2026-07-15T07:00:00+00:00",
+     "type": "Approval",
+     "headline_id": "5f435fa1d99bd31f"
     },
     {
      "date": "2026-07-16T07:00:00+00:00",
@@ -48142,6 +48833,15 @@
      "cluster_id": "1a488c7d85066cce"
     },
     {
+     "id": "c2727b37f73e96ce",
+     "title": "Shelbyville City Council advances data center plan",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9IelBES3RhbGpRSlZLanQ0T1YteW1CTi1KN3RQOTBGU3VoUzhaT29yN2QzV1B4R2RsQ0FZQThDb280U3RsdXN4ZEx6cnpFZ1MyS3BOUnB1RU05WmgxWWtSRDR4OXFIQ05ncUlhNGk0eUJYMXZvblpuSlRTWU1DdDDSAYQBQVVfeXFMT1pkV3JaTHphbDd3WjFBVDJKeERWVzFpbkJDNExkMUVOQWczejdnVXNWVERXcVNoSjd3cFh3S2pnZC14TURlXzVEUVctYTZQSGw0T2t4amV4QjFFUi1nUTAtYUhQRlhQSzhwRHlwTl9aVXF4YTdrc2hjT3d3cHRVa2w1WVN5?oc=5",
+     "source": "Fox 59",
+     "published": "2026-04-06T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "c2727b37f73e96ce"
+    },
+    {
      "id": "7e8b4facc0d38283",
      "title": "Shelbyville Common Council advances plans for $2B data center complex",
      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZjM5WS1MWkFCTTdyWW1BSVM0UENsQlpqdVZiWlRscVkwZnNuTVNhMkdRaV9rVlBYV3JGcHpFTHVaNlBWLURkVGl6LXZLTG9KRzVJRjkxVUFndEZncnlGanBXVGdlOUxoWU14REc1aDNGdFNCdHVONm1EQWZVUk4yalpOYUxlYmFCajZMbFZDci1GTnRqQUMtTmhMTHNlQQ?oc=5",
@@ -48177,7 +48877,7 @@
    "capacity_mw": null,
    "investment_usd_b": 2.0,
    "last_news": "2026-04-07T07:00:00+00:00",
-   "sources_count": 3,
+   "sources_count": 4,
    "confidence": "medium",
    "hidden": false,
    "investors": [],
@@ -49316,6 +50016,87 @@
    "notes": "",
    "news": [
     {
+     "id": "d6e9ea098037200b",
+     "title": "Kansas City, Missouri, plans to update its comprehensive plan for data center growth",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbjVpWEQwRk95bS1CU1NzWXc0clFGYUtLcXljaUlsUkhiTVVjVlQxOHB2VTg1NE1kdDk5ZzNFSUZkTGNuMDAyVGpnXy1kOVlHZGsyOGJSbjU1VG9lVHh0MG1uWWYyczZkbGk0a2VpWEFNT01jaU5iczU2SUp1LThhTG8zWEozOHlTdmR5dnhSbEFOak5LSXZGRnFWTHlHQmwxbFh0MUVMNEtpWUVQanlYeUVlOEVDRzh1RVhR?oc=5",
+     "source": "KSHB 41 Kansas City",
+     "published": "2025-08-11T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "d6e9ea098037200b"
+    },
+    {
+     "id": "8c9e2656d97eab2c",
+     "title": "Missouri approves Kansas City utility data center rates, with Ameren close behind",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQWpyelZqUWI4c3NVX1NUS2k1dmo5Nk02UTNCQlBXWFRGTnNNandtcElsZEY5VkNaU2t6UTV3ZldqUVE4WXY5bWxYdXlmM0pHaE5Ma0EtSUdxd1pRUXJqb1cwaUdVR1lETnNLbmNyYWtmdkpUTzZXR0NHMDRPT04tSjlTeEZfbEVULTdqUktXdXZOM1V6RUp6VkFiYk9KNzkzYVM5LUZIMnAzcVE1N0tfaUNKN0JyMlF6STFHcUFZVQ?oc=5",
+     "source": "STLPR",
+     "published": "2025-11-15T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "8c9e2656d97eab2c"
+    },
+    {
+     "id": "43f9936c088ef86c",
+     "title": "Kansas City just changed its zoning to make data centers harder to build",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbXRwdUhIZFhDU2Z4a1lvcXBxSjVJbWdOQ2JjcWxwaDdPdUdmLTdyMmpfdnJQelpZNjdmVU1pR0x5LTlNNUpGNkt0QVBGdEVpaW1mMDR6TXpTdUMxOVdaRm1vQ25vYmRVbDFYbGlXU1pTdFdBZV8xRWFhSVFEVEtKNmhoOTRmbFFQSHA5cERGWlhlVzJRb1E?oc=5",
+     "source": "KCUR",
+     "published": "2026-01-16T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "43f9936c088ef86c"
+    },
+    {
+     "id": "441542fb12c7db88",
+     "title": "Developer proposes 20-story data center tower in downtown Kansas City",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZFhzcTlTekJhM3hheXlzcklLcW5XQmd1ZE9YbHdhU1JCREEyVjlLdnNlWVFxZmlxWFVyNlU3T2VHVE13VWw2NXVnb1h4NTVlT3FuZVFFNGllcjFqSVh4eXZHSms1czRIbE1KUWJVRHFQUHhvcTdLR05Tem1fRkVXeExrNWgteVpDVnZ0VTI0XzhianVldkE?oc=5",
+     "source": "KMBC",
+     "published": "2026-06-22T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "8a56433a25381630"
+    },
+    {
+     "id": "24af75b0e41da58b",
+     "title": "Downtown Kansas City, Missouri, data center proposal sparks concern from neighbors",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOUtfRzhweG5Zc2poTmJjUklrQmVKVDVMaU50OGNibkpFbmhXOVotSGY2RWhJaUpoYjMzdThBZXBTVzFnOFVYUkhYVmtvVVlac25QU084TXB3NEE1bTB2VFVrNVpFRU5nb2NycUFGUExRWHpQY0laSmlDWVZFay1MYms0bklKeXJTWXR6UFpGbmhmMzdlVWVheHhCZExfTENVSFBteXFnQzNCalFUMm1Qd2ozbmlHS2NmellIdTJuVEliV29UcUdMZHJueGluUUNWS29MbHFR?oc=5",
+     "source": "KSHB 41 Kansas City",
+     "published": "2026-07-21T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "24af75b0e41da58b"
+    },
+    {
+     "id": "242af0da3c141f81",
+     "title": "Kansas City Plan Commission blocks data center plan for historic Quality Hill site",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUDQ4MnBTNGZDc2doVWdzc0JGcVlCSTY0YmJZdlpUN01Gc3dtOGxqa05Sc0lfcUE1cTJYN21mcm16T2s0b2tIUEUyM0w4UlpOcmlBc3RtVnVqeC1QQzVWYllLWXQ1c3Uyb1Q1b3BOdWNlYmNCTTY5Q3FBZ0lBSkNndGE4TDlWZXhyLXRXZk5YaEVCNXplLTRycEVwMEJpWko2SlozclVlZTFpTVdMMVBqc2pR0gHGAUFVX3lxTE5OcGRrTFZGZFpUa1V5UEhEV3hNUXN2bUhXMlozZVE3TDBObHNZcDBJaFhhUExDaUNVZnMzT1Z5bDB2eWN0NWVYeXY2Umw1eUE0S1k0X3NhbHV5S3NXdk1KaWNnVXdFQWl1ZzhKaVN1S1FHeUljMjJ1YmFNTGdNdmJNZzdMeTl2M19WX3NnOW1SWTJ0ZWxzQ3RxR2R2MW9HdmdGdTdaTUpXcTJPNUExektzU2t1WFhBUkNlTEo3Uks1Tk9TYXZIUQ?oc=5",
+     "source": "KCTV",
+     "published": "2026-08-05T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "242af0da3c141f81"
+    },
+    {
+     "id": "76078c7f42dac77c",
+     "title": "Kansas City Planning Commission rejects proposal for 20-story data center",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORmhKeTFoN0t3SXBmNmV6WWhnc25LdjRxZWtMSnFLelZjcjBPcUNTRTdLY0xRYUJ2bWpQc3Q1UG42aHh6bFBUeVNrT1piT3ctSEY3Q1JZeTQzMVNDb2NVMTBoY2RmMW4yYzRxeklwLUVHcGVwMzNaUmZQbjVfUUx0WDVzOEhJd091eXZqcEYyOEdYZzFSNFlGdG1tUjBfUWPSAaQBQVVfeXFMUGw2emc4MU5xbXhzd25Wa0FCQW1YTUwwTTVLNG15aVQxdnBncUxzek1HWFFkRkJ5eEtXejgzZGZOM2lVZWE2QnJad2djcUtpb2xWTk10SXZTbUJUb3g2N3ltSnhySjlwOTFqMlMtakcydmZMZU1LeFBIM3F3amtsYkF3c2VhOW10T3duMmN3SmhVYlY1eW81bGM2Tk1FVDc0Y0NVSFg?oc=5",
+     "source": "FOX4KC.com",
+     "published": "2026-08-05T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "b2f4b53eb9a772df"
+    },
+    {
+     "id": "b2f4b53eb9a772df",
+     "title": "Downtown Kansas City data center proposal rejected by Planning Commission on Wednesday",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMmpid212ZlB5eG1jcm5GMXNxbUg3NmI5WmdXSk5YcUx3SFFESTYyMXVpb1g3ZHgtZlVueWdUb0VMOUZHeHE1UzFIUmZzdFdrTGd5N29TdWlaRTdwc1paZklTdEQtaVg4ZWNfWTlYdjF1RGZ2QlRMLWdyaHlGMm9GZVpfTQ?oc=5",
+     "source": "KMBC",
+     "published": "2026-08-05T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "b2f4b53eb9a772df"
+    },
+    {
+     "id": "bfc2b34c6e0a06be",
+     "title": "Kansas City officials denied a plan for downtown data center. Some residents vow to keep fighting",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSjdTRVBQb0NGeGtZWlNUUGJ6S1R0SVpTRnF2dEpSSlFCcDhsYnJFTkVFaVc0U0dfRmVUMndmcW95bzN6VWpXNjMzNmdLS1MxeUhjeU02ZmFHa1h0WVlOeUMyemRuVzRKU1AwSlZoTXJPblZRMEMteVNNSVlNYWZnQjJYN0R0QXpkaC1HdXFqQ2pITFhrRVowcmVDNXBFeUhzR2dDcWNCX0lXLW9pTkVCdHplc0pyTHZSS1FtRlBDUV81bFBwdktvbHAzclVFYXQ5eDZXZ2dxNWxYa2FpU1Mxanlub3ZmdzVvbFo2UQ?oc=5",
+     "source": "KCUR",
+     "published": "2026-08-10T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "bfc2b34c6e0a06be"
+    },
+    {
      "id": "303d0bc6c0a4d5c9",
      "title": "Kansas City Council decides fate of proposed 20-story downtown data center",
      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52M0pMZTUtczFTR2FRcllZYXY5ZzhNMzlheDYyams4elZrWUdNNXM2ZkkxLVAwUzN3S0VHU1hxUGhjalZ5QU5YX29xVldac1hoZ2V5UVEySERSSVN0b3d6YTZnZWxSS19XcUh30gFrQVVfeXFMT180V2Jmd1BuWVROeUpSUXFLbGZWa1dZNE1ldWtHbGZqVUhWbW9SWjQtS2l0VHJXNzhRLWU3NWFDSFJ6R05MMXRxUGJJNEM4YVc0UU5vNnVBZl8td2RET1pCRlhKZHlTV1R4MFk?oc=5",
@@ -49388,38 +50169,45 @@
      "cluster_id": "cad7e605f9cd8d81"
     }
    ],
-   "first_seen": "2026-11-12T22:50:15+00:00",
+   "first_seen": "2025-08-11T07:00:00+00:00",
    "name_hints": [
     "KC Data Center"
    ],
-   "utilities": [],
+   "utilities": [
+    "Ameren"
+   ],
    "investors": [],
    "builders": [],
    "suppliers": [],
    "status": "Cancelled / Blocked",
    "status_history": [
     {
-     "date": "2026-11-12T22:50:15+00:00",
+     "date": "2025-08-11T07:00:00+00:00",
      "status": "Announced",
-     "headline_id": "303d0bc6c0a4d5c9"
+     "headline_id": "d6e9ea098037200b"
     },
     {
-     "date": "2026-11-26T15:12:12+00:00",
+     "date": "2026-08-05T07:00:00+00:00",
      "status": "Cancelled / Blocked",
-     "headline_id": "d6ac6d7ac758f2d5"
+     "headline_id": "242af0da3c141f81"
     }
    ],
    "events": [
     {
-     "date": "2026-11-26T15:12:12+00:00",
+     "date": "2025-11-15T08:00:00+00:00",
+     "type": "Approval",
+     "headline_id": "8c9e2656d97eab2c"
+    },
+    {
+     "date": "2026-08-05T07:00:00+00:00",
      "type": "Cancelled",
-     "headline_id": "d6ac6d7ac758f2d5"
+     "headline_id": "242af0da3c141f81"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": 0.301,
    "last_news": "2026-12-01T21:26:27+00:00",
-   "sources_count": 7,
+   "sources_count": 12,
    "confidence": "medium",
    "hidden": false
   },
@@ -50414,7 +51202,7 @@
   },
   {
    "id": "site-loudoun-county-va-2026",
-   "name": "Loudoun County data center ($344M, cancelled 2026)",
+   "name": "Two Data Center (Loudoun County)",
    "company": "",
    "companies": [],
    "location": "Loudoun County, Virginia, US",
@@ -50428,6 +51216,24 @@
    "verified": false,
    "notes": "",
    "news": [
+    {
+     "id": "ca8286d0bf4b3e88",
+     "title": "Two data center buildings proposed on 87-acre site in Loudoun County",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUlFUaVNoZDMwMmV6MmpPSFQyNkZrN0JiVl9xRE5mVEdQTUxPV3UzbVlyckNfUGhSZ29VZEhNcXM5dlJIVUxWRmplckF0dnBtR2ZpaldsQXpNbWw0N0RYVVlyLTVManQ5SEM0VzNaU0J2OWxuLVEtNVl3WXV3UWl3V0dmVjhsRVdGMVk0dlhXVXdFYzFMZlY2ZmJXZ3dpdlE?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-04-13T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "ca8286d0bf4b3e88"
+    },
+    {
+     "id": "0d9e2827275bcec9",
+     "title": "Loudoun County delays vote on proposal that would have halted 23 data center projects",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR3h1dkstWjMzMlhycnNXVnlDY3JmS29GV1FwMms2SnZHQ1JFLUNKaUo2MXdmbThzN0ppaDlNQWJlcjJmcGRud3RnYlg1MWI1VFFxWnpfN2tzTk41QlZsYUhtaGhSWUNSSUQ1TEJWb0JhYmJlVFQzRERNUmRTVWFiQ2E4VGpuWmVyZ2tvbERuVnh6c2JWZFl3RXVUVmZiczDSAaQBQVVfeXFMT05TeEZ5R0xxVEZxUUN3aHBkZlkxWmFhOWNQTmxxWEd2aWthSmZmZVVMS2JPamQ1cDZjS08ybHF4VHJmWThlYXlJWDZpU0ZQOS1RRURpdm5fNWxfVkt2S1FnWDBWRnRTZ09waGNTMlFGWDZEZHhtNGNsY1M0NWhkZmNmUFZUaHNEdUg0YU1GZEFmM0hZbDJZRzVBYVg5S0o0YjFaV3c?oc=5",
+     "source": "FOX 5 DC",
+     "published": "2026-09-01T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "0d9e2827275bcec9"
+    },
     {
      "id": "66c729800a5fe631",
      "title": "A data center is under construction in Loudoun County, Va., which is home to the world's largest concentration of data centers. Despite the economic benefits the industry has brought to the region, residents have increasingly pushed back against new develop",
@@ -50519,14 +51325,21 @@
      "cluster_id": "f159ff285ae90b04"
     }
    ],
-   "first_seen": "2026-10-04T07:00:00+00:00",
-   "name_hints": [],
+   "first_seen": "2026-04-13T07:00:00+00:00",
+   "name_hints": [
+    "Two Data Center"
+   ],
    "utilities": [],
    "investors": [],
    "builders": [],
    "suppliers": [],
    "status": "Cancelled / Blocked",
    "status_history": [
+    {
+     "date": "2026-04-13T07:00:00+00:00",
+     "status": "Announced",
+     "headline_id": "ca8286d0bf4b3e88"
+    },
     {
      "date": "2026-10-04T07:00:00+00:00",
      "status": "Under construction",
@@ -51164,6 +51977,15 @@
    "notes": "",
    "news": [
     {
+     "id": "4796f4f3a246c5a1",
+     "title": "Multi-billion-dollar AI power and data center project announced in Mason County",
+     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQdmVYMkI3c1hYaU8tNVgzRk1HRnNheGNYQ1Q1R01mVWhMWG1wZkZkRk4wbjcwSTJmWUZjVXdEM2cyRThCVTR0MUhGVkN6akI2eFNlZE9PUnNoRlFKTW1hSVZaUndReExrdE9ta0tRRTBKYWVlZVp4ak9vcU5tbm9td2g5ZVlYTU5zZnZYZHA1UEM2c1RUWDU1TWl6V3BHRW9RTXRmbGFCdE9Ta0NTcXlYZVozby1IY3I5X1AtTHBlbXhxSkxOSEhSdDV3eEdMZ09XVkgwNlJhcS1PejJVcVBLeW8waEpvSDhhNXJVUVh1d2E0c0RlSGpJ?oc=5",
+     "source": "WV News",
+     "published": "2026-01-28T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "4796f4f3a246c5a1"
+    },
+    {
      "id": "2ed1e6c17651b832",
      "title": "Gov. Patrick Morrisey announces new $12B data center project for Mason County, W.Va.",
      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZDc5VmdBNlNRdGZiUjdJbGhOb2taSzNIYUF3UDZ6ZmdtMVpxWFU3NnFMVDJObllFV1U3Y09oZ1piZDhuU2ttWFlFZ0FIOWo4b29oTENjTnRzTHpRWkROWUxWVXNnS083ZC1tTWxYZzF1bGVVSGdvdG5RbExGSXBHWlBkVVF4dGVfQkNGYVNONG1VREJmYjNWYkdVLWpRR2ZDcE9GRmd3amc?oc=5",
@@ -51191,7 +52013,7 @@
      "cluster_id": "53a0dbd5f1e4ff1a"
     }
    ],
-   "first_seen": "2026-09-03T07:00:00+00:00",
+   "first_seen": "2026-01-28T08:00:00+00:00",
    "name_hints": [],
    "utilities": [],
    "investors": [],
@@ -51200,16 +52022,16 @@
    "status": "Announced",
    "status_history": [
     {
-     "date": "2026-09-03T07:00:00+00:00",
+     "date": "2026-01-28T08:00:00+00:00",
      "status": "Announced",
-     "headline_id": "2ed1e6c17651b832"
+     "headline_id": "4796f4f3a246c5a1"
     }
    ],
    "events": [],
    "capacity_mw": null,
    "investment_usd_b": 12.0,
    "last_news": "2026-09-03T07:00:00+00:00",
-   "sources_count": 3,
+   "sources_count": 4,
    "confidence": "medium",
    "hidden": false
   },
@@ -53644,6 +54466,15 @@
      "cluster_id": "72d1e5efff17a01a"
     },
     {
+     "id": "a89a656b9d3e1c32",
+     "title": "Heated town hall over Fisk University’s proposed data center raises new questions",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTGxXWnhqREJlSzhMcTBadjU0QjVGU3RtanBzQkwtQTFLSEZUQ3JoaXdwSXNSSlhSUGp3SncwWmhQelNzVzFiN2p2YnZhZ2hGTzJSLUxVMFpibzFqcjJJbEprRmNjMWRjUFM4RGVaczduY2hudEl4Snh5YVNLNENmcmJBcTk3cHpZQUJLQXhLYXB4U3dyNVI5bUE1dXpJOHFfUTM3dWpITU84cGFLclY3Rk9Ndms4SHJjSHNobURpM0l5RGtiWDJ30gHMAUFVX3lxTE1wS2Q2ZWpkUzQ3ZEtTNDRlRWlRZzloSzBQUUJXTW90ZmN1MTR0ZTNfcGdSd1hSSXdWRk9hUmUyeGFGSzgtZ2NJb0QyX3hyWnNwTFZWTUMxLTJDYl8tZm8wb0xtZF93WHBDZTAwVUczRHRmS1ZWTWVLeWw2V2R4WFZidTcwZE15ZWZYejRZSHpGRDl2cHJ0UWVjUkZWVFN3V29MVnhGbmNwaVVDV1pscDNycDhKWW52VExfcThEZVY3RVpwMWQyVUV6b1RNdg?oc=5",
+     "source": "WKRN News 2",
+     "published": "2026-06-29T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "a89a656b9d3e1c32"
+    },
+    {
      "id": "faacbf55aee45cb5",
      "title": "Nashville mayor plans to stop data center near zoo with eminent domain",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWNhY2ZlLVVsR1lJaGpwSEpiZEQ2VGtwU0lfWWxHUmFWVElXOG5MNGNnUDY3RWV6MlZNaU13S0V1ck1CbTlhNERZS1JBcDQycjZzcldtLUFDVWd4ZG9fRHBFUmowa185ZEV0c3VuRk12NVB3eEhvZjNXdFgxazVmajJZblHSAYoBQVVfeXFMUGtHRnFrTEpSQUN4eEc4eEV4VUJpV293N3JNQnZ4Qlg0eHdPYXFQTko0NHZHYmhtZkotdFJxVzNRM0EzSEU2bEtaeHduMVhFWnpzOEx0T1p4ZURNUGtXRS1qdVpfc0VFVWhCU3djUGg3NjVwYmR3YWxjaVFHWlR5YlMzUy1HbUg1LWFn?oc=5",
@@ -54527,7 +55358,7 @@
   },
   {
    "id": "site-northern-virginia-va-2026",
-   "name": "Northern Virginia data center ($780M, proposed 2026)",
+   "name": "Northern Virginia data center ($780M, proposed 2024)",
    "company": "",
    "companies": [],
    "location": "Northern Virginia, Virginia, US",
@@ -54541,6 +55372,15 @@
    "verified": false,
    "notes": "",
    "news": [
+    {
+     "id": "c3c90216b7a1e2a0",
+     "title": "Active Infrastructure Eyes Pro-Hydrogen Data Center Campus Behind-the-Meter in Northern Virginia's Leesburg",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOamJnR3ZkT2Z1SEFUMmVIejZfNXhlTWNKdWE5bV9keVUzT3JteVUwXzNpWWRlSGFLLTJaWFNpZ2ZqenkyRGJBbkJ2UkJnbWduaHhsSVhyZ3pUX3NqRWl5Vlo4NmE4LTRDVFZ5aG51WVUzcmdPMzJBbC1yQ3RvczZHZE1vSGdRdm9rSVVyMDJmVWpScUxvY3FJUkdDaXo3akdkYmFGSlVkbkRzellUdE1uYWFBUlFBT1JRWFJPaVk2Zld2M0xkM2JmeC00MUlmVVVTOGJFUEs2WlR6N09IVjh2T3NIV1BoMFU5Q0Q1Z0N4dUVvZUNkcDU5SkZFNzhwbHJ3X2xV?oc=5",
+     "source": "Data Center Frontier",
+     "published": "2024-10-30T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "c3c90216b7a1e2a0"
+    },
     {
      "id": "65f440f61a5c3b51",
      "title": "Blue Owl in $780M Deal Expands in Northern Virginia's Data Center Market",
@@ -54569,7 +55409,7 @@
      "cluster_id": "f0ed4231a2d1016d"
     }
    ],
-   "first_seen": "2026-11-18T19:03:19+00:00",
+   "first_seen": "2024-10-30T07:00:00+00:00",
    "name_hints": [],
    "utilities": [],
    "investors": [
@@ -54580,9 +55420,9 @@
    "status": "Announced",
    "status_history": [
     {
-     "date": "2026-11-18T19:03:19+00:00",
+     "date": "2024-10-30T07:00:00+00:00",
      "status": "Announced",
-     "headline_id": "65f440f61a5c3b51"
+     "headline_id": "c3c90216b7a1e2a0"
     }
    ],
    "events": [
@@ -54595,7 +55435,7 @@
    "capacity_mw": null,
    "investment_usd_b": 0.78,
    "last_news": "2026-12-01T01:35:00+00:00",
-   "sources_count": 3,
+   "sources_count": 4,
    "confidence": "medium",
    "hidden": false
   },
@@ -54717,6 +55557,15 @@
    "notes": "",
    "news": [
     {
+     "id": "19fe13ab7c9babe7",
+     "title": "Olyphant council rejects data center zoning plan, then opens 180-day curative amendment",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZS1KNUdZSVBvNWh0cjRDQW9VbjJzcVZzYkNveVdIOVVNMHBFczNQQ3Jyd2VhNnpuaWF1YXVnNEhGNHFLWTVxXzAtOFFDLWtVLUdBQ29zT2FnWjV5dGRMVFc5czJSbGJzUjFyeERadG1QeEhvSG1hRWZYRXlWeGJfZWQ5Y2lFOWRjX2Jtd2JqdTVNZ1lpRWpNZU1rWGtWcUNZb3FIekw2T3FFdWwyMm1MMEUwT1dodw?oc=5",
+     "source": "fox56.com",
+     "published": "2026-04-14T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "19fe13ab7c9babe7"
+    },
+    {
      "id": "c29e3a7771bc0f23",
      "title": "Olyphant approves controversial data center settlement, $101 million deal",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaUpWMmdXME8ySG5oNC1McHJ1MVZpTGZVem1iSkVwSzRTZVNCSnFFTmpXZDRGdUtIVHJnQ3VIVVRwdjRmc0xnektMVGlXVlFVZUE3a091TURyLXFTNEg3OFZ4VzBscktGVEZqV21hb1B2OTMzbjRXSi1odGptdkNrSnpaVTd1WlFJcTdiTU00YnpBVmRMY2lNOE9YU3NocHJqTmdzek1BYmNfYzVlTmhxeUUyZEh1dzA?oc=5",
@@ -54771,7 +55620,7 @@
      "cluster_id": "cdb1c96889861053"
     }
    ],
-   "first_seen": "2026-11-18T04:34:35+00:00",
+   "first_seen": "2026-04-14T07:00:00+00:00",
    "name_hints": [
     "Project Triboro"
    ],
@@ -54779,15 +55628,20 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "status": "Announced",
+   "status": "Cancelled / Blocked",
    "status_history": [
     {
-     "date": "2026-11-18T04:34:35+00:00",
-     "status": "Announced",
-     "headline_id": "c29e3a7771bc0f23"
+     "date": "2026-04-14T07:00:00+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "19fe13ab7c9babe7"
     }
    ],
    "events": [
+    {
+     "date": "2026-04-14T07:00:00+00:00",
+     "type": "Cancelled",
+     "headline_id": "19fe13ab7c9babe7"
+    },
     {
      "date": "2026-11-18T04:34:35+00:00",
      "type": "Approval",
@@ -54919,6 +55773,15 @@
    "notes": "",
    "news": [
     {
+     "id": "47644cdfcd17b19a",
+     "title": "City of Osawatomie, developer announce plan to move forward with data center despite community outcry",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQekxwM3lzZk14SnNRUUtLWUY5YTF4YzRaVHgwd1pnZERfSWFYTGRPR2pmT09vTzI1T1NwVTJNbl8taVh0TFVZNVFDOTNkMlZrZ0NYcXkycWowbFNWZHdnVklyVkplYmo3Njh5RUxocWRpRUJORENVQnFwRU5fWTlXZl9UdEtSSWs0U0hHX25WZE5uNF95ZGc?oc=5",
+     "source": "KMBC",
+     "published": "2026-05-29T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "47644cdfcd17b19a"
+    },
+    {
      "id": "19c9b266344a29ae",
      "title": "Data center proposal moves forward in Osawatomie, Kansas, despite neighbor pushback",
      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQjJYdFd5TkVKM0tjRUJrekc2UlJ5cjB6WEd5dHhRazhONGFkQnlyaFV3bFVyVVFtTXI5NXhQTGxENnFGTGwyc05jM0JwVEtuQll3T0luSU5SNXNmel9CbTJTWkJsaS1SM19vN0RCWHVCM3lwbG9TdlRudGpfY3RwLV92WG9WdlVHektfazRaUFJ4ZDI3bkplZDRXSlhOVkJxNHZGNG9yX3poOG1JMklrVjh5Ymt5ak8yQjlzcHplemVHX3BYNlVmQUYxNTNhWXlOdllySmxwVQ?oc=5",
@@ -54946,7 +55809,7 @@
      "cluster_id": "d06502cae9ab211a"
     }
    ],
-   "first_seen": "2026-12-01T03:40:38+00:00",
+   "first_seen": "2026-05-29T07:00:00+00:00",
    "name_hints": [],
    "utilities": [],
    "investors": [],
@@ -54955,9 +55818,9 @@
    "status": "Announced",
    "status_history": [
     {
-     "date": "2026-12-01T03:40:38+00:00",
+     "date": "2026-05-29T07:00:00+00:00",
      "status": "Announced",
-     "headline_id": "19c9b266344a29ae"
+     "headline_id": "47644cdfcd17b19a"
     }
    ],
    "events": [
@@ -54970,7 +55833,7 @@
    "capacity_mw": null,
    "investment_usd_b": 12.0,
    "last_news": "2026-12-02T18:51:00+00:00",
-   "sources_count": 2,
+   "sources_count": 3,
    "confidence": "medium",
    "hidden": false
   },
@@ -55388,6 +56251,15 @@
    "notes": "",
    "news": [
     {
+     "id": "d3b66f7d2fa64651",
+     "title": "Mapping where the proposed big data center sites are in Pittsburgh - Pittsburgh Business Times",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0JKMmpiWkpYSzlZcWVQdjVQWlRKb2Iwc2pwbVlDaFQzTmNMbW5ocFMySmhGM2NUTEhIS1VCaXRaNVRDMHR6azV2aWZHV2ZlTFJRMDdNOEdMa2FxX2tJdFNfWmh6Y2NhTHAxVDY1Q2Vidm13VnUtU01mWTAwNDBSd2xObkpsYXlKczBNenhRSzZuTnB2?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-08-13T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "d3b66f7d2fa64651"
+    },
+    {
      "id": "4893f500148bd225",
      "title": "Backers and skeptics debate $10B Shippingport data center, fuel cell power plan - Pittsburgh Business Times",
      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPR2RnVXNGUVVpUF8xdFNkTDRIT0tVeGxTb3RHRUdmbjBDalBBS0RORTBEeldITHVLM1R5RlR4U3Z1SUloVzloWElrOEg0UjVpMUpZTm5qUUZZTVA0UklOTjZiMFJJWF9xMGU0Q1BjUXl2bjJybDBhN1J4MjVEbkx4a1RKVEg5eFFOM0UwcldDUFRVSGdkTldlaHFvT2Z2Z2wyUkE?oc=5",
@@ -55406,7 +56278,7 @@
      "cluster_id": "2e4d60697983d292"
     }
    ],
-   "first_seen": "2026-12-04T11:08:00+00:00",
+   "first_seen": "2026-08-13T07:00:00+00:00",
    "name_hints": [
     "Shippingport Data Center"
    ],
@@ -55417,9 +56289,9 @@
    "status": "Announced",
    "status_history": [
     {
-     "date": "2026-12-04T11:08:00+00:00",
+     "date": "2026-08-13T07:00:00+00:00",
      "status": "Announced",
-     "headline_id": "4893f500148bd225"
+     "headline_id": "d3b66f7d2fa64651"
     }
    ],
    "events": [],
@@ -56470,6 +57342,15 @@
      "cluster_id": "3e6ad0ed93bb65f2"
     },
     {
+     "id": "67804871befac4ed",
+     "title": "Pulaski County approves data center moratorium after tense, hours-long debate",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZjhid2txOVJtTkRFTUw4NlJKVGtDS0xPak82VHdvcHJ2UHNJcU1jOHhXdlhaZFdaRWN0ajFSd3d1LUQ5U1dybzg2b1dyVXJBZk5iUURqUm5oOEJFbzQxTGZoUlBOeVFyVl9LelRZam85dlp4SU81dFNyS1d5ZVBRdkFQcmRkQl9ucHNOUVhIZEFnblBvekxxV3NPdlRfZXRtem53elNnYUpKRkdwXzQzUzkyTE8?oc=5",
+     "source": "KARK",
+     "published": "2026-05-26T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "67804871befac4ed"
+    },
+    {
      "id": "645e027aeeb15b3e",
      "title": "Pulaski County enacts 12-month moratorium on new data centers during regulatory concerns",
      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRFpGejJEclJJY3p5eHg1QlI2UGZiZHQ5dnVMRW9rVHlaTkNfbENvVWMwYTRtam5qRHRnYS1FRnpuSTVWRVBsemtyNkhzNDRBMzVOOU14U3hXNkhES2RReGxDTFJ1SmRUSmptRm14Y0VraHJWNHk3TVlDRms4ZElTbDVNTzNKYUlDVHdOV01GWFNRY2lHWkdQQUJLMnMzWnUtaldVRkFsaDh3bTlSQVkyZmVsRlhvb1hWWGQ5TzAyd0xVMkdrdWxiWWZRd3YxeFFLZF9OSTJ4OFh0VlMy?oc=5",
@@ -56552,6 +57433,11 @@
    ],
    "events": [
     {
+     "date": "2026-05-26T07:00:00+00:00",
+     "type": "Approval",
+     "headline_id": "67804871befac4ed"
+    },
+    {
      "date": "2026-05-27T07:00:00+00:00",
      "type": "Cancelled",
      "headline_id": "645e027aeeb15b3e"
@@ -56572,7 +57458,7 @@
    "capacity_mw": null,
    "investment_usd_b": 6.0,
    "last_news": "2026-11-21T02:00:00+00:00",
-   "sources_count": 4,
+   "sources_count": 5,
    "confidence": "medium",
    "hidden": false,
    "investors": [],
@@ -57182,6 +58068,24 @@
      "published": "2026-07-14T07:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "7c171b004703e151"
+    },
+    {
+     "id": "b8826d044d66db9b",
+     "title": "New 75-acre data center proposed in Salem",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQmg5ei1iLUxQbmtYWDJrYVBvZGFpSGhicVpmYzRUcUFLMzNwS2M1NXFTcjVna0o2NWE1ODdRZmpOc0hXOWNsVTlEMUV0bUNnX242MlFxNGFUWGNBVmQyRU5nbXg5cFVEd2JnM2g4ZWVaaTl5bndqeWtQcEJrQXhMUGxJRQ?oc=5",
+     "source": "KPTV",
+     "published": "2026-07-15T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e0ff4b2e55bc77d9"
+    },
+    {
+     "id": "e0ff4b2e55bc77d9",
+     "title": "75-acre data center proposed in Salem",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvUm9Id2lzNVY1MUVNNkZoSFpHRHFBckhRMnRlYjlvZ0VMaUNJNUZkRjBBSGtQdnZyeklOU29PSllPdWNEOGZRcDZWYkx1OUg2TkhiYUE0ZjB2b1pVZ2d2MjJzQWFZM0hPR3RUQ1NMVHhDRkJ6eFHSAYoBQVVfeXFMT2MyNmtfVzVXQVBMX0ZpUmNIWGhOMmZlWUtPemtnT0ZETUhKdVoyMGZ0cVk0OV8xT091NlZZWEU0eWczV1M3c3Zfc21wdlZsTDVKNmU2cDd1VkhBa0ROR181R01MWmRnQ0tYTERfeExYY3AtemRJRFZ5RFl3blRwMmkxV3hsbmVWX2N3?oc=5",
+     "source": "KPTV",
+     "published": "2026-07-15T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e0ff4b2e55bc77d9"
     },
     {
      "id": "d7a69f3d453876d0",
@@ -60382,6 +61286,33 @@
    "notes": "",
    "news": [
     {
+     "id": "04a9f13d5a616433",
+     "title": "Data center approved for Temple, bringing jobs and economic impact",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOa01DU3Q5QktJYWxtQjBZU1lsb045eFVyQ3J4UkVfVGtSREtUMGRSNzUzandQb1h6RDExbG9kQklmWEQwOWpLU01PXzQ1OWdMcDVTckZaWWh1QXFTRWZXcmRBLTBaTGozYlptdUFHelFFMTFaX0ZYM2h4aGs0RmFJYUx6U3BQYzREM25KaTI5dklJRWRjaE1SUkR4OEZiT0piWWxUNnlabUN3bnJ1Y2VTeWxMeDZaY0JWc3FwYlhpSURTdjJzNldOdm5XTWthNzJPdG5GTzhmQUg0Zw?oc=5",
+     "source": "KXXV",
+     "published": "2025-09-19T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "04a9f13d5a616433"
+    },
+    {
+     "id": "6d55fef17e356206",
+     "title": "How Temple's ASR project became tied to Rowan's changing data center plans",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORWhHZ1pOdXg4elM1bnJvYmhacl9yTzdjblBDTzVtS1FGNjZWaTlwbWhQeW5LajlUOWpDZ0psaHhsRm5xVGxwczMzc25ETzJrRk1wOXNTOHducGlULWJTLTBtR0RyeHVYSGZiaGhoMFVFOWtQNEJHZWxtYkQ3MFhCS0ZwX2s1V2Nmc2o4LTQ2c0hXd0E1TlBVTnZ4SlZuU21FT0dEMHd4V1daZHJEcE9mSzFNd0V3Y2tLWUFadVQ5bjk5Z080U0tVTkVhLU9Jajh1cXY2Uw?oc=5",
+     "source": "KCENTV.com",
+     "published": "2026-07-17T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "6d55fef17e356206"
+    },
+    {
+     "id": "34546092d1cdeb0d",
+     "title": "Temple approves new data center rules as residents push for stronger protections",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbFhtaFR0Wjg0SllYVUVCbFNVVHkyeDlTa3pabFEwSWd6cUd2WFVwQ0NjTG16RU5wbURra2s3ZUtHaWRyUzJJYmJlTjJ6S3JvLWJyaVltOWlYUW9ITWIweUh5cXpsek94RDkwaW1BbWE3RUZTNGtxbHBhN1hVa1NHUjIxMDFRUFpaRWRyS0loSWtHVmRXdWl3SmtzZm5jVUdQSnl0N0FpNXVwTTZVZm00RmFaWmxPQXR0azBsdVotZlBSZnVlN3BOLXhmNzFmVEM3V0xyQjh5SHVVdWNVN1FGRU51Ny1NR24xM2R1eg?oc=5",
+     "source": "KCENTV.com",
+     "published": "2026-09-03T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "34546092d1cdeb0d"
+    },
+    {
      "id": "0e23a00c50fefbdb",
      "title": "Temple City Council approves new data center requirements, development agreements",
      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTkotRXJfYl80ZGVzUUtDY2NVSHMyOFFVRWZxajM2dXNLbmZWZFBpLUZFUnlqbVAxeWI5RlVGamVrYTNSbWhsZFFHbGdDaWpGbDhXSndweXhHcjZQb2RWUTg0ZnhOLTNNQ0hSUHFCeVA4UFV1UXMyTDFBOGdBejg0N0tHOGVWRVpTSVB0cHg3bl9hYVFjYnREX0s2and2c1pmdmhtSzUtNzVkX1VYWm1TaURSby1qU0hRRVhTdGRNU3VWWVpCYTRhR2ZJUndKdW1WMzlscFVaTmRQaHNBNVgxMk53aGNhdTVk?oc=5",
@@ -60400,7 +61331,7 @@
      "cluster_id": "1c60e296d2aaa637"
     }
    ],
-   "first_seen": "2026-09-18T07:00:00+00:00",
+   "first_seen": "2025-09-19T07:00:00+00:00",
    "name_hints": [
     "Rowan Data Center"
    ],
@@ -60411,12 +61342,22 @@
    "status": "Announced",
    "status_history": [
     {
-     "date": "2026-09-18T07:00:00+00:00",
+     "date": "2025-09-19T07:00:00+00:00",
      "status": "Announced",
-     "headline_id": "0e23a00c50fefbdb"
+     "headline_id": "04a9f13d5a616433"
     }
    ],
    "events": [
+    {
+     "date": "2025-09-19T07:00:00+00:00",
+     "type": "Approval",
+     "headline_id": "04a9f13d5a616433"
+    },
+    {
+     "date": "2026-09-03T07:00:00+00:00",
+     "type": "Approval",
+     "headline_id": "34546092d1cdeb0d"
+    },
     {
      "date": "2026-09-18T07:00:00+00:00",
      "type": "Approval",
@@ -62072,6 +63013,18 @@
      "type": "Moved to Stickney",
      "headline_id": "51206dad87435644",
      "from": "Yorkville, Illinois, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Yorkville",
+     "headline_id": "edfa97b6f21760b8",
+     "from": "Stickney, Illinois, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Stickney",
+     "headline_id": "51206dad87435644",
+     "from": "Yorkville, Illinois, US"
     }
    ],
    "capacity_mw": null,
@@ -62083,6 +63036,18 @@
    "location_events": [
     {
      "date": "2026-11-18",
+     "type": "Moved to Stickney",
+     "headline_id": "51206dad87435644",
+     "from": "Yorkville, Illinois, US"
+    },
+    {
+     "date": "2026-12-07",
+     "type": "Moved to Yorkville",
+     "headline_id": "edfa97b6f21760b8",
+     "from": "Stickney, Illinois, US"
+    },
+    {
+     "date": "2026-12-07",
      "type": "Moved to Stickney",
      "headline_id": "51206dad87435644",
      "from": "Yorkville, Illinois, US"

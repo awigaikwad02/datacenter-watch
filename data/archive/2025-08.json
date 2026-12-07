@@ -1143,8 +1143,8 @@
    "locations": [
     {
      "name": "Santa Teresa, New Mexico, US",
-     "lat": 36.1534,
-     "lon": -106.6795,
+     "lat": 31.8559,
+     "lon": -106.6392,
      "level": 3,
      "precision": "city",
      "country": "US"
@@ -1547,7 +1547,6 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "investment_usd_b": 9.0,
    "cluster_id": "52e2bf4cc9d1c50a",
    "cluster_title": "Google announces $9 billion investment in Virginia, including a Chesterfield data center"
   },
@@ -2320,7 +2319,6 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "investment_usd_b": 9.0,
    "cluster_id": "1159cc827da159ea",
    "cluster_title": "Data centers near Gainesville High part of Google's $9B spend in Virginia"
   },
@@ -3540,11 +3538,22 @@
     "AI Infrastructure",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Stillwater, Oklahoma, US",
+     "lat": 36.1156,
+     "lon": -97.0584,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "OK"
+   ],
+   "state": "OK",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [
     "Google"
    ],
@@ -11128,8 +11137,8 @@
    "locations": [
     {
      "name": "New Carlisle, Indiana, US",
-     "lat": 41.7,
-     "lon": -86.17,
+     "lat": 41.7003,
+     "lon": -86.5095,
      "level": 3,
      "precision": "city",
      "country": "US"

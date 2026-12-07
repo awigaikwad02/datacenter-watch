@@ -5922,11 +5922,22 @@
     "Analysis / Opinion",
     "New Announcement"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Washington, US",
+     "lat": 47.4,
+     "lon": -120.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WA"
+   ],
+   "state": "WA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -6210,11 +6221,22 @@
     "New Announcement",
     "Analysis / Opinion"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Washington, US",
+     "lat": 47.4,
+     "lon": -120.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WA"
+   ],
+   "state": "WA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -8114,7 +8136,6 @@
    ],
    "builders": [],
    "suppliers": [],
-   "investment_usd_b": 500.0,
    "cluster_id": "9bd17ffc870b5f31",
    "cluster_title": "Port Washington data center to house OpenAI and Oracle as part of $500B Stargate program"
   },
@@ -9076,11 +9097,23 @@
     "New Announcement",
     "AI Infrastructure"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Morgan County, Indiana, US",
+     "lat": 39.482,
+     "lon": -86.446,
+     "level": 3,
+     "precision": "county",
+     "country": "US",
+     "metro": "Indianapolis"
+    }
+   ],
+   "states": [
+    "IN"
+   ],
+   "state": "IN",
+   "county": "Morgan County, Indiana, US",
+   "location_precision": "county",
    "companies": [
     "Google"
    ],
@@ -9305,11 +9338,23 @@
    "tags": [
     "Environment"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Washington County, Pennsylvania, US",
+     "lat": 40.189,
+     "lon": -80.248,
+     "level": 3,
+     "precision": "county",
+     "country": "US",
+     "metro": "Pittsburgh"
+    }
+   ],
+   "states": [
+    "PA"
+   ],
+   "state": "PA",
+   "county": "Washington County, Pennsylvania, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -9836,8 +9881,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "b1d8a67e82e19957",
-   "cluster_title": "Google reveals itself as developer behind 500-acre Morgan County data center campus"
+   "cluster_id": "86cb9c32d0ba25e6",
+   "cluster_title": "Google confirmed to be developer behind proposed Morgan County data center"
   },
   {
    "id": "8542a133a80cb898",
@@ -11349,8 +11394,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "17dbd19ddbac07cd",
-   "cluster_title": "Norton halts data center plan at former PPG mine site amid community opposition"
+   "cluster_id": "957aeb116c1f19bf",
+   "cluster_title": "Norton City Council: Proposed data center project at PPG Mine site will not move forward"
   },
   {
    "id": "675e15c3e33227aa",
@@ -11740,11 +11785,22 @@
     "New Announcement",
     "Economy / Jobs"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Washington, US",
+     "lat": 47.4,
+     "lon": -120.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WA"
+   ],
+   "state": "WA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -11801,11 +11857,22 @@
     "New Announcement",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Henry County, Indiana, US",
+     "lat": 39.931,
+     "lon": -85.395,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IN"
+   ],
+   "state": "IN",
+   "county": "Henry County, Indiana, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -11889,11 +11956,23 @@
     "New Announcement",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Norton, Ohio, US",
+     "lat": 41.0292,
+     "lon": -81.6382,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "Cleveland"
+    }
+   ],
+   "states": [
+    "OH"
+   ],
+   "state": "OH",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -16818,11 +16897,11 @@
    ],
    "locations": [
     {
-     "name": "Texas, US",
-     "lat": 31.5,
-     "lon": -99.3,
-     "level": 2,
-     "precision": "source",
+     "name": "Temple, Texas, US",
+     "lat": 31.0982,
+     "lon": -97.3428,
+     "level": 3,
+     "precision": "city",
      "country": "US"
     }
    ],
@@ -16831,7 +16910,7 @@
    ],
    "state": "TX",
    "county": null,
-   "location_precision": "source",
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -21223,11 +21302,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Indiana, US",
+     "lat": 39.9,
+     "lon": -86.3,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IN"
+   ],
+   "state": "IN",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],

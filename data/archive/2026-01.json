@@ -8058,11 +8058,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Linn County, Iowa, US",
+     "lat": 42.079,
+     "lon": -91.599,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IA"
+   ],
+   "state": "IA",
+   "county": "Linn County, Iowa, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -11036,11 +11047,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Clinton County, Indiana, US",
+     "lat": 40.302,
+     "lon": -86.474,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IN"
+   ],
+   "state": "IN",
+   "county": "Clinton County, Indiana, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -13346,11 +13368,22 @@
    "tags": [
     "New Announcement"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Simpson County, Kentucky, US",
+     "lat": 36.742,
+     "lon": -86.581,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "KY"
+   ],
+   "state": "KY",
+   "county": "Simpson County, Kentucky, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -15020,14 +15053,6 @@
    ],
    "locations": [
     {
-     "name": "Madison County, Nebraska, US",
-     "lat": 41.917,
-     "lon": -97.601,
-     "level": 3,
-     "precision": "county",
-     "country": "US"
-    },
-    {
      "name": "Nebraska, US",
      "lat": 41.5,
      "lon": -99.8,
@@ -15040,8 +15065,8 @@
     "NE"
    ],
    "state": "NE",
-   "county": "Madison County, Nebraska, US",
-   "location_precision": "county",
+   "county": null,
+   "location_precision": "state",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -17198,20 +17223,21 @@
    ],
    "locations": [
     {
-     "name": "DeKalb, Illinois, US",
-     "lat": 41.93,
-     "lon": -88.75,
+     "name": "DeKalb County, Georgia, US",
+     "lat": 33.768,
+     "lon": -84.225,
      "level": 3,
-     "precision": "city",
-     "country": "US"
+     "precision": "county",
+     "country": "US",
+     "metro": "Atlanta"
     }
    ],
    "states": [
-    "IL"
+    "GA"
    ],
-   "state": "IL",
-   "county": null,
-   "location_precision": "city",
+   "state": "GA",
+   "county": "DeKalb County, Georgia, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -21319,11 +21345,22 @@
    "tags": [
     "Community"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Illinois, US",
+     "lat": 40.0,
+     "lon": -89.2,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -24021,11 +24058,22 @@
    "tags": [
     "New Announcement"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Logan County, Illinois, US",
+     "lat": 40.124,
+     "lon": -89.367,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
+   "county": "Logan County, Illinois, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],

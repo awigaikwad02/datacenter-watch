@@ -477,8 +477,8 @@
    "suppliers": [
     "Bloom Energy"
    ],
-   "cluster_id": "3b88ac6dfffc5716",
-   "cluster_title": "SpaceX Plans Bloom Energy Power System for Texas AI Data Center"
+   "cluster_id": "192b3e3c674bbe31",
+   "cluster_title": "SpaceX Taps Bloom Energy Fuel Cells for Texas Data Center as BE Jumps 18.7%"
   },
   {
    "id": "c027f47bf55ab21f",
@@ -674,7 +674,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "34848aaee62257d6",
+   "cluster_id": "54b1e3a6cc5ccbd2",
    "cluster_title": "Chicago Bears stadium news today: Illinois lawmakers weigh data center regulation, Bears stadium deal during veto session"
   },
   {
@@ -1119,8 +1119,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "bd902fea5a923c3e",
-   "cluster_title": "Washington Gov. Ferguson aims to eliminate tax breaks for data centers"
+   "cluster_id": "e42f3d32377f319b",
+   "cluster_title": "Ferguson pushes to end all remaining state tax breaks for data centers in Washington"
   },
   {
    "id": "6890891cf11708b0",
@@ -1372,8 +1372,8 @@
     "Bloom Energy"
    ],
    "name_hint": "Texas AI Data Center",
-   "cluster_id": "6b2baebfebb37c2f",
-   "cluster_title": "SpaceX to use Bloom fuel cells for Texas AI data center, Bloomberg News reports"
+   "cluster_id": "192b3e3c674bbe31",
+   "cluster_title": "SpaceX Taps Bloom Energy Fuel Cells for Texas Data Center as BE Jumps 18.7%"
   },
   {
    "id": "3eff013f9291a1c6",
@@ -1471,8 +1471,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "9a32c292ca77b862",
-   "cluster_title": "Republican Delegate proposes putting data center revenue toward electricity bill credits"
+   "cluster_id": "66e244875e5bda8b",
+   "cluster_title": "GOP Delegate proposes putting data center revenue toward electricity bill credits"
   },
   {
    "id": "fd4ef9ec8574350b",
@@ -1534,7 +1534,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "283bc1c763c5ef14",
-   "cluster_title": "Consumer advocates ask US to delay PJM capacity auction over data center demand"
+   "cluster_title": "Consumer groups ask FERC to delay PJM power auction over data center demand forecast"
   },
   {
    "id": "4574181d43c75ada",
@@ -1881,8 +1881,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "5333e32d5309e564",
-   "cluster_title": "Governor Ferguson announces plan to end data center tax breaks, establish most comprehensive regulations in the nation"
+   "cluster_id": "30c331d49b066b15",
+   "cluster_title": "Governor Ferguson announces plan to end data center tax breaks, establish most comprehensive regulations in the nation | Governor Bob Ferguson"
   },
   {
    "id": "192b3e3c674bbe31",
@@ -2343,8 +2343,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "7bf9b40b9db5c676",
-   "cluster_title": "Consumer advocates ask US to delay PJM capacity auction over data center demand"
+   "cluster_id": "283bc1c763c5ef14",
+   "cluster_title": "Consumer groups ask FERC to delay PJM power auction over data center demand forecast"
   },
   {
    "id": "60b69fa25f1e14a3",
@@ -2557,7 +2557,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "ac33b09ed34fcda0",
-   "cluster_title": "WA lawmakers seek to rein in data centers as public sentiment sours"
+   "cluster_title": "Washington lawmakers seek to rein in data centers as public sentiment sours in state"
   },
   {
    "id": "f5dc6a13e1047776",
@@ -2702,7 +2702,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "6cb1ec31f15afa30",
-   "cluster_title": "Part of controversial data center project gets green light from state board"
+   "cluster_title": "Part of controversial data center project gets green light from state board - Columbus Business First"
   },
   {
    "id": "750cdb2db6a67e19",
@@ -2955,7 +2955,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "283bc1c763c5ef14",
-   "cluster_title": "Consumer advocates ask FERC to delay PJM capacity auction over data center demand concerns"
+   "cluster_title": "Consumer groups ask FERC to delay PJM power auction over data center demand forecast"
   },
   {
    "id": "04e1a7b9ed90193d",
@@ -3091,8 +3091,8 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 0.344,
-   "cluster_id": "73cc5a0bac4b8e53",
-   "cluster_title": "Loudoun faces lawsuits seeking $344 million in damages over rejected data centers, substation"
+   "cluster_id": "f159ff285ae90b04",
+   "cluster_title": "2 Companies File Suits Over Loudoun Data Center, Substation Denials"
   },
   {
    "id": "ac45d0ea659f7472",
@@ -3236,8 +3236,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "b116652a7d21bccd",
-   "cluster_title": "Goldman Sachs hires Morgan Stanley banker for data center power coverage"
+   "cluster_id": "686cbdd7b2c839a0",
+   "cluster_title": "Goldman Sachs Hires Morgan Stanley’s Kelly for Data Center Power Push"
   },
   {
    "id": "5be8d982d091a7f0",
@@ -4874,11 +4874,22 @@
     "Community",
     "Politics"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Wisconsin, US",
+     "lat": 44.6,
+     "lon": -89.9,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WI"
+   ],
+   "state": "WI",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -4900,11 +4911,22 @@
     "Community",
     "Politics"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Wisconsin, US",
+     "lat": 44.6,
+     "lon": -89.9,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WI"
+   ],
+   "state": "WI",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -5254,8 +5276,8 @@
    "builders": [],
    "suppliers": [],
    "name_hint": "SpaceX Data Center",
-   "cluster_id": "d4eb3a369853a1c2",
-   "cluster_title": "Cochise County supervisors to consider response to attorney general over proposed SpaceX data center"
+   "cluster_id": "7e4ff6d7eae59fe0",
+   "cluster_title": "SpaceX plans $50B data center campus in Cochise County"
   },
   {
    "id": "f54cb22f161612da",
@@ -5878,7 +5900,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "f71c4c1e6bbe20ab",
-   "cluster_title": "Entergy's data center-driven natural gas buildout"
+   "cluster_title": "Entergy's data center-driven natural gas buildout will cost Louisiana residents"
   },
   {
    "id": "f71c4c1e6bbe20ab",
@@ -5905,7 +5927,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "f71c4c1e6bbe20ab",
-   "cluster_title": "Entergy's data center-driven natural gas buildout"
+   "cluster_title": "Entergy's data center-driven natural gas buildout will cost Louisiana residents"
   },
   {
    "id": "b2d8b2bd07493072",
@@ -6000,7 +6022,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "dd3c619557a37799",
-   "cluster_title": "Delegate Cornett: Return Data Center Tax Dollars to Families"
+   "cluster_title": "Bill Would Return Data Center Tax Dollars to Virginia Families"
   },
   {
    "id": "0d4e70513e933633",
@@ -6256,8 +6278,8 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 1.125,
-   "cluster_id": "b23a6bc2cc6be127",
-   "cluster_title": "Core Scientific Secures $1.1B Bridge Loan for AI Data Center Expansion"
+   "cluster_id": "12bced224e598822",
+   "cluster_title": "Core Scientific secures $1.125B loan for AI data center expansion"
   },
   {
    "id": "a2b98276d0e78a72",
@@ -6392,7 +6414,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "dea01ca0822f1bac",
-   "cluster_title": "SpaceX gets approval for 1 million data center satellites"
+   "cluster_title": "SpaceX wins FCC approval for plan to deploy 1 million data-center satellites"
   },
   {
    "id": "4eae99d2a58e5b3e",
@@ -6635,8 +6657,8 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 1.1,
-   "cluster_id": "b23a6bc2cc6be127",
-   "cluster_title": "Core Scientific Secures $1.1B Bridge Loan for AI Data Center Expansion"
+   "cluster_id": "12bced224e598822",
+   "cluster_title": "Core Scientific secures $1.125B loan for AI data center expansion"
   },
   {
    "id": "1ab0b6e20bbe9736",
@@ -6758,8 +6780,8 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 0.3,
-   "cluster_id": "96f36c7a2c0a710f",
-   "cluster_title": "Two Firms Sue Loudoun County for $300M-Plus Over Data Center Rejections"
+   "cluster_id": "f159ff285ae90b04",
+   "cluster_title": "2 Companies File Suits Over Loudoun Data Center, Substation Denials"
   },
   {
    "id": "c9f138d3b8183b28",
@@ -6821,11 +6843,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -6845,11 +6878,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -6870,11 +6914,23 @@
     "New Announcement",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Greeley, Colorado, US",
+     "lat": 40.4233,
+     "lon": -104.7091,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "Denver"
+    }
+   ],
+   "states": [
+    "CO"
+   ],
+   "state": "CO",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -6894,11 +6950,22 @@
    "tags": [
     "Power / Utility"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Alabama, US",
+     "lat": 32.8,
+     "lon": -86.8,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "AL"
+   ],
+   "state": "AL",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [
     "xAI"
    ],
@@ -6984,8 +7051,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "5333e32d5309e564",
-   "cluster_title": "Governor Ferguson announces plan to end data center tax breaks, establish most comprehensive regulations in the nation"
+   "cluster_id": "30c331d49b066b15",
+   "cluster_title": "Governor Ferguson announces plan to end data center tax breaks, establish most comprehensive regulations in the nation | Governor Bob Ferguson"
   },
   {
    "id": "11ed7067d44f387b",
@@ -7106,8 +7173,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "1aa875fc7ca9e7b5",
-   "cluster_title": "Augusta mayor-elect seeks delay in vote on potential data center"
+   "cluster_id": "d5f57b49aa8d98e2",
+   "cluster_title": "Kendrick seeks delay in Augusta data center vote"
   },
   {
    "id": "4b3a8c8ad7f88b6d",
@@ -9106,8 +9173,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "214c5091f2d72395",
-   "cluster_title": "Microchip to spin off data center unit as PMC Solutions, eyes IPO"
+   "cluster_id": "ee51bef6bfc05fb6",
+   "cluster_title": "Microchip to spin off data center business as PMC Solutions, plans IPO within 18 months"
   },
   {
    "id": "3bf84e9ce731943a",
@@ -9243,18 +9310,29 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Augusta, Georgia, US",
+     "lat": 33.471,
+     "lon": -81.9748,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
    "builders": [],
    "suppliers": [],
    "cluster_id": "d5f57b49aa8d98e2",
-   "cluster_title": "Kendrick Asks Augusta to Delay Data Center Vote"
+   "cluster_title": "Kendrick seeks delay in Augusta data center vote"
   },
   {
    "id": "74dfff41292bb892",
@@ -9278,8 +9356,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "214c5091f2d72395",
-   "cluster_title": "Microchip to spin off data center unit as PMC Solutions, eyes IPO"
+   "cluster_id": "ee51bef6bfc05fb6",
+   "cluster_title": "Microchip to spin off data center business as PMC Solutions, plans IPO within 18 months"
   },
   {
    "id": "e0db65f61222abd0",
@@ -9476,7 +9554,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "d5f57b49aa8d98e2",
-   "cluster_title": "Kendrick Asks Augusta to Delay Data Center Vote"
+   "cluster_title": "Kendrick seeks delay in Augusta data center vote"
   },
   {
    "id": "2f1476a1e2aa918e",
@@ -9500,8 +9578,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "214c5091f2d72395",
-   "cluster_title": "Microchip to spin off data center unit as PMC Solutions, eyes IPO"
+   "cluster_id": "ee51bef6bfc05fb6",
+   "cluster_title": "Microchip to spin off data center business as PMC Solutions, plans IPO within 18 months"
   },
   {
    "id": "214c5091f2d72395",
@@ -9525,8 +9603,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "214c5091f2d72395",
-   "cluster_title": "Microchip to spin off data center unit as PMC Solutions, eyes IPO"
+   "cluster_id": "ee51bef6bfc05fb6",
+   "cluster_title": "Microchip to spin off data center business as PMC Solutions, plans IPO within 18 months"
   },
   {
    "id": "ee51bef6bfc05fb6",
@@ -10606,11 +10684,23 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "DeSoto County, Mississippi, US",
+     "lat": 34.876,
+     "lon": -89.991,
+     "level": 3,
+     "precision": "county",
+     "country": "US",
+     "metro": "Memphis"
+    }
+   ],
+   "states": [
+    "MS"
+   ],
+   "state": "MS",
+   "county": "DeSoto County, Mississippi, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -10814,11 +10904,22 @@
    "feed": "Google News: Local approvals",
    "category": "General",
    "tags": [],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Augusta, Georgia, US",
+     "lat": 33.471,
+     "lon": -81.9748,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -11124,11 +11225,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Connecticut, US",
+     "lat": 41.6,
+     "lon": -72.7,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "CT"
+   ],
+   "state": "CT",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -11223,11 +11335,22 @@
    "tags": [
     "Analysis / Opinion"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Cherokee County, North Carolina, US",
+     "lat": 35.133,
+     "lon": -84.064,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "NC"
+   ],
+   "state": "NC",
+   "county": "Cherokee County, North Carolina, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -11554,11 +11677,22 @@
    "feed": "Google News: Data center",
    "category": "General",
    "tags": [],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Georgia, US",
+     "lat": 32.7,
+     "lon": -83.4,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -11587,7 +11721,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "37fbdf2f80fc9d4b",
-   "cluster_title": "Monticello faces pivotal data center decision Monday"
+   "cluster_title": "Monticello faces pivotal data center decision tonight"
   },
   {
    "id": "701b750adede0696",
@@ -12030,7 +12164,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "4f7368b70f3a41f6",
-   "cluster_title": "Denton Weighs 90-Day Data Center Moratorium"
+   "cluster_title": "Denton approves 90-day moratorium on new data center developments"
   },
   {
    "id": "762a0b0847f0107a",
@@ -12763,7 +12897,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "32b5628cc44684d7",
+   "cluster_id": "a485e1b8ba99f6dd",
    "cluster_title": "Abilene data center buildout raises labor costs as Texas construction market tightens"
   },
   {
@@ -12854,11 +12988,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Mississippi, US",
+     "lat": 32.7,
+     "lon": -89.7,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "MS"
+   ],
+   "state": "MS",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -13237,7 +13382,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "e527d6cee04f73b0",
-   "cluster_title": "Fairfield council to discuss data center policy, moratorium"
+   "cluster_title": "Council to discuss data center moratorium in Greenville County"
   },
   {
    "id": "1b2e4a6d2a3c13f3",
@@ -13287,7 +13432,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "9f1a58125b24ca44",
-   "cluster_title": "Data center ordinance change moves ahead in Columbia County"
+   "cluster_title": "Data center ordinance change moves ahead in Columbia County | WATCH"
   },
   {
    "id": "d80879332477c18e",
@@ -13334,8 +13479,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "9e9634cac5ac7bde",
-   "cluster_title": "Lee attends AI data center ceremony"
+   "cluster_id": "64750988ceead267",
+   "cluster_title": "Lee attends groundbreaking ceremony for major AI data center in Gangwon"
   },
   {
    "id": "841e319dd292254b",
@@ -14150,11 +14295,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Iowa, US",
+     "lat": 42.1,
+     "lon": -93.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IA"
+   ],
+   "state": "IA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -14499,8 +14655,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "58fbfdbc7f394860",
-   "cluster_title": "Missoula community members craft proposed data center zoning regulations"
+   "cluster_id": "24c759fa8dda80f3",
+   "cluster_title": "Missoula community members come together to craft their own data center zoning regulations"
   },
   {
    "id": "026418855db69dca",
@@ -15130,8 +15286,8 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 17.0,
-   "cluster_id": "48b431ff964d0354",
-   "cluster_title": "Coweta County voters to decide Jan. 12 on $17 billion data center project"
+   "cluster_id": "049ad99a2f2dbf0e",
+   "cluster_title": "Special election set for voters to decide on $17 billion Coweta County data center"
   },
   {
    "id": "794af60a77f2b750",
@@ -16328,7 +16484,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "dea01ca0822f1bac",
-   "cluster_title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space"
+   "cluster_title": "SpaceX wins FCC approval for plan to deploy 1 million data-center satellites"
   },
   {
    "id": "a7ca3df137ae1514",
@@ -17158,7 +17314,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "234f889c7b9aa729",
-   "cluster_title": "City Council advances construction regulations, including changes to data center requirements"
+   "cluster_title": "Cheyenne advances construction regulations, including changes to data center requirements"
   },
   {
    "id": "f7fd93bda1bb6c01",
@@ -17491,8 +17647,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "12f179e413a196de",
-   "cluster_title": "Work begins on data center project in this Wayne County community"
+   "cluster_id": "b0cca7d175e932ab",
+   "cluster_title": "Wayne County orders halt on Google data center construction"
   },
   {
    "id": "87b3d4cfc47a7699",
@@ -17585,11 +17741,22 @@
     "AI Infrastructure",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Columbia County, Georgia, US",
+     "lat": 33.544,
+     "lon": -82.264,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
+   "county": "Columbia County, Georgia, US",
+   "location_precision": "county",
    "companies": [
     "Google"
    ],
@@ -17720,8 +17887,8 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 17.0,
-   "cluster_id": "91dd53383d44ce56",
-   "cluster_title": "Georgia Voters To Decide Fate Of Massive $17 Billion Data Center After Furious Residents Revolt"
+   "cluster_id": "049ad99a2f2dbf0e",
+   "cluster_title": "Special election set for voters to decide on $17 billion Coweta County data center"
   },
   {
    "id": "656ae02f34e7c913",
@@ -18034,8 +18201,8 @@
    "suppliers": [],
    "name_hint": "Project Sail",
    "investment_usd_b": 17.0,
-   "cluster_id": "48b431ff964d0354",
-   "cluster_title": "Coweta County voters to decide Jan. 12 on $17 billion data center project"
+   "cluster_id": "049ad99a2f2dbf0e",
+   "cluster_title": "Special election set for voters to decide on $17 billion Coweta County data center"
   },
   {
    "id": "9a862479167c2e6d",
@@ -18715,8 +18882,8 @@
    "suppliers": [],
    "name_hint": "Project Sail",
    "investment_usd_b": 17.0,
-   "cluster_id": "48b431ff964d0354",
-   "cluster_title": "Coweta County voters to decide Jan. 12 on $17 billion data center project"
+   "cluster_id": "049ad99a2f2dbf0e",
+   "cluster_title": "Special election set for voters to decide on $17 billion Coweta County data center"
   },
   {
    "id": "1fe5e8a51fd824e2",
@@ -19406,7 +19573,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "dea01ca0822f1bac",
-   "cluster_title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space"
+   "cluster_title": "SpaceX wins FCC approval for plan to deploy 1 million data-center satellites"
   },
   {
    "id": "b75712d4717de343",
@@ -19596,11 +19763,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Delaware County, Pennsylvania, US",
+     "lat": 39.916,
+     "lon": -75.401,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "PA"
+   ],
+   "state": "PA",
+   "county": "Delaware County, Pennsylvania, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -19679,7 +19857,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "dea01ca0822f1bac",
-   "cluster_title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space"
+   "cluster_title": "SpaceX wins FCC approval for plan to deploy 1 million data-center satellites"
   },
   {
    "id": "53abdbff6753ddb3",
@@ -19703,7 +19881,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "33cbd5b96d257961",
+   "cluster_id": "ec517474d5736ce2",
    "cluster_title": "SpaceX gets approval for 1 million data center satellites"
   },
   {
@@ -19883,8 +20061,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "e0c744b1a9db5b6a",
-   "cluster_title": "Innomotics introduces new GEN C generator for reliable data center power supply at SPS 2026"
+   "cluster_id": "98d9356fdaa84326",
+   "cluster_title": "Innomotics introduces new GEN C generator for reliable data center power supply at SPS 2026 | news aktuell GmbH"
   },
   {
    "id": "98d9356fdaa84326",
@@ -20229,7 +20407,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "dea01ca0822f1bac",
-   "cluster_title": "SpaceX gets approval for 1 million data center satellites"
+   "cluster_title": "SpaceX wins FCC approval for plan to deploy 1 million data-center satellites"
   },
   {
    "id": "3db555cac88159ca",
@@ -20555,8 +20733,8 @@
    "builders": [],
    "suppliers": [],
    "name_hint": "SpaceX Data Center",
-   "cluster_id": "d4eb3a369853a1c2",
-   "cluster_title": "Cochise County supervisors to consider response to attorney general over proposed SpaceX data center"
+   "cluster_id": "7e4ff6d7eae59fe0",
+   "cluster_title": "SpaceX plans $50B data center campus in Cochise County"
   },
   {
    "id": "48063908cfad908b",
@@ -20987,8 +21165,8 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 17.0,
-   "cluster_id": "48b431ff964d0354",
-   "cluster_title": "Coweta County voters to decide Jan. 12 on $17 billion data center project"
+   "cluster_id": "049ad99a2f2dbf0e",
+   "cluster_title": "Special election set for voters to decide on $17 billion Coweta County data center"
   },
   {
    "id": "4c4f2fa5ba958f10",
@@ -21049,8 +21227,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "8fa4ee7bed324a66",
-   "cluster_title": "FCC clears SpaceX to build up to 1 million AI data center satellites in space"
+   "cluster_id": "dea01ca0822f1bac",
+   "cluster_title": "SpaceX wins FCC approval for plan to deploy 1 million data-center satellites"
   },
   {
    "id": "8fda0e7db8c9a914",
@@ -21195,11 +21373,22 @@
     "Economy / Jobs",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Illinois, US",
+     "lat": 40.0,
+     "lon": -89.2,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -21600,7 +21789,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "bd567fd59536cdb0",
-   "cluster_title": "Town of Cicero leaders vote down a data center moratorium; councilors say the law is too vague"
+   "cluster_title": "Town of Cicero leaders vote down a data center moratorium, councilors say the law is too vague"
   },
   {
    "id": "6ccfc796272933a5",
@@ -22411,11 +22600,22 @@
     "New Announcement",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Iowa, US",
+     "lat": 42.1,
+     "lon": -93.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IA"
+   ],
+   "state": "IA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -23064,7 +23264,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "ec517474d5736ce2",
-   "cluster_title": "SpaceX Gets U.S. Approval to Run One Million Orbital Data Centers"
+   "cluster_title": "SpaceX gets approval for 1 million data center satellites"
   },
   {
    "id": "33cbd5b96d257961",
@@ -23090,7 +23290,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "ec517474d5736ce2",
-   "cluster_title": "SpaceX Gets U.S. Approval to Run One Million Orbital Data Centers"
+   "cluster_title": "SpaceX gets approval for 1 million data center satellites"
   },
   {
    "id": "36836287e7fd6dc6",
@@ -23114,8 +23314,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "36836287e7fd6dc6",
-   "cluster_title": "FCC authorizes SpaceX to deploy up to 1 million AI data-center satellites"
+   "cluster_id": "dea01ca0822f1bac",
+   "cluster_title": "SpaceX wins FCC approval for plan to deploy 1 million data-center satellites"
   },
   {
    "id": "ea7f249b0f60422e",
@@ -23300,8 +23500,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "8fa4ee7bed324a66",
-   "cluster_title": "FCC clears SpaceX to build up to 1 million AI data center satellites in space"
+   "cluster_id": "dea01ca0822f1bac",
+   "cluster_title": "SpaceX wins FCC approval for plan to deploy 1 million data-center satellites"
   },
   {
    "id": "11873594753fc4e3",
@@ -23326,8 +23526,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "8fa4ee7bed324a66",
-   "cluster_title": "FCC clears SpaceX to build up to 1 million AI data center satellites in space"
+   "cluster_id": "dea01ca0822f1bac",
+   "cluster_title": "SpaceX wins FCC approval for plan to deploy 1 million data-center satellites"
   },
   {
    "id": "6f539437cbb66336",
@@ -23377,7 +23577,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "fde9f98c8dc01913",
-   "cluster_title": "County opens public comment on proposed data center regulations"
+   "cluster_title": "Sweetwater County opens public comment on proposed data center regulations"
   },
   {
    "id": "2efa0c6e2fbbfeb4",
@@ -23412,8 +23612,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "b0f7fdac113b24c6",
-   "cluster_title": "Horn Lake to consider data center moratorium"
+   "cluster_id": "2efa0c6e2fbbfeb4",
+   "cluster_title": "Horn Lake Data Center Moratorium Could Get Vote Dec. 1"
   },
   {
    "id": "dcabbfd9d5d0d66b",
@@ -23498,8 +23698,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "423511fb39905555",
-   "cluster_title": "SpaceX wins FCC approval to deploy 1 million orbital data center satellites"
+   "cluster_id": "dea01ca0822f1bac",
+   "cluster_title": "SpaceX wins FCC approval for plan to deploy 1 million data-center satellites"
   },
   {
    "id": "8fa4ee7bed324a66",
@@ -23524,8 +23724,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "8fa4ee7bed324a66",
-   "cluster_title": "FCC clears SpaceX to build up to 1 million AI data center satellites in space"
+   "cluster_id": "dea01ca0822f1bac",
+   "cluster_title": "SpaceX wins FCC approval for plan to deploy 1 million data-center satellites"
   },
   {
    "id": "04c32f2a625b3e9a",
@@ -23686,7 +23886,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "dea01ca0822f1bac",
-   "cluster_title": "FCC signs off on SpaceX’s plan to put up to 1 million data center satellites into space"
+   "cluster_title": "SpaceX wins FCC approval for plan to deploy 1 million data-center satellites"
   },
   {
    "id": "fbac6c830b8b43e3",
@@ -23949,8 +24149,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "633b0b5b571610d8",
-   "cluster_title": "Rolling Meadows data center gets tax break at raucous council meeting"
+   "cluster_id": "46280110eb25b183",
+   "cluster_title": "Rolling Meadows OKs Data Center Amid Outcry From Crowd At City Council Meeting"
   },
   {
    "id": "38bbb835b23b5adb",
@@ -24922,7 +25122,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "c87b42bf16aff147",
-   "cluster_title": "The Data Center Backlash Has a Playbook"
+   "cluster_title": "Data Center backlash grows"
   },
   {
    "id": "dde51570f9e90df0",
@@ -26437,7 +26637,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "346011cdb991511f",
-   "cluster_title": "How one developer plans to build a big data center in L.A. County where NIMBYs won't notice"
+   "cluster_title": "How one developer plans to build a big data center in Los Angeles County where NIMBYs won't notice"
   },
   {
    "id": "67ca9fe4077bbf6b",
@@ -27455,6 +27655,14 @@
    ],
    "locations": [
     {
+     "name": "Cave City, Kentucky, US",
+     "lat": 37.1367,
+     "lon": -85.9569,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    },
+    {
      "name": "Barren County, Kentucky, US",
      "lat": 36.967,
      "lon": -85.933,
@@ -27468,7 +27676,7 @@
    ],
    "state": "KY",
    "county": "Barren County, Kentucky, US",
-   "location_precision": "county",
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -27792,8 +28000,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "6a0e933c7e63a90a",
-   "cluster_title": "Rolling Meadows approves data center tax incentive over community opposition"
+   "cluster_id": "6f4a265b7a41ddd7",
+   "cluster_title": "Rolling Meadows approves data center tax incentive for development over residents' objections"
   },
   {
    "id": "ff47939a0190b968",
@@ -28212,8 +28420,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "d3b7f7b67a212467",
-   "cluster_title": "Judge rules against Botetourt County over data center agreement"
+   "cluster_id": "c45d03e7c40c26ae",
+   "cluster_title": "Judge rules Botetourt County Google data center deal violated law, halts construction"
   },
   {
    "id": "dac1431430ef1c51",
@@ -28286,11 +28494,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Colchester, Connecticut, US",
+     "lat": 41.5757,
+     "lon": -72.332,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "CT"
+   ],
+   "state": "CT",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -28925,8 +29144,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "bd2551a5f6a8b8f8",
-   "cluster_title": "Questions remain over proposed south Augusta data center ahead of vote"
+   "cluster_id": "5134d1333e3e75bb",
+   "cluster_title": "Questions remain over proposed south Augusta data center ahead of Dec. 1 vote"
   },
   {
    "id": "db0cc985a65d9e13",
@@ -29399,11 +29618,22 @@
    "tags": [
     "Power / Utility"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "New Mexico, US",
+     "lat": 34.4,
+     "lon": -106.1,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "NM"
+   ],
+   "state": "NM",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -30092,8 +30322,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "2615517c29269e2e",
-   "cluster_title": "Data Centers Need Power – Lower Income, Rural Residents Pay the Price"
+   "cluster_id": "dac96095a0ba696f",
+   "cluster_title": "Data centers demand power, rural residents pay the price"
   },
   {
    "id": "81a4326a53515fa2",
@@ -30516,18 +30746,29 @@
     "Community",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Colchester, Connecticut, US",
+     "lat": 41.5757,
+     "lon": -72.332,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "CT"
+   ],
+   "state": "CT",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "8975562e35c955ce",
-   "cluster_title": "Colchester selectmen recommend data center moratorium amid resident concerns"
+   "cluster_id": "65a034704b3b0cd1",
+   "cluster_title": "Colchester leaders urge data center moratorium after resident concerns"
   },
   {
    "id": "1801aba3d9cff897",
@@ -30565,8 +30806,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "12f179e413a196de",
-   "cluster_title": "Work begins on data center project in this Wayne County community"
+   "cluster_id": "b0cca7d175e932ab",
+   "cluster_title": "Wayne County orders halt on Google data center construction"
   },
   {
    "id": "84f0f60f196b7411",
@@ -30858,8 +31099,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "6461589618c688cc",
-   "cluster_title": "Ohio approves two large power plants exclusively for data centers"
+   "cluster_id": "8db6768fc6af6d8b",
+   "cluster_title": "Ohio approves two major natural gas power plants for data centers"
   },
   {
    "id": "9bfb691c188cc968",
@@ -30971,7 +31212,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "e6854a0decbe24ce",
+   "cluster_id": "b0cca7d175e932ab",
    "cluster_title": "Wayne County orders halt on Google data center construction"
   },
   {
@@ -31118,11 +31359,22 @@
    "tags": [
     "Power / Utility"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Arizona, US",
+     "lat": 34.3,
+     "lon": -111.7,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "AZ"
+   ],
+   "state": "AZ",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [
     "SRP"
@@ -31983,8 +32235,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "db6eee958b2f2730",
-   "cluster_title": "Wayne County halts work on Google data center site"
+   "cluster_id": "b0cca7d175e932ab",
+   "cluster_title": "Wayne County orders halt on Google data center construction"
   },
   {
    "id": "c41b1f957e26f9dc",
@@ -32208,8 +32460,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "6e40868855a2318b",
-   "cluster_title": "Sutton’s Select Board is meeting Tuesday night to set a date for a special town meeting about the proposed data center."
+   "cluster_id": "58445eca8a588256",
+   "cluster_title": "Sutton Select Board to consider special town meeting over proposed data center"
   },
   {
    "id": "784333b97b81021c",
@@ -33198,8 +33450,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "02c6517dadb4f7f0",
-   "cluster_title": "Talbot County planning commission makes recommendation on data center ordinance"
+   "cluster_id": "d11ca2b746343aa7",
+   "cluster_title": "Talbot County planning board makes recommendation on data center ordinance"
   },
   {
    "id": "d11ca2b746343aa7",
@@ -33279,8 +33531,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "34cfc20f173634bf",
-   "cluster_title": "AG investigates Google data center approvals in Lea County"
+   "cluster_id": "4289e474f1a2d6fd",
+   "cluster_title": "Lea County approves $130B Google data center bonds near Hobbs amid concerns"
   },
   {
    "id": "4809a50be161258a",
@@ -34415,11 +34667,22 @@
    "feed": "Google News: Data center",
    "category": "General",
    "tags": [],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Pennsylvania, US",
+     "lat": 40.9,
+     "lon": -77.8,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "PA"
+   ],
+   "state": "PA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -34729,8 +34992,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "e62a3387f257464f",
-   "cluster_title": "Data Center Builders Seek Clarity on Rules in Largest US Grid"
+   "cluster_id": "2de9a166bc464b2d",
+   "cluster_title": "SEEKING CLARITY: Data Center Builders Seek Clarity on Rules in Largest US Grid"
   },
   {
    "id": "2f9118a9211a8ca5",
@@ -34819,11 +35082,23 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Alton, Illinois, US",
+     "lat": 38.8906,
+     "lon": -90.1843,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "St. Louis"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -35213,7 +35488,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "b0cca7d175e932ab",
-   "cluster_title": "Construction halted on large Google data center in Michigan over permitting issue"
+   "cluster_title": "Wayne County orders halt on Google data center construction"
   },
   {
    "id": "53ed3234a0c53222",
@@ -35581,11 +35856,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Augusta, Georgia, US",
+     "lat": 33.471,
+     "lon": -81.9748,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -35780,8 +36066,8 @@
    "builders": [],
    "suppliers": [],
    "name_hint": "Trident Data Center",
-   "cluster_id": "8322046399fd5244",
-   "cluster_title": "Aurora passes partial data center moratorium as Trident data center cancels site plan"
+   "cluster_id": "2e172ff61ea248bb",
+   "cluster_title": "Vantage drops proposed Trident data center site in Aurora"
   },
   {
    "id": "398ff24e6aa53048",
@@ -35911,8 +36197,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "44580eef55138088",
-   "cluster_title": "Judge halts Google data center construction in Botetourt County, orders public hearing"
+   "cluster_id": "c45d03e7c40c26ae",
+   "cluster_title": "Judge rules Botetourt County Google data center deal violated law, halts construction"
   },
   {
    "id": "2a1c034358e6bb1d",
@@ -36959,7 +37245,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "f73dfe1c84e676ab",
-   "cluster_title": "EXCLUSIVE: City of Union announces plans for Data Center near Dayton Airport"
+   "cluster_title": "Union, Ohio Data Center Plan Near Dayton Airport Explained"
   },
   {
    "id": "3f7da815eac8a4e8",
@@ -37125,8 +37411,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "66596d9e7dbbd620",
-   "cluster_title": "NMDOJ opens investigation into process surrounding Google data center project in Lea County"
+   "cluster_id": "4289e474f1a2d6fd",
+   "cluster_title": "Lea County approves $130B Google data center bonds near Hobbs amid concerns"
   },
   {
    "id": "64035d7ef5062590",
@@ -37317,7 +37603,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "c45d03e7c40c26ae",
-   "cluster_title": "Judge halts Google data center construction in Botetourt County, orders public hearing"
+   "cluster_title": "Judge rules Botetourt County Google data center deal violated law, halts construction"
   },
   {
    "id": "764279e4ecd171c8",
@@ -37414,8 +37700,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "5d043de30c901ff8",
-   "cluster_title": "New Mexico attorney general to investigate Lea County Google data center project"
+   "cluster_id": "4289e474f1a2d6fd",
+   "cluster_title": "Lea County approves $130B Google data center bonds near Hobbs amid concerns"
   },
   {
    "id": "44b7f06ad36fd5cb",
@@ -37508,11 +37794,22 @@
     "New Announcement",
     "Analysis / Opinion"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Oklahoma, US",
+     "lat": 35.6,
+     "lon": -97.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "OK"
+   ],
+   "state": "OK",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -38092,8 +38389,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "34cfc20f173634bf",
-   "cluster_title": "AG investigates Google data center approvals in Lea County"
+   "cluster_id": "4289e474f1a2d6fd",
+   "cluster_title": "Lea County approves $130B Google data center bonds near Hobbs amid concerns"
   },
   {
    "id": "34cfc20f173634bf",
@@ -38131,8 +38428,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "34cfc20f173634bf",
-   "cluster_title": "AG investigates Google data center approvals in Lea County"
+   "cluster_id": "4289e474f1a2d6fd",
+   "cluster_title": "Lea County approves $130B Google data center bonds near Hobbs amid concerns"
   },
   {
    "id": "95dfd75c51e43e67",
@@ -38506,8 +38803,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "54baee101092e5a0",
-   "cluster_title": "Confusion flares over Augusta data center zoning labels"
+   "cluster_id": "33e79beb2cd2f86a",
+   "cluster_title": "Confusion over Augusta data center zoning labels"
   },
   {
    "id": "72208a750489f53c",
@@ -38790,18 +39087,29 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Talbot County, Georgia, US",
+     "lat": 32.699,
+     "lon": -84.534,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
+   "county": "Talbot County, Georgia, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "ceb2695617bc9ef5",
-   "cluster_title": "Talbot County holds public hearing Monday on data center zoning"
+   "cluster_id": "bbf3b12c3256a75b",
+   "cluster_title": "Data Center zoning public hearings continues in Talbot County"
   },
   {
    "id": "3fc5b94797f7a71d",
@@ -38977,7 +39285,7 @@
    "suppliers": [],
    "name_hint": "Warrick Co. Data Center",
    "cluster_id": "0635661f7178b490",
-   "cluster_title": "Commissioners vote on Warrick Co. data center ordinance"
+   "cluster_title": "Warrick County commissioners vote on data center ordinance"
   },
   {
    "id": "2f97808e339a1315",
@@ -39309,7 +39617,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "c45d03e7c40c26ae",
-   "cluster_title": "Judge blocks Google $3B data center campus in Botetourt"
+   "cluster_title": "Judge rules Botetourt County Google data center deal violated law, halts construction"
   },
   {
    "id": "dccd28264b0f3e81",
@@ -39371,7 +39679,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "e6854a0decbe24ce",
+   "cluster_id": "b0cca7d175e932ab",
    "cluster_title": "Wayne County orders halt on Google data center construction"
   },
   {
@@ -39702,11 +40010,22 @@
     "Cancelled / Blocked",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Virginia, US",
+     "lat": 37.5,
+     "lon": -78.9,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "VA"
+   ],
+   "state": "VA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -39801,7 +40120,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "575024d85d944f2c",
+   "cluster_id": "c45d03e7c40c26ae",
    "cluster_title": "Judge rules Botetourt County Google data center deal violated law, halts construction"
   },
   {
@@ -40167,7 +40486,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "575024d85d944f2c",
+   "cluster_id": "c45d03e7c40c26ae",
    "cluster_title": "Judge rules Botetourt County Google data center deal violated law, halts construction"
   },
   {
@@ -40299,7 +40618,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "575024d85d944f2c",
+   "cluster_id": "c45d03e7c40c26ae",
    "cluster_title": "Judge rules Botetourt County Google data center deal violated law, halts construction"
   },
   {
@@ -40350,7 +40669,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "323be28a463e5fab",
-   "cluster_title": "Data centers flood Black communities without residents having a say"
+   "cluster_title": "In Georgia, data centers flood Black communities without residents having a say -"
   },
   {
    "id": "320db1219bd54add",
@@ -40501,8 +40820,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "d3b7f7b67a212467",
-   "cluster_title": "Judge rules against Botetourt County over data center agreement"
+   "cluster_id": "c45d03e7c40c26ae",
+   "cluster_title": "Judge rules Botetourt County Google data center deal violated law, halts construction"
   },
   {
    "id": "575024d85d944f2c",
@@ -40541,7 +40860,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "575024d85d944f2c",
+   "cluster_id": "c45d03e7c40c26ae",
    "cluster_title": "Judge rules Botetourt County Google data center deal violated law, halts construction"
   },
   {
@@ -40633,7 +40952,7 @@
    "suppliers": [],
    "investment_usd_b": 3.0,
    "cluster_id": "c45d03e7c40c26ae",
-   "cluster_title": "Judge blocks Google $3B data center campus in Botetourt"
+   "cluster_title": "Judge rules Botetourt County Google data center deal violated law, halts construction"
   },
   {
    "id": "b40158c6eb2088e4",
@@ -40918,7 +41237,7 @@
    "builders": [],
    "suppliers": [],
    "name_hint": "Manassas Tech Park",
-   "cluster_id": "73f1d4e754d9f623",
+   "cluster_id": "c75eb267b4f3ff48",
    "cluster_title": "Three new data centers, part of 'Manassas Tech Park II,' pit..."
   },
   {
@@ -40960,7 +41279,7 @@
    "builders": [],
    "suppliers": [],
    "name_hint": "Manassas Tech Park",
-   "cluster_id": "73f1d4e754d9f623",
+   "cluster_id": "c75eb267b4f3ff48",
    "cluster_title": "Three new data centers, part of 'Manassas Tech Park II,' pit..."
   },
   {
@@ -41007,7 +41326,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "09702e8877ed100e",
-   "cluster_title": "Providence Mayor Smiley signs Executive Order addressing data centers"
+   "cluster_title": "Providence Mayor Smiley Signs Data Center Executive Order"
   },
   {
    "id": "0361dd80ee0a15f7",
@@ -41527,7 +41846,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "b0cca7d175e932ab",
-   "cluster_title": "Construction halted on large Google data center in Michigan over permitting issue"
+   "cluster_title": "Wayne County orders halt on Google data center construction"
   },
   {
    "id": "33b69d02d04cca50",
@@ -43734,7 +44053,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "44aebeb1d4a14e76",
-   "cluster_title": "Rapid City Seeks More Public Input on Data Center Regulations"
+   "cluster_title": "Brewer seeks public input on proposed data center regulations"
   },
   {
    "id": "2b780d6c39cb15d1",
@@ -44196,11 +44515,22 @@
    "tags": [
     "Analysis / Opinion"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -44366,11 +44696,22 @@
    "tags": [
     "Analysis / Opinion"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [
     "ERCOT"
@@ -44418,8 +44759,8 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 7.0,
-   "cluster_id": "3321acbab58b3b19",
-   "cluster_title": "Amazon breaks ground on $7 billion data center in Northwest Indiana"
+   "cluster_id": "2238f4f10c2d08be",
+   "cluster_title": "Amazon breaks ground on its $7 billion data center campus in Whe"
   },
   {
    "id": "dbfd02ab631e351f",
@@ -47143,11 +47484,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Talbot County, Georgia, US",
+     "lat": 32.699,
+     "lon": -84.534,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
+   "county": "Talbot County, Georgia, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -47512,11 +47864,23 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Alton, Illinois, US",
+     "lat": 38.8906,
+     "lon": -90.1843,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "St. Louis"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -47857,7 +48221,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "13275ec52152c9c5",
+   "cluster_id": "f299812af2286d9d",
    "cluster_title": "Missouri considers data center moratorium amid Big Tech backlash"
   },
   {
@@ -48109,8 +48473,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "ad5f7b5a03447faf",
-   "cluster_title": "SpaceX Plans Renewable Power for Arizona Data Center"
+   "cluster_id": "461cbecdbe251228",
+   "cluster_title": "SpaceX Pledges Renewable Power for Arizona Data Center"
   },
   {
    "id": "76c0b0ed6cdfe5bb",
@@ -50665,11 +51029,22 @@
    "tags": [
     "Analysis / Opinion"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Illinois, US",
+     "lat": 40.0,
+     "lon": -89.2,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -51144,7 +51519,7 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 130.0,
-   "cluster_id": "b9aeef959ac0611b",
+   "cluster_id": "4289e474f1a2d6fd",
    "cluster_title": "Lea County approves $130B Google data center bonds near Hobbs amid concerns"
   },
   {
@@ -51403,8 +51778,8 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 130.0,
-   "cluster_id": "e926a88c080855db",
-   "cluster_title": "Lea County approves $130 billion Google data center deal"
+   "cluster_id": "4289e474f1a2d6fd",
+   "cluster_title": "Lea County approves $130B Google data center bonds near Hobbs amid concerns"
   },
   {
    "id": "04550b6218f3f25b",
@@ -51682,8 +52057,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "f71179e5ca83f69f",
-   "cluster_title": "Trump Threatens to Bar U.S. Tech Firms From Building Data Centers Abroad"
+   "cluster_id": "3da47bda41b3e9b5",
+   "cluster_title": "Trump Threatens Massive Tax on US Companies Building Data Centers Overseas"
   },
   {
    "id": "61e8cc314b7a974b",
@@ -52239,8 +52614,8 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 0.011,
-   "cluster_id": "1129a4647a0cbb2d",
-   "cluster_title": "Ahwatukee residents seek $11M to stop data center"
+   "cluster_id": "d8f27ce56535364a",
+   "cluster_title": "$11 million notice of claim to be filed against City of Phoenix over Ahwatukee data center project"
   },
   {
    "id": "fa258f4f6ef96115",
@@ -52492,8 +52867,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "4ec4840fc4a4c651",
-   "cluster_title": "San Jose Planning Commission wants authority to approve large data centers"
+   "cluster_id": "10b08f3a0d1fdb64",
+   "cluster_title": "San Jose enacts temporary data center moratorium"
   },
   {
    "id": "076764cbc3fdb12c",
@@ -52601,8 +52976,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "317538dee38ed043",
-   "cluster_title": "San Jose Spotlight: San Jose Enacts Temporary Data Center Moratorium"
+   "cluster_id": "17ea1560e02ac17c",
+   "cluster_title": "Letters: San Jose mustn’t cede its leadership in tech with data center moratorium"
   },
   {
    "id": "db761987bb3dfffb",
@@ -52677,8 +53052,8 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 130.0,
-   "cluster_id": "e926a88c080855db",
-   "cluster_title": "Lea County approves $130 billion Google data center deal"
+   "cluster_id": "4289e474f1a2d6fd",
+   "cluster_title": "Lea County approves $130B Google data center bonds near Hobbs amid concerns"
   },
   {
    "id": "14d660b320beb7a0",
@@ -52716,7 +53091,7 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 130.0,
-   "cluster_id": "e926a88c080855db",
+   "cluster_id": "4289e474f1a2d6fd",
    "cluster_title": "Lea County approves $130B Google data center bonds near Hobbs amid concerns"
   },
   {
@@ -52804,8 +53179,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "41ffe2da96bd3d65",
-   "cluster_title": "News | Market, regulatory shifts could slow data center spending; Senate passes energy bill to speed projects; US construction costs jump"
+   "cluster_id": "2b94bf366dffeff9",
+   "cluster_title": "News | Shifts in market, regulation could slow data center spending; Senate passes energy bill to speed projects; US construction costs jump"
   },
   {
    "id": "2b94bf366dffeff9",
@@ -53246,18 +53621,29 @@
     "Construction",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Washington County, Arkansas, US",
+     "lat": 35.978,
+     "lon": -94.216,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "AR"
+   ],
+   "state": "AR",
+   "county": "Washington County, Arkansas, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
    "builders": [],
    "suppliers": [],
    "cluster_id": "1d1510264e9b776b",
-   "cluster_title": "Washington County Quorum Court to discuss data center moratorium"
+   "cluster_title": "Washington County approves one-year pause on new data center construction"
   },
   {
    "id": "8143423ac4d89b2f",
@@ -53907,7 +54293,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "d6b7950a9eea1094",
-   "cluster_title": "NASA eyes Moffett Field as site for massive data center"
+   "cluster_title": "NASA eyes Moffett Field in Mountain View for massive data center"
   },
   {
    "id": "30b26f068b13529d",
@@ -54050,7 +54436,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "c75eb267b4f3ff48",
-   "cluster_title": "TA Realty pitches three data centers in Prince William County"
+   "cluster_title": "Three new data centers, part of 'Manassas Tech Park II,' pit..."
   },
   {
    "id": "0705cd2ff500cda5",
@@ -54073,8 +54459,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "0705cd2ff500cda5",
-   "cluster_title": "Trump vows tax on overseas data centers"
+   "cluster_id": "3da47bda41b3e9b5",
+   "cluster_title": "Trump Threatens Massive Tax on US Companies Building Data Centers Overseas"
   },
   {
    "id": "d37d8765fdcbfc8e",
@@ -54135,8 +54521,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "f2db11167c76fba3",
-   "cluster_title": "Report details Illinois residents’ concerns about data centers"
+   "cluster_id": "a942947c6ac9dcd3",
+   "cluster_title": "Lessons from 3 communities: Report details resident concerns about data centers in Aurora, DeKalb, Elk Grove Village"
   },
   {
    "id": "4b4360e000547080",
@@ -55415,8 +55801,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "f71179e5ca83f69f",
-   "cluster_title": "Trump Threatens to Bar U.S. Tech Firms From Building Data Centers Abroad"
+   "cluster_id": "3da47bda41b3e9b5",
+   "cluster_title": "Trump Threatens Massive Tax on US Companies Building Data Centers Overseas"
   },
   {
    "id": "1a20d9dc9c34f714",
@@ -55466,7 +55852,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "83293557c7df2840",
-   "cluster_title": "Senate to vote on bill to speed up permitting reviews, force data centers to pay for energy costs"
+   "cluster_title": "Senate approves bill to speed up permitting reviews, force data centers to pay for energy costs"
   },
   {
    "id": "06d09f04584fc968",
@@ -55612,8 +55998,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "6857f13dca956041",
-   "cluster_title": "Trump says US to penalize firms building data centers abroad"
+   "cluster_id": "3da47bda41b3e9b5",
+   "cluster_title": "Trump Threatens Massive Tax on US Companies Building Data Centers Overseas"
   },
   {
    "id": "4c99963c9dceb978",
@@ -55670,8 +56056,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "5c042ddce3aa36bb",
-   "cluster_title": "Trump says he plans to penalize US tech companies that build AI data centers in other countries"
+   "cluster_id": "c23f0e7bade3f121",
+   "cluster_title": "Trump says he plans to penalize US tech companies that build AI data centers in other countries - ABC News - Breaking News, Latest News and Videos"
   },
   {
    "id": "c87b42bf16aff147",
@@ -55695,7 +56081,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "c87b42bf16aff147",
-   "cluster_title": "The Data Center Backlash Has a Playbook"
+   "cluster_title": "Data Center backlash grows"
   },
   {
    "id": "7a8f5695056bbb5e",
@@ -55745,8 +56131,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "5c042ddce3aa36bb",
-   "cluster_title": "Trump says he plans to penalize US tech companies that build AI data centers in other countries"
+   "cluster_id": "c23f0e7bade3f121",
+   "cluster_title": "Trump says he plans to penalize US tech companies that build AI data centers in other countries - ABC News - Breaking News, Latest News and Videos"
   },
   {
    "id": "138de8cacdc8ca78",
@@ -55991,7 +56377,7 @@
    "builders": [],
    "suppliers": [],
    "name_hint": "SpaceX Data Center",
-   "cluster_id": "b045137e700a2023",
+   "cluster_id": "2709ee0cda60ccdf",
    "cluster_title": "In apparent first, South Texas county rejects tax break for SpaceX data center"
   },
   {
@@ -56272,11 +56658,23 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "McHenry County, Illinois, US",
+     "lat": 42.324,
+     "lon": -88.452,
+     "level": 3,
+     "precision": "county",
+     "country": "US",
+     "metro": "Chicago"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
+   "county": "McHenry County, Illinois, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -56367,8 +56765,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "307c5aa28c0b9374",
-   "cluster_title": "Data Center Construction Costs Rise 13% in U.S."
+   "cluster_id": "fc3ceee6fc55837f",
+   "cluster_title": "Data center construction costs soar 13% in 2026"
   },
   {
    "id": "86828bdcffc7963b",
@@ -56479,8 +56877,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "254d17342a73b703",
-   "cluster_title": "Capitol News Illinois | ‘Time is up’: Advocates rally in Springfield for data-center reforms"
+   "cluster_id": "8ea192f2adae919b",
+   "cluster_title": "‘Time is up’: Advocates rally in Springfield for data center reforms in Illinois"
   },
   {
    "id": "75643cf6ef99905f",
@@ -56662,8 +57060,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "2cee95a34c70849d",
-   "cluster_title": "U.S. Data Center Construction Costs Rise 13% Year Over Year"
+   "cluster_id": "fc3ceee6fc55837f",
+   "cluster_title": "Data center construction costs soar 13% in 2026"
   },
   {
    "id": "3655dad0f93bfc5d",
@@ -57062,7 +57460,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "83293557c7df2840",
+   "cluster_id": "7abdd03e6882dc2f",
    "cluster_title": "Senate approves bill to speed up permitting reviews, force data centers to pay for energy costs - Oregon Public Broadcasting - OPB"
   },
   {
@@ -57887,7 +58285,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "a942947c6ac9dcd3",
-   "cluster_title": "Lessons from 3 communities: Report details resident concerns about data centers"
+   "cluster_title": "Lessons from 3 communities: Report details resident concerns about data centers in Aurora, DeKalb, Elk Grove Village"
   },
   {
    "id": "c5f58f02b82b5b59",
@@ -57902,17 +58300,28 @@
     "Construction",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Washington County, Arkansas, US",
+     "lat": 35.978,
+     "lon": -94.216,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "AR"
+   ],
+   "state": "AR",
+   "county": "Washington County, Arkansas, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "c5f58f02b82b5b59",
+   "cluster_id": "1d1510264e9b776b",
    "cluster_title": "Washington County approves one-year pause on new data center construction"
   },
   {
@@ -58319,7 +58728,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "7afac7f468aa3c26",
+   "cluster_id": "9624ac1745b8efbe",
    "cluster_title": "Poll: North Dakota Democrats, independents lead in data center resistance"
   },
   {
@@ -58469,8 +58878,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "b8b9ee3e388a6fac",
-   "cluster_title": "Amazon com : Oregon Has an Opportunity to Lead on Data Center Policy"
+   "cluster_id": "2351439a43d29fd8",
+   "cluster_title": "Oregon Has an Opportunity to Lead on Data Center Policy"
   },
   {
    "id": "994b46d0eb5dfc86",
@@ -58484,11 +58893,22 @@
     "Community",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Illinois, US",
+     "lat": 40.0,
+     "lon": -89.2,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -58763,11 +59183,22 @@
     "Power / Utility",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Kansas, US",
+     "lat": 38.5,
+     "lon": -98.4,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "KS"
+   ],
+   "state": "KS",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -60458,7 +60889,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "83293557c7df2840",
-   "cluster_title": "Senate to vote on bill to speed up permitting reviews, force data centers to pay for energy costs"
+   "cluster_title": "Senate approves bill to speed up permitting reviews, force data centers to pay for energy costs"
   },
   {
    "id": "ade936bc5d308085",
@@ -60483,7 +60914,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "1d1510264e9b776b",
-   "cluster_title": "Washington County Quorum Court to discuss data center moratorium"
+   "cluster_title": "Washington County approves one-year pause on new data center construction"
   },
   {
    "id": "f000af8679f0b5f3",
@@ -60569,7 +61000,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "2c2f8ac1d357e924",
-   "cluster_title": "Elbert County considers rezoning request for data center near Agate"
+   "cluster_title": "Colorado's Elbert County considers rezoning request for large data center"
   },
   {
    "id": "23c80244b408134d",
@@ -60619,7 +61050,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "83293557c7df2840",
-   "cluster_title": "Senate to vote on bill to speed up permitting reviews, force data centers to pay for energy costs"
+   "cluster_title": "Senate approves bill to speed up permitting reviews, force data centers to pay for energy costs"
   },
   {
    "id": "5c90a04a2ffb6e41",
@@ -61082,8 +61513,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "647594a9db297378",
-   "cluster_title": "Stafford Planning Commission recommends against large data center project"
+   "cluster_id": "49ac78204d295269",
+   "cluster_title": "Stafford Planning Commission recommends denial of 11 data center applications in 4-3 votes"
   },
   {
    "id": "be6a4281e72843d9",
@@ -61551,8 +61982,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "7fcccda5f4651333",
-   "cluster_title": "OH Power Siting Board OKs data center generators in Fairfield, Pickaway counties"
+   "cluster_id": "f5df42602f971c68",
+   "cluster_title": "Data center power plants approved for Fairfield, Pickaway counties"
   },
   {
    "id": "13d10ab12a33bf83",
@@ -61672,8 +62103,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "4ec4840fc4a4c651",
-   "cluster_title": "San Jose Planning Commission wants authority to approve large data centers"
+   "cluster_id": "10b08f3a0d1fdb64",
+   "cluster_title": "San Jose enacts temporary data center moratorium"
   },
   {
    "id": "e66f9bc6478fe2dd",
@@ -62142,7 +62573,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "1d1510264e9b776b",
-   "cluster_title": "Washington County Quorum Court to discuss data center moratorium"
+   "cluster_title": "Washington County approves one-year pause on new data center construction"
   },
   {
    "id": "5d73f5c0b566f49e",
@@ -62167,7 +62598,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "1d1510264e9b776b",
-   "cluster_title": "Washington County Quorum Court to discuss data center moratorium"
+   "cluster_title": "Washington County approves one-year pause on new data center construction"
   },
   {
    "id": "69132f6c31c44b0f",
@@ -63048,18 +63479,29 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "North Carolina, US",
+     "lat": 35.6,
+     "lon": -79.4,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "NC"
+   ],
+   "state": "NC",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
    "builders": [],
    "suppliers": [],
    "cluster_id": "21070adc0f0386e1",
-   "cluster_title": "Wallace considers data center moratorium"
+   "cluster_title": "Wallace considers six-month moratorium on data center development"
   },
   {
    "id": "60b2241c9d4a4087",
@@ -63189,8 +63631,8 @@
    "builders": [],
    "suppliers": [],
    "name_hint": "SpaceX Data Center",
-   "cluster_id": "460ff95a202b38f0",
-   "cluster_title": "SpaceX data center raises concerns over water, wildlife in Cochise County | Letter"
+   "cluster_id": "7e4ff6d7eae59fe0",
+   "cluster_title": "SpaceX plans $50B data center campus in Cochise County"
   },
   {
    "id": "8f854a90500b5a62",
@@ -63259,7 +63701,7 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 1.0,
-   "cluster_id": "e022d02713e93c78",
+   "cluster_id": "9998a14c92e091af",
    "cluster_title": "Giga Energy signs $1 billion lease for Hunt County data center"
   },
   {
@@ -63401,8 +63843,8 @@
    "builders": [],
    "suppliers": [],
    "name_hint": "SpaceX Data Center",
-   "cluster_id": "460ff95a202b38f0",
-   "cluster_title": "SpaceX data center raises concerns over water, wildlife in Cochise County | Letter"
+   "cluster_id": "7e4ff6d7eae59fe0",
+   "cluster_title": "SpaceX plans $50B data center campus in Cochise County"
   },
   {
    "id": "a875b857107fab4e",
@@ -63617,8 +64059,8 @@
    "builders": [],
    "suppliers": [],
    "name_hint": "SpaceX Data Center",
-   "cluster_id": "4d733998da2a18e8",
-   "cluster_title": "Arizona AG asks Cochise County supervisors to delay vote on SpaceX data center"
+   "cluster_id": "7e4ff6d7eae59fe0",
+   "cluster_title": "SpaceX plans $50B data center campus in Cochise County"
   },
   {
    "id": "9f720dbca4e62ecc",
@@ -64525,11 +64967,22 @@
    "tags": [
     "Community"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Utah, US",
+     "lat": 39.3,
+     "lon": -111.7,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "UT"
+   ],
+   "state": "UT",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -65049,18 +65502,29 @@
     "New Announcement",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Kentucky, US",
+     "lat": 37.5,
+     "lon": -85.3,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "KY"
+   ],
+   "state": "KY",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "1c37bd52afe8cf1c",
-   "cluster_title": "Request made to remove Barren Co. road for data center plans"
+   "cluster_id": "71c75d5962dcf46a",
+   "cluster_title": "Request made to remove Barren Co. road for data center plans, hearing to be held"
   },
   {
    "id": "e16d522126a7b559",
@@ -65083,8 +65547,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "e16d522126a7b559",
-   "cluster_title": "Why labor unions are pro-data center"
+   "cluster_id": "4d36250410e78678",
+   "cluster_title": "Why labor unions are (mostly) pro-data center"
   },
   {
    "id": "1c37bd52afe8cf1c",
@@ -65257,11 +65721,22 @@
    "tags": [
     "Analysis / Opinion"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Washington, US",
+     "lat": 47.4,
+     "lon": -120.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WA"
+   ],
+   "state": "WA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -65303,7 +65778,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "acfeb09e1e005889",
-   "cluster_title": "Eau Claire County considers data center moratorium"
+   "cluster_title": "Eau Claire County Considers Data Center Moratorium"
   },
   {
    "id": "f86f51a3ee44233a",
@@ -65339,7 +65814,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "f86f51a3ee44233a",
-   "cluster_title": "Mayor rejects proposal to build data center at Peak Innovation Park"
+   "cluster_title": "Colorado Springs mayor rejects proposal to build data center at Peak Innovation Park"
   },
   {
    "id": "9018e7b92dbb9c58",
@@ -65634,7 +66109,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "84411b1e2f4a25a7",
-   "cluster_title": "Anthropic Will ‘Listen’ To Communities On Future Data Center Construction Plans, Co-Founder Says"
+   "cluster_title": "Anthropic Will ‘Listen To Communities’ On Future Data Center Construction Plans, Co-Founder Says"
   },
   {
    "id": "8f7beb6cca3021dc",
@@ -66347,7 +66822,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "323be28a463e5fab",
-   "cluster_title": "Data Centers Flood Black Communities Without Residents Having a Say"
+   "cluster_title": "In Georgia, data centers flood Black communities without residents having a say -"
   },
   {
    "id": "4ed5a64d611bbf12",
@@ -66813,8 +67288,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "1200911f71f17128",
-   "cluster_title": "Texas environmental regulators reviewing data center permits after pause"
+   "cluster_id": "f189e62dff65faa0",
+   "cluster_title": "Texas regulators are resuming environmental permits for data centers"
   },
   {
    "id": "861bfb7e11e9da17",
@@ -66852,11 +67327,22 @@
    "tags": [
     "Deals / Investment"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -67021,8 +67507,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "8431c47ea0800bd1",
-   "cluster_title": "Shooting threat at Fayetteville data center under investigation, police say"
+   "cluster_id": "5fcba64f80b86f59",
+   "cluster_title": "Shooting threat forces evacuation at Fayetteville data center"
   },
   {
    "id": "4c2e4de6db60b42e",
@@ -67384,8 +67870,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "cf5de915367b6d76",
-   "cluster_title": "Texas is resuming data center environmental permits, handing SpaceX an approval"
+   "cluster_id": "f189e62dff65faa0",
+   "cluster_title": "Texas regulators are resuming environmental permits for data centers"
   },
   {
    "id": "14bd8db00f17c9e2",
@@ -67848,8 +68334,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "2176e806f045b6da",
-   "cluster_title": "IEA warned data center power use could double by 2030, straining grids"
+   "cluster_id": "e361a388948dc286",
+   "cluster_title": "Data Center Power Demand Set to Double by 2030, IEA Warns"
   },
   {
    "id": "3573ef7f19fde999",
@@ -68438,7 +68924,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "a08298a45ef54ac7",
+   "cluster_id": "879535af5c681db6",
    "cluster_title": "Data center campus planned at 1,000-acre site in Fayette County"
   },
   {
@@ -70316,11 +70802,22 @@
     "Power / Utility",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Illinois, US",
+     "lat": 40.0,
+     "lon": -89.2,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -70566,8 +71063,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "5e6782776ea9c938",
-   "cluster_title": "Whitley County residents weigh in on data center rules"
+   "cluster_id": "4499d4d171f0afae",
+   "cluster_title": "Whitley County residents weigh in on proposed data center rules"
   },
   {
    "id": "04bd93a24c526743",
@@ -71363,11 +71860,22 @@
     "Power / Utility",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "North Carolina, US",
+     "lat": 35.6,
+     "lon": -79.4,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "NC"
+   ],
+   "state": "NC",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [
     "Duke Energy"
@@ -72312,7 +72820,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "0ec97886a5b49d48",
-   "cluster_title": "Hopkins County votes for data center moratorium"
+   "cluster_title": "Hopkins County approves data center moratorium"
   },
   {
    "id": "0fd5d2a93318c735",
@@ -72419,8 +72927,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "182d3eeaf8da0168",
-   "cluster_title": "Texas Resumes Environmental Permit Reviews for Data Centers"
+   "cluster_id": "f189e62dff65faa0",
+   "cluster_title": "Texas regulators are resuming environmental permits for data centers"
   },
   {
    "id": "14770bc49041eb93",
@@ -72734,7 +73242,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "c3e1d5842c76109e",
+   "cluster_id": "0bc9783cbd8071fd",
    "cluster_title": "Tulsa’s data center moratorium expected to be extended"
   },
   {
@@ -73392,8 +73900,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "1200911f71f17128",
-   "cluster_title": "Texas environmental regulators reviewing data center permits after pause"
+   "cluster_id": "f189e62dff65faa0",
+   "cluster_title": "Texas regulators are resuming environmental permits for data centers"
   },
   {
    "id": "adeda8646e638278",
@@ -73627,8 +74135,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "71d3dbd77a0b2173",
-   "cluster_title": "Article | SpaceX applies for second air permit for Texas data center"
+   "cluster_id": "b0ffe635700df2ed",
+   "cluster_title": "Texas issues air permit for massive SpaceX data center"
   },
   {
    "id": "c60ce3d79c47ffca",
@@ -74681,8 +75189,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "2f1b3e05af9484cb",
-   "cluster_title": "Texas reverses course on data center permits after Abbott pause"
+   "cluster_id": "f189e62dff65faa0",
+   "cluster_title": "Texas regulators are resuming environmental permits for data centers"
   },
   {
    "id": "81ecf18f58171ad3",
@@ -75218,11 +75726,22 @@
    "tags": [
     "Economy / Jobs"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Oklahoma, US",
+     "lat": 35.6,
+     "lon": -97.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "OK"
+   ],
+   "state": "OK",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -75510,11 +76029,22 @@
     "Community",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Pennsylvania, US",
+     "lat": 40.9,
+     "lon": -77.8,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "PA"
+   ],
+   "state": "PA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -75778,8 +76308,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "6d1ef666a1357028",
-   "cluster_title": "Leaked bill could make eminent domain easier for data centers"
+   "cluster_id": "b8c83f752e8f29bc",
+   "cluster_title": "Leaked Ohio bill could expand eminent domain powers for data center projects"
   },
   {
    "id": "fc943b395a291dde",
@@ -75813,8 +76343,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "fc943b395a291dde",
-   "cluster_title": "Texas resumes issuing data center air permits, regulator says"
+   "cluster_id": "f189e62dff65faa0",
+   "cluster_title": "Texas regulators are resuming environmental permits for data centers"
   },
   {
    "id": "aa7f6c867085b80f",
@@ -76064,8 +76594,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "b52332ef3734acde",
-   "cluster_title": "Texas resumes data center environmental reviews as regulatory fight continues"
+   "cluster_id": "f189e62dff65faa0",
+   "cluster_title": "Texas regulators are resuming environmental permits for data centers"
   },
   {
    "id": "c57b5410569ed083",
@@ -76695,11 +77225,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Wisconsin, US",
+     "lat": 44.6,
+     "lon": -89.9,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WI"
+   ],
+   "state": "WI",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -77252,7 +77793,7 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 1.0,
-   "cluster_id": "e022d02713e93c78",
+   "cluster_id": "9998a14c92e091af",
    "cluster_title": "Giga Energy signs $1 billion lease for Hunt County data center"
   },
   {
@@ -77999,7 +78540,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "21070adc0f0386e1",
-   "cluster_title": "Wallace considers data center moratorium"
+   "cluster_title": "Wallace considers six-month moratorium on data center development"
   },
   {
    "id": "f1ea62731c25faf7",
@@ -78490,8 +79031,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "1200911f71f17128",
-   "cluster_title": "Texas environmental regulators reviewing data center permits after pause"
+   "cluster_id": "f189e62dff65faa0",
+   "cluster_title": "Texas regulators are resuming environmental permits for data centers"
   },
   {
    "id": "ebc3f6392c20d00e",
@@ -78535,8 +79076,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "ebc3f6392c20d00e",
-   "cluster_title": "Virginia’s Loudoun County officially adopts 12-month moratorium on data center development"
+   "cluster_id": "eb6d14d006a2db9f",
+   "cluster_title": "Loudoun Supervisors Approve 12-Month Data Center Pause"
   },
   {
    "id": "c55da980922b4dec",
@@ -78586,7 +79127,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "2709ee0cda60ccdf",
-   "cluster_title": "Texas County Blocks Tax Break for SpaceX Data Center"
+   "cluster_title": "In apparent first, South Texas county rejects tax break for SpaceX data center"
   },
   {
    "id": "322a9be95841f64f",
@@ -79041,7 +79582,7 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 1.0,
-   "cluster_id": "e022d02713e93c78",
+   "cluster_id": "9998a14c92e091af",
    "cluster_title": "Giga Energy signs $1 billion lease for Hunt County data center"
   },
   {
@@ -79356,7 +79897,7 @@
    "suppliers": [],
    "capacity_mw": 60,
    "investment_usd_b": 1.0,
-   "cluster_id": "e022d02713e93c78",
+   "cluster_id": "9998a14c92e091af",
    "cluster_title": "Giga Energy signs $1 billion lease for Hunt County data center"
   },
   {
@@ -79906,8 +80447,8 @@
    "builders": [],
    "suppliers": [],
    "name_hint": "SpaceX Data Center",
-   "cluster_id": "460ff95a202b38f0",
-   "cluster_title": "SpaceX data center raises concerns over water, wildlife in Cochise County | Letter"
+   "cluster_id": "7e4ff6d7eae59fe0",
+   "cluster_title": "SpaceX plans $50B data center campus in Cochise County"
   },
   {
    "id": "dffa58a7e09574e0",
@@ -79942,7 +80483,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "acfeb09e1e005889",
-   "cluster_title": "Eau Claire County considers data center moratorium"
+   "cluster_title": "Eau Claire County Considers Data Center Moratorium"
   },
   {
    "id": "18a2a4f5a9cb0a2d",
@@ -80023,8 +80564,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "f868e1cd40080c0f",
-   "cluster_title": "Data center debate development in Loudoun County"
+   "cluster_id": "eb6d14d006a2db9f",
+   "cluster_title": "Loudoun Supervisors Approve 12-Month Data Center Pause"
   },
   {
    "id": "dfb821734ccdfc9f",
@@ -80768,7 +81309,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "3872c3ff05797148",
-   "cluster_title": "Supervisors extend data center moratorium to allow more study"
+   "cluster_title": "Supervisors extend data center moratorium to 2028"
   },
   {
    "id": "5033796cc56a0a53",
@@ -82097,7 +82638,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "acfeb09e1e005889",
-   "cluster_title": "Eau Claire County considers data center moratorium"
+   "cluster_title": "Eau Claire County Considers Data Center Moratorium"
   },
   {
    "id": "afd2da20f7d98ecd",
@@ -82738,8 +83279,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "47105b8e78a3b143",
-   "cluster_title": "Effingham Approves OpenAI Site Plan, Tables Moratorium"
+   "cluster_id": "6638593c9f5fab82",
+   "cluster_title": "Effingham County to decide on OpenAI data center"
   },
   {
    "id": "f0b1145fc32d2c7f",
@@ -82776,7 +83317,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "f0b1145fc32d2c7f",
+   "cluster_id": "ab738cdb9f1c0919",
    "cluster_title": "Georgetown neighbors raise concerns over proposed data center"
   },
   {
@@ -83014,7 +83555,7 @@
    "suppliers": [],
    "name_hint": "Project Clay",
    "investment_usd_b": 1.0,
-   "cluster_id": "e022d02713e93c78",
+   "cluster_id": "9998a14c92e091af",
    "cluster_title": "Giga Energy signs $1 billion lease for Hunt County data center"
   },
   {
@@ -83086,8 +83627,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "b1c4e16957e0395a",
-   "cluster_title": "Loudoun Supervisors Halt New Data Center Approvals For Up To One Year"
+   "cluster_id": "eb6d14d006a2db9f",
+   "cluster_title": "Loudoun Supervisors Approve 12-Month Data Center Pause"
   },
   {
    "id": "65421132709b917e",
@@ -83760,8 +84301,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "6d32344f03c0bae9",
-   "cluster_title": "Effingham County approves OpenAI data center site plan, delays vote on future applications"
+   "cluster_id": "6638593c9f5fab82",
+   "cluster_title": "Effingham County to decide on OpenAI data center"
   },
   {
    "id": "0c93f2fd643635b2",
@@ -83929,7 +84470,7 @@
    "suppliers": [],
    "investment_usd_b": 0.015,
    "cluster_id": "324ad7006d1c90cf",
-   "cluster_title": "Rare look inside Wisconsin's $15M AI data center project drawing mixed reactions"
+   "cluster_title": "Rare look inside Port Washington's $15M AI data center project drawing mixed reactions"
   },
   {
    "id": "d926dc0b4772c032",
@@ -84053,11 +84594,22 @@
     "Environment",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Illinois, US",
+     "lat": 40.0,
+     "lon": -89.2,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -84099,7 +84651,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "acfeb09e1e005889",
-   "cluster_title": "Eau Claire County considers data center moratorium"
+   "cluster_title": "Eau Claire County Considers Data Center Moratorium"
   },
   {
    "id": "2f43249c0d9622c8",
@@ -84207,8 +84759,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "182d3eeaf8da0168",
-   "cluster_title": "Texas Resumes Environmental Permit Reviews for Data Centers"
+   "cluster_id": "f189e62dff65faa0",
+   "cluster_title": "Texas regulators are resuming environmental permits for data centers"
   },
   {
    "id": "b5e93c0dd96bbda4",
@@ -84317,11 +84869,22 @@
     "Construction",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Vermont, US",
+     "lat": 44.1,
+     "lon": -72.7,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "VT"
+   ],
+   "state": "VT",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -84516,11 +85079,22 @@
     "Community",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Washington, US",
+     "lat": 47.4,
+     "lon": -120.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WA"
+   ],
+   "state": "WA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -84690,11 +85264,23 @@
     "New Announcement",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Paulding County, Georgia, US",
+     "lat": 33.919,
+     "lon": -84.867,
+     "level": 3,
+     "precision": "county",
+     "country": "US",
+     "metro": "Atlanta"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
+   "county": "Paulding County, Georgia, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -86023,8 +86609,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "24966e0b0ea6c54b",
-   "cluster_title": "Texas officials resume environmental permits for data centers"
+   "cluster_id": "f189e62dff65faa0",
+   "cluster_title": "Texas regulators are resuming environmental permits for data centers"
   },
   {
    "id": "3ce6dd4e6ade29b4",
@@ -86835,7 +87421,7 @@
    "suppliers": [],
    "capacity_mw": 60,
    "investment_usd_b": 1.0,
-   "cluster_id": "e022d02713e93c78",
+   "cluster_id": "9998a14c92e091af",
    "cluster_title": "Giga Energy signs $1 billion lease for Hunt County data center"
   },
   {
@@ -86987,7 +87573,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "2a8f2c1d3f739cda",
+   "cluster_id": "db28bdf74e11923a",
    "cluster_title": "St. Louis County Board approves road agreement with Hermantown for proposed data center"
   },
   {
@@ -87014,8 +87600,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "cdec55f8a3de7bed",
-   "cluster_title": "Google to use geothermal energy from Newberry Caldera to power data centers"
+   "cluster_id": "f977e6f022d35c72",
+   "cluster_title": "Google inks 50MW geothermal PPA with Quaise in Oregon"
   },
   {
    "id": "ee7daf6115c57255",
@@ -87125,7 +87711,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "acfeb09e1e005889",
-   "cluster_title": "Eau Claire County considers data center moratorium"
+   "cluster_title": "Eau Claire County Considers Data Center Moratorium"
   },
   {
    "id": "6fc5140ef0a92afe",
@@ -87160,7 +87746,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "acfeb09e1e005889",
-   "cluster_title": "Eau Claire County considers data center moratorium"
+   "cluster_title": "Eau Claire County Considers Data Center Moratorium"
   },
   {
    "id": "310fd17930086712",
@@ -87423,7 +88009,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "090cb736892b3737",
+   "cluster_id": "db28bdf74e11923a",
    "cluster_title": "St. Louis County Board approves road agreement with Hermantown for proposed data center"
   },
   {
@@ -87613,7 +88199,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "f6a2d500684994a7",
-   "cluster_title": "NC approves Duke Energy rate hikes, new rules for data centers"
+   "cluster_title": "NC approves Duke Energy’s 9% rate increases, sets strong data center rules"
   },
   {
    "id": "81001583bce05cd8",
@@ -88673,8 +89259,8 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 5.0,
-   "cluster_id": "7630ddffd4008da4",
-   "cluster_title": "Blackstone, AWS announce $5 billion data center joint ventur..."
+   "cluster_id": "07127f06726be146",
+   "cluster_title": "Blackstone, AWS announce $5 billion data center joint venture including Madison County facilities"
   },
   {
    "id": "07127f06726be146",
@@ -90403,7 +90989,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "9ebcf58ae9be8434",
+   "cluster_id": "f51b1b9baa17ead0",
    "cluster_title": "Study estimates magnitude of US data center pollution as climate talks unveil clean AI pledge - Oregon Public Broadcasting - OPB"
   },
   {
@@ -90569,8 +91155,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "3744b239ef6b5242",
-   "cluster_title": "Rochester City Council passes moratorium on data centers"
+   "cluster_id": "9c4f14704957747d",
+   "cluster_title": "Rochester City Council to hold hearing on data center moratorium"
   },
   {
    "id": "6b1553811e8a764f",
@@ -91032,7 +91618,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "db28bdf74e11923a",
-   "cluster_title": "St. Louis County Board to discuss road and infrastructure projects related to proposed data center"
+   "cluster_title": "St. Louis County Board approves road agreement with Hermantown for proposed data center"
   },
   {
    "id": "e8717111418a1ab2",
@@ -91470,7 +92056,7 @@
    "name_hint": "Texas AI Data Center",
    "investment_usd_b": 1.0,
    "cluster_id": "9998a14c92e091af",
-   "cluster_title": "Giga Energy signs $1 billion lease for Texas AI data center with cloud provider"
+   "cluster_title": "Giga Energy signs $1 billion lease for Hunt County data center"
   },
   {
    "id": "0683dc09a98d419d",
@@ -94195,8 +94781,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "5cee7991d8558ea6",
-   "cluster_title": "Data center developer completes Logan Ave. purchase"
+   "cluster_id": "f963147557f135c4",
+   "cluster_title": "Data center developer completes Youngstown purchase"
   },
   {
    "id": "b974adeaf9bdd024",
@@ -94377,8 +94963,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "890c77069bd37e81",
-   "cluster_title": "St. Cloud City Council Rejects Data Center Rules, Eyes One-Year Moratorium"
+   "cluster_id": "7ac4a108a948857a",
+   "cluster_title": "St. Cloud moves closer to data center moratorium"
   },
   {
    "id": "65261d4994c665a8",
@@ -94393,11 +94979,22 @@
     "Deals / Investment",
     "Community"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "California, US",
+     "lat": 37.2,
+     "lon": -119.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "CA"
+   ],
+   "state": "CA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -94472,11 +95069,22 @@
     "Deals / Investment",
     "Community"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "California, US",
+     "lat": 37.2,
+     "lon": -119.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "CA"
+   ],
+   "state": "CA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -94532,7 +95140,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "0bc9783cbd8071fd",
-   "cluster_title": "nowata data center moratorium"
+   "cluster_title": "Tulsa’s data center moratorium expected to be extended"
   },
   {
    "id": "2c1328bfe0aab59e",
@@ -94556,8 +95164,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "f4bc97f2b086509c",
-   "cluster_title": "Pitt County commissioners pass a two-year data center moratorium"
+   "cluster_id": "0f87f900f4b83b5e",
+   "cluster_title": "Pitt County commissioners to hold public hearing on data center moratorium"
   },
   {
    "id": "4f9b4dcb4c85301b",
@@ -94581,8 +95189,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "4f9b4dcb4c85301b",
-   "cluster_title": "Commission recommends extending data center moratorium in Bloomington"
+   "cluster_id": "439159b79f531e67",
+   "cluster_title": "FNSB Planning Commission recommends data center moratorium"
   },
   {
    "id": "22ab53a6eed50d78",
@@ -94687,8 +95295,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "f4bc97f2b086509c",
-   "cluster_title": "Pitt County commissioners pass a two-year data center moratorium"
+   "cluster_id": "0f87f900f4b83b5e",
+   "cluster_title": "Pitt County commissioners to hold public hearing on data center moratorium"
   },
   {
    "id": "7ac4a108a948857a",
@@ -95011,8 +95619,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "1ee117aea275d770",
-   "cluster_title": "Spartanburg Co. council approves six data center agreements"
+   "cluster_id": "0ccdea3bfd2adabe",
+   "cluster_title": "3 Spartanburg Co. data center projects up for final approval"
   },
   {
    "id": "f35632e8fcef0797",
@@ -95540,18 +96148,29 @@
     "Cancelled / Blocked",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Rochester, Minnesota, US",
+     "lat": 44.0216,
+     "lon": -92.4699,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "MN"
+   ],
+   "state": "MN",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "12328aa110dfb703",
-   "cluster_title": "Rochester City Council approves one-year pause on data centers"
+   "cluster_id": "9c4f14704957747d",
+   "cluster_title": "Rochester City Council to hold hearing on data center moratorium"
   },
   {
    "id": "5a832e9bf3721b8b",
@@ -95869,8 +96488,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "3744b239ef6b5242",
-   "cluster_title": "Rochester City Council passes moratorium on data centers"
+   "cluster_id": "9c4f14704957747d",
+   "cluster_title": "Rochester City Council to hold hearing on data center moratorium"
   },
   {
    "id": "b504a1c269d54d54",
@@ -96605,7 +97224,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "0bc9783cbd8071fd",
-   "cluster_title": "nowata data center moratorium"
+   "cluster_title": "Tulsa’s data center moratorium expected to be extended"
   },
   {
    "id": "068bea76060d01fc",
@@ -98178,18 +98797,29 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Rochester, Minnesota, US",
+     "lat": 44.0216,
+     "lon": -92.4699,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "MN"
+   ],
+   "state": "MN",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "7d3ba274e13c57f4",
-   "cluster_title": "Hillsboro City Council To Hold Data Center Moratorium Public Hearing Tuesday Night"
+   "cluster_id": "9c4f14704957747d",
+   "cluster_title": "Rochester City Council to hold hearing on data center moratorium"
   },
   {
    "id": "0ec46635d4aa2e24",
@@ -100443,7 +101073,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "b1955670c9a61daa",
-   "cluster_title": "MIT sues Microsoft for patent infringement over data center technology"
+   "cluster_title": "MIT sues Microsoft in Texas federal court over data center cybersecurity patent infringement"
   },
   {
    "id": "80656536a3a3a821",
@@ -100881,11 +101511,22 @@
     "Environment",
     "Community"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "North Carolina, US",
+     "lat": 35.6,
+     "lon": -79.4,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "NC"
+   ],
+   "state": "NC",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -101057,8 +101698,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "dcffd9fc59aa0db6",
-   "cluster_title": "Former Fairfield Walmart to reopen as data center campus in 2027"
+   "cluster_id": "cd1871a2b3875227",
+   "cluster_title": "Patmos Fairfield Technology Campus: Former Alabama Walmart to Become 20 MW AI Data Center"
   },
   {
    "id": "0bda264f4ca5870f",
@@ -101093,8 +101734,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "0bda264f4ca5870f",
-   "cluster_title": "Harvard study finds 400 US data centers use more electricity than Michigan"
+   "cluster_id": "4d88e2139628d7aa",
+   "cluster_title": "Just 400 US Data Centers Use More Electricity Than Michigan"
   },
   {
    "id": "c249ef9041b14cf5",
@@ -101642,7 +102283,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "65c3faab156ffe1c",
-   "cluster_title": "Pymouth Township took vote to advertise proposed data center ordinance. Agenda didn't mention it involved a data center, nor did the council members offer that info during meeting"
+   "cluster_title": "Plymouth Township took vote to advertise proposed data center ordinance. Agenda didn't mention it involved a data center, nor did the council members offer that info during meeting"
   },
   {
    "id": "ee3ffc468ee6e2e5",
@@ -102521,8 +103162,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "fc1caaaccc4784d8",
-   "cluster_title": "Marvell and Penguin Solutions Collaborate to Address Data Center AI Memory and Accelerate Inference at Scale"
+   "cluster_id": "32bb981752b2c218",
+   "cluster_title": "Marvell and Penguin Solutions team up on AI data center memory"
   },
   {
    "id": "32bb981752b2c218",
@@ -102885,8 +103526,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "af4354c021c85743",
-   "cluster_title": "Marietta extends data center moratorium through 2027"
+   "cluster_id": "06cb82ef3c36902e",
+   "cluster_title": "Marietta City Council unanimously extends data center moratorium through 2027"
   },
   {
    "id": "e694f80eab423aa1",
@@ -103121,8 +103762,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "f4bc97f2b086509c",
-   "cluster_title": "Pitt County commissioners pass a two-year data center moratorium"
+   "cluster_id": "0f87f900f4b83b5e",
+   "cluster_title": "Pitt County commissioners to hold public hearing on data center moratorium"
   },
   {
    "id": "33fd26f5dbd05c83",
@@ -103261,11 +103902,22 @@
    "feed": "Google News: U.S. grid operators",
    "category": "General",
    "tags": [],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [
     "ERCOT"
@@ -104730,8 +105382,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "3b44786f541d9bf9",
-   "cluster_title": "AI data center opponents are cheering midterm results, but they say the fight isn’t over | CNN Business"
+   "cluster_id": "5d0f6937fe12922d",
+   "cluster_title": "AI data center opponents are cheering midterm results, but they say the fight isn’t over"
   },
   {
    "id": "0d48736be42a67a5",
@@ -104767,8 +105419,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "0d48736be42a67a5",
-   "cluster_title": "Arizona Democrats Propose Data Center Moratorium As First Priority For 2027"
+   "cluster_id": "394f14de8073198f",
+   "cluster_title": "Arizona Democrats call for data center moratorium in 2027"
   },
   {
    "id": "2ee2fd8a7cbe2e0a",
@@ -104932,11 +105584,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Augusta, Georgia, US",
+     "lat": 33.471,
+     "lon": -81.9748,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -104984,6 +105647,14 @@
    ],
    "locations": [
     {
+     "name": "Rochester, Minnesota, US",
+     "lat": 44.0216,
+     "lon": -92.4699,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    },
+    {
      "name": "Olmsted County, Minnesota, US",
      "lat": 44.004,
      "lon": -92.401,
@@ -104997,7 +105668,7 @@
    ],
    "state": "MN",
    "county": "Olmsted County, Minnesota, US",
-   "location_precision": "county",
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -106064,8 +106735,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "f6abfb90b815ac4b",
-   "cluster_title": "Boise to consider data center moratorium"
+   "cluster_id": "3ed5fcc8ecb81209",
+   "cluster_title": "Cincinnati City Council to discuss data center zoning"
   },
   {
    "id": "1daeb61cc3ded17e",
@@ -106477,11 +107148,22 @@
     "Power / Utility",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -106588,7 +107270,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "fff343c2ca38950b",
-   "cluster_title": "Construction begins at Google hyperscale data center despite backlash"
+   "cluster_title": "Google begins construction on 'Project Cannoli' data center in Michigan"
   },
   {
    "id": "e7d7d7932f2d7b6c",
@@ -106766,8 +107448,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "42b53f4cbff8d543",
-   "cluster_title": "Waterloo council may extend data center moratorium until April"
+   "cluster_id": "afd5e0bfc7f4bcd8",
+   "cluster_title": "OKC City Council votes to extend data center moratorium"
   },
   {
    "id": "da559db67e6bc038",
@@ -108037,11 +108719,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Pennsylvania, US",
+     "lat": 40.9,
+     "lon": -77.8,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "PA"
+   ],
+   "state": "PA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -108134,8 +108827,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "abca8e7a554f27da",
-   "cluster_title": "AI data center opponents cheer midterm results"
+   "cluster_id": "5d0f6937fe12922d",
+   "cluster_title": "AI data center opponents are cheering midterm results, but they say the fight isn’t over"
   },
   {
    "id": "bf9903e6bba9f356",
@@ -108911,8 +109604,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "5cfd7474a8da1158",
-   "cluster_title": "Millions in Data Center Revenue will help with home repairs in South Memphis"
+   "cluster_id": "bffe92451a5f98e1",
+   "cluster_title": "City of Memphis directs $3.26M in data center revenue to South Memphis neighborhoods"
   },
   {
    "id": "d7814b877b854ea0",
@@ -109210,8 +109903,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "143420e36715f817",
-   "cluster_title": "North Dakota town supports a data center"
+   "cluster_id": "ba7d6d2a6c9ac659",
+   "cluster_title": "Why a North Dakota town backed AI data center development"
   },
   {
    "id": "ee4f7b2f33718d21",
@@ -109436,8 +110129,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "cc7dd547d11b1b97",
-   "cluster_title": "Penn High School senior traveling to San Francisco with data center concerns"
+   "cluster_id": "373b57a31b35e79f",
+   "cluster_title": "Penn High School senior travels to San Francisco with data center concerns"
   },
   {
    "id": "ff870f2119877ef5",
@@ -109522,11 +110215,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Illinois, US",
+     "lat": 40.0,
+     "lon": -89.2,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -109745,7 +110449,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "2b2db7ccbc53b613",
-   "cluster_title": "Farmington residents push back against potential data center"
+   "cluster_title": "Red Oak residents push back against plans for more data centers"
   },
   {
    "id": "b9d874c14887dd1b",
@@ -109807,7 +110511,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "0770008d3f5f9ec3",
-   "cluster_title": "Backdoor subsidy for AI data centers? Cato analyst says let CHIPS Act tax credit expire"
+   "cluster_title": "Backdoor subsidy for data centers? Analyst says let CHIPS Act tax credit expire"
   },
   {
    "id": "d45d672cb0ec4c48",
@@ -110026,7 +110730,7 @@
    "suppliers": [],
    "name_hint": "PAX-1 Data Center",
    "cluster_id": "30474fff919fa30d",
-   "cluster_title": "Judge hears challenge to controversial PAX-1 data center in Middlesex Township"
+   "cluster_title": "Judge hears arguments in challenge to PAX-1 data center in Cumberland County"
   },
   {
    "id": "7aaf14bf8a8d603d",
@@ -110399,18 +111103,29 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Iowa, US",
+     "lat": 42.1,
+     "lon": -93.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IA"
+   ],
+   "state": "IA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
    "builders": [],
    "suppliers": [],
    "cluster_id": "3f497dafd1e0cb7e",
-   "cluster_title": "Data center policy a ‘ubiquitous’ and ‘pressing’ issue for state lawmakers"
+   "cluster_title": "Data center policy a ‘ubiquitous’ and ‘pressing’ issue for Iowa lawmakers"
   },
   {
    "id": "13df81c98ca01731",
@@ -111050,11 +111765,22 @@
     "Community",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Iowa, US",
+     "lat": 42.1,
+     "lon": -93.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IA"
+   ],
+   "state": "IA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -111564,8 +112290,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "d430ab52eaaf0e75",
-   "cluster_title": "Amazon officially breaks ground on Jasper County data center"
+   "cluster_id": "3321acbab58b3b19",
+   "cluster_title": "Amazon breaks ground on $7 billion data center in Northwest Indiana"
   },
   {
    "id": "9b0047445c78a2d9",
@@ -113738,11 +114464,22 @@
     "Power / Utility",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Wisconsin, US",
+     "lat": 44.6,
+     "lon": -89.9,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WI"
+   ],
+   "state": "WI",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -113959,8 +114696,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "abb127de935b5f0e",
-   "cluster_title": "Data centers sheds light on what could be next for the United States"
+   "cluster_id": "726b54a00c405866",
+   "cluster_title": "Data centers shed light on what could be next for the United States"
   },
   {
    "id": "91aad42b818f848b",
@@ -114115,18 +114852,30 @@
     "Cancelled / Blocked",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Marietta, Georgia, US",
+     "lat": 33.9526,
+     "lon": -84.5499,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "Atlanta"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "f6e3a806c5f9ca42",
-   "cluster_title": "Edmond City Council extends data center moratorium through June 2027"
+   "cluster_id": "06cb82ef3c36902e",
+   "cluster_title": "Marietta City Council unanimously extends data center moratorium through 2027"
   },
   {
    "id": "553d46c116ac2e6e",
@@ -114424,11 +115173,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "St. Joseph County, Indiana, US",
+     "lat": 41.616,
+     "lon": -86.29,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IN"
+   ],
+   "state": "IN",
+   "county": "St. Joseph County, Indiana, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -114844,7 +115604,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "bc48a4bc2d34c4a7",
+   "cluster_id": "9088e6bc9f942159",
    "cluster_title": "Cheyenne City Council postpones vote on construction site rules amid data center noise-related concerns"
   },
   {
@@ -115361,11 +116121,22 @@
     "New Announcement",
     "Community"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Connecticut, US",
+     "lat": 41.6,
+     "lon": -72.7,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "CT"
+   ],
+   "state": "CT",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -116616,8 +117387,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "628997b1f31915f7",
-   "cluster_title": "2-story data center gets green light from Bethlehem Planning Commission"
+   "cluster_id": "61c449498a08f288",
+   "cluster_title": "Bethlehem Planning Commission discusses plans for proposed data center"
   },
   {
    "id": "c7b916eab6351e23",
@@ -116917,11 +117688,23 @@
     "Power / Utility",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Pittsboro, Indiana, US",
+     "lat": 39.8639,
+     "lon": -86.4669,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "Indianapolis"
+    }
+   ],
+   "states": [
+    "IN"
+   ],
+   "state": "IN",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -118197,8 +118980,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "5bfc6774f1f3d527",
-   "cluster_title": "St. Joseph County Board of Zoning Appeals approves sound wall for Microsoft data center"
+   "cluster_id": "29077bba2c0640ef",
+   "cluster_title": "St. Joseph County board approves sound wall around Microsoft data center"
   },
   {
    "id": "29077bba2c0640ef",
@@ -118307,8 +119090,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "d50fbafe051d62ab",
-   "cluster_title": "FPI NEWS: How the data center debate impacted Indiana’s election"
+   "cluster_id": "8cea167a40ced61c",
+   "cluster_title": "How the data center debate impacted Indiana’s election"
   },
   {
    "id": "a4ef4bfea5a773a1",
@@ -119400,8 +120183,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "e9d0eb2932c8f028",
-   "cluster_title": "FactSet Research : Data Center Construction Increasingly Constrained by Legal Barriers"
+   "cluster_id": "e23c3b87bade5e25",
+   "cluster_title": "Data Center Construction Increasingly Constrained by Legal Barriers"
   },
   {
    "id": "d614e30f102b9f49",
@@ -120894,8 +121677,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "3cf27505667612bb",
-   "cluster_title": "Voters pushed back on data centers, but an Ohio business group still promotes them"
+   "cluster_id": "f544a686e95cd621",
+   "cluster_title": "Voters pushed back on data centers, but business group says Ohio rakes in revenue from them"
   },
   {
    "id": "c70711dbae600e0a",
@@ -121970,8 +122753,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "84e826a1e11341d2",
-   "cluster_title": "Oakland City Council Unanimously Extends Data Center Moratorium for a Year"
+   "cluster_id": "37071ea7d4276aec",
+   "cluster_title": "Oakland City Council extends data center freeze while it drafts development rules"
   },
   {
    "id": "add80d00895c63ff",
@@ -122875,11 +123658,22 @@
     "Power / Utility",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "California, US",
+     "lat": 37.2,
+     "lon": -119.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "CA"
+   ],
+   "state": "CA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -123616,11 +124410,23 @@
     "AI Infrastructure",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Hillsborough County, Florida, US",
+     "lat": 27.929,
+     "lon": -82.308,
+     "level": 3,
+     "precision": "county",
+     "country": "US",
+     "metro": "Tampa"
+    }
+   ],
+   "states": [
+    "FL"
+   ],
+   "state": "FL",
+   "county": "Hillsborough County, Florida, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -123970,8 +124776,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "f0df09506a629ec7",
-   "cluster_title": "Data Center debate takes new direction as Alabama changes minds and Cavaliers complete historic season"
+   "cluster_id": "1b20c327d359bfb8",
+   "cluster_title": "Data Center debate takes a new direction as Alabama trip changes minds"
   },
   {
    "id": "d9fdd617f7cbf687",
@@ -126570,8 +127376,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "878971a2c11cf2ae",
-   "cluster_title": "Boulder County approves data center restrictions"
+   "cluster_id": "71e50eb7c2afa2ee",
+   "cluster_title": "Boulder County, Colo., Approves Data Center Restrictions"
   },
   {
    "id": "e42ea29760e752e3",
@@ -127804,8 +128610,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "883e301e20451979",
-   "cluster_title": "Boise City Council approves 6-month moratorium on large data center construction"
+   "cluster_id": "f6abfb90b815ac4b",
+   "cluster_title": "Boise to consider data center moratorium"
   },
   {
    "id": "944d43c3701f8135",
@@ -127868,7 +128674,7 @@
    "builders": [],
    "suppliers": [],
    "cluster_id": "945e3d39127c3aa1",
-   "cluster_title": "The impact of data centers on the midterm elections"
+   "cluster_title": "How data centers lost in the midterm elections"
   },
   {
    "id": "9b2c9b72d747b3ab",
@@ -127992,11 +128798,22 @@
     "New Announcement",
     "Community"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Cherokee County, North Carolina, US",
+     "lat": 35.133,
+     "lon": -84.064,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "NC"
+   ],
+   "state": "NC",
+   "county": "Cherokee County, North Carolina, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -128727,7 +129544,7 @@
    "suppliers": [],
    "capacity_mw": 900,
    "investment_usd_b": 16.0,
-   "cluster_id": "f8ec7160069eeb9b",
+   "cluster_id": "b056737bf3a921b4",
    "cluster_title": "Kraft Group could build 900MW data center campus in Sutton, Massachusetts, investing $16 billion"
   },
   {
@@ -129128,11 +129945,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Illinois, US",
+     "lat": 40.0,
+     "lon": -89.2,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -130157,8 +130985,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "883e301e20451979",
-   "cluster_title": "Boise City Council approves 6-month moratorium on large data center construction"
+   "cluster_id": "f6abfb90b815ac4b",
+   "cluster_title": "Boise to consider data center moratorium"
   },
   {
    "id": "1952f49e1cd306aa",
@@ -130495,8 +131323,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "ff41b7b6470bb0d9",
-   "cluster_title": "Cromwell Board of Education discusses proposed data center impacts, concerns from parents"
+   "cluster_id": "3c979b81e9704d7c",
+   "cluster_title": "Cromwell Board of Education weighs in on proposed data center"
   },
   {
    "id": "fc5c0d8c1a065f89",
@@ -131116,20 +131944,21 @@
    ],
    "locations": [
     {
-     "name": "DeKalb, Illinois, US",
-     "lat": 41.93,
-     "lon": -88.75,
+     "name": "DeKalb County, Georgia, US",
+     "lat": 33.768,
+     "lon": -84.225,
      "level": 3,
-     "precision": "city",
-     "country": "US"
+     "precision": "county",
+     "country": "US",
+     "metro": "Atlanta"
     }
    ],
    "states": [
-    "IL"
+    "GA"
    ],
-   "state": "IL",
-   "county": null,
-   "location_precision": "city",
+   "state": "GA",
+   "county": "DeKalb County, Georgia, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -133214,11 +134043,22 @@
     "Power / Utility",
     "AI Infrastructure"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Connecticut, US",
+     "lat": 41.6,
+     "lon": -72.7,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "CT"
+   ],
+   "state": "CT",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -134626,11 +135466,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Washington County, Arkansas, US",
+     "lat": 35.978,
+     "lon": -94.216,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "AR"
+   ],
+   "state": "AR",
+   "county": "Washington County, Arkansas, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -135829,11 +136680,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Indiana, US",
+     "lat": 39.9,
+     "lon": -86.3,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IN"
+   ],
+   "state": "IN",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -135928,20 +136790,21 @@
    ],
    "locations": [
     {
-     "name": "DeKalb, Illinois, US",
-     "lat": 41.93,
-     "lon": -88.75,
+     "name": "DeKalb County, Georgia, US",
+     "lat": 33.768,
+     "lon": -84.225,
      "level": 3,
-     "precision": "city",
-     "country": "US"
+     "precision": "county",
+     "country": "US",
+     "metro": "Atlanta"
     }
    ],
    "states": [
-    "IL"
+    "GA"
    ],
-   "state": "IL",
-   "county": null,
-   "location_precision": "city",
+   "state": "GA",
+   "county": "DeKalb County, Georgia, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -137457,8 +138320,8 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "cluster_id": "230786e939a73b36",
-   "cluster_title": "Environmental groups embrace AI, even as they warn of data center impacts"
+   "cluster_id": "870fba69fd1aa8ee",
+   "cluster_title": "Environmental groups adopt AI, warn of data center impacts in Ohio"
   },
   {
    "id": "ff95b656faa83eed",
@@ -138694,11 +139557,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Cherokee County, North Carolina, US",
+     "lat": 35.133,
+     "lon": -84.064,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "NC"
+   ],
+   "state": "NC",
+   "county": "Cherokee County, North Carolina, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -140239,11 +141113,22 @@
     "Analysis / Opinion",
     "Power / Utility"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Virginia, US",
+     "lat": 37.5,
+     "lon": -78.9,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "VA"
+   ],
+   "state": "VA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -140511,7 +141396,6 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "investment_usd_b": 7.0,
    "cluster_id": "6a935df71dd53ea4",
    "cluster_title": "Equinix bets on data center demand with $7 Billion capex push amid AI spending jitters"
   },
@@ -141411,11 +142295,22 @@
     "AI Infrastructure",
     "Analysis / Opinion"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -142433,11 +143328,22 @@
     "Community",
     "AI Infrastructure"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Maryland, US",
+     "lat": 39.0,
+     "lon": -76.8,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "MD"
+   ],
+   "state": "MD",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -143335,11 +144241,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Carroll County, Maryland, US",
+     "lat": 39.563,
+     "lon": -77.022,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "MD"
+   ],
+   "state": "MD",
+   "county": "Carroll County, Maryland, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -146585,11 +147502,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Pennsylvania, US",
+     "lat": 40.9,
+     "lon": -77.8,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "PA"
+   ],
+   "state": "PA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -152950,11 +153878,22 @@
    "tags": [
     "Politics"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "California, US",
+     "lat": 37.2,
+     "lon": -119.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "CA"
+   ],
+   "state": "CA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -154726,11 +155665,22 @@
    "feed": "Google News: Data center announced",
    "category": "General",
    "tags": [],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Pickens County, South Carolina, US",
+     "lat": 34.888,
+     "lon": -82.726,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "SC"
+   ],
+   "state": "SC",
+   "county": "Pickens County, South Carolina, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -164656,11 +165606,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Iowa, US",
+     "lat": 42.1,
+     "lon": -93.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IA"
+   ],
+   "state": "IA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -167245,8 +168206,8 @@
    "locations": [
     {
      "name": "Santa Teresa, New Mexico, US",
-     "lat": 36.1534,
-     "lon": -106.6795,
+     "lat": 31.8559,
+     "lon": -106.6392,
      "level": 3,
      "precision": "city",
      "country": "US"
@@ -169527,11 +170488,22 @@
     "AI Infrastructure",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Virginia, US",
+     "lat": 37.5,
+     "lon": -78.9,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "VA"
+   ],
+   "state": "VA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [
     "Google"
    ],
@@ -174168,11 +175140,22 @@
    "tags": [
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Pickens County, South Carolina, US",
+     "lat": 34.888,
+     "lon": -82.726,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "SC"
+   ],
+   "state": "SC",
+   "county": "Pickens County, South Carolina, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -177342,11 +178325,22 @@
    "tags": [
     "Community"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Illinois, US",
+     "lat": 40.0,
+     "lon": -89.2,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [
     "ComEd"
@@ -178898,11 +179892,22 @@
     "Policy / Permits",
     "Analysis / Opinion"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Illinois, US",
+     "lat": 40.0,
+     "lon": -89.2,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IL"
+   ],
+   "state": "IL",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],

@@ -1534,7 +1534,6 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "investment_usd_b": 500.0,
    "cluster_id": "5e78fce01874f83c",
    "cluster_title": "Data center in Waukee to expand as part of Apple’s new $500 billion U.S. investment plan"
   },
@@ -2790,7 +2789,6 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "investment_usd_b": 500.0,
    "cluster_id": "91fbb7b6dfef3cc8",
    "cluster_title": "North Carolina data center is part of Apple’s $500 billion expansion plan across the US"
   },
@@ -7752,7 +7750,6 @@
    ],
    "builders": [],
    "suppliers": [],
-   "investment_usd_b": 500.0,
    "cluster_id": "a3639929a05afc15",
    "cluster_title": "Wisconsin sites considered for Stargate data center projects - BizTimes - Milwaukee Business News"
   },
@@ -8186,11 +8183,23 @@
     "Economy / Jobs",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Douglas County, Georgia, US",
+     "lat": 33.7,
+     "lon": -84.77,
+     "level": 3,
+     "precision": "county",
+     "country": "US",
+     "metro": "Atlanta"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
+   "county": "Douglas County, Georgia, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -8637,11 +8646,23 @@
    "tags": [
     "New Announcement"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
-   "county": null,
-   "location_precision": null,
+   "locations": [
+    {
+     "name": "Morgan County, Indiana, US",
+     "lat": 39.482,
+     "lon": -86.446,
+     "level": 3,
+     "precision": "county",
+     "country": "US",
+     "metro": "Indianapolis"
+    }
+   ],
+   "states": [
+    "IN"
+   ],
+   "state": "IN",
+   "county": "Morgan County, Indiana, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],

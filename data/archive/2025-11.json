@@ -2689,7 +2689,6 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "investment_usd_b": 15.0,
    "cluster_id": "0ea259a281ec3a28",
    "cluster_title": "Amazon announces $15 billion investment in data center campuses in Northern Indiana"
   },
@@ -4145,20 +4144,21 @@
    ],
    "locations": [
     {
-     "name": "DeKalb, Illinois, US",
-     "lat": 41.93,
-     "lon": -88.75,
+     "name": "DeKalb County, Georgia, US",
+     "lat": 33.768,
+     "lon": -84.225,
      "level": 3,
-     "precision": "city",
-     "country": "US"
+     "precision": "county",
+     "country": "US",
+     "metro": "Atlanta"
     }
    ],
    "states": [
-    "IL"
+    "GA"
    ],
-   "state": "IL",
-   "county": null,
-   "location_precision": "city",
+   "state": "GA",
+   "county": "DeKalb County, Georgia, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -5285,20 +5285,21 @@
    ],
    "locations": [
     {
-     "name": "DeKalb, Illinois, US",
-     "lat": 41.93,
-     "lon": -88.75,
+     "name": "DeKalb County, Georgia, US",
+     "lat": 33.768,
+     "lon": -84.225,
      "level": 3,
-     "precision": "city",
-     "country": "US"
+     "precision": "county",
+     "country": "US",
+     "metro": "Atlanta"
     }
    ],
    "states": [
-    "IL"
+    "GA"
    ],
-   "state": "IL",
-   "county": null,
-   "location_precision": "city",
+   "state": "GA",
+   "county": "DeKalb County, Georgia, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -5362,30 +5363,21 @@
    ],
    "locations": [
     {
-     "name": "Atlanta, Georgia, US",
-     "lat": 33.75,
-     "lon": -84.39,
+     "name": "DeKalb County, Georgia, US",
+     "lat": 33.768,
+     "lon": -84.225,
      "level": 3,
-     "precision": "city",
+     "precision": "county",
      "country": "US",
      "metro": "Atlanta"
-    },
-    {
-     "name": "DeKalb, Illinois, US",
-     "lat": 41.93,
-     "lon": -88.75,
-     "level": 3,
-     "precision": "city",
-     "country": "US"
     }
    ],
    "states": [
-    "GA",
-    "IL"
+    "GA"
    ],
    "state": "GA",
-   "county": null,
-   "location_precision": "city",
+   "county": "DeKalb County, Georgia, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -6393,20 +6385,21 @@
    ],
    "locations": [
     {
-     "name": "DeKalb, Illinois, US",
-     "lat": 41.93,
-     "lon": -88.75,
+     "name": "DeKalb County, Georgia, US",
+     "lat": 33.768,
+     "lon": -84.225,
      "level": 3,
-     "precision": "city",
-     "country": "US"
+     "precision": "county",
+     "country": "US",
+     "metro": "Atlanta"
     }
    ],
    "states": [
-    "IL"
+    "GA"
    ],
-   "state": "IL",
-   "county": null,
-   "location_precision": "city",
+   "state": "GA",
+   "county": "DeKalb County, Georgia, US",
+   "location_precision": "county",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -6511,11 +6504,22 @@
     "AI Infrastructure",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Vicksburg, Mississippi, US",
+     "lat": 32.3526,
+     "lon": -90.8779,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "MS"
+   ],
+   "state": "MS",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [
     "Amazon"
    ],
@@ -6778,7 +6782,6 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "investment_usd_b": 9.0,
    "cluster_id": "ddb1a89f2108a143",
    "cluster_title": "Google to build two data centers in Muskogee County as part of $9B Oklahoma investment"
   },
@@ -9264,11 +9267,22 @@
    "tags": [
     "New Announcement"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Decatur, Indiana, US",
+     "lat": 40.8306,
+     "lon": -84.9291,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IN"
+   ],
+   "state": "IN",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [
     "Sabey"
    ],
@@ -12445,11 +12459,22 @@
     "New Announcement",
     "Power / Utility"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Washington, US",
+     "lat": 47.4,
+     "lon": -120.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WA"
+   ],
+   "state": "WA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -12570,7 +12595,6 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "investment_usd_b": 40.0,
    "cluster_id": "b670303be8365cf5",
    "cluster_title": "Google announces $40B plans for Texas AI data centers, including Armstrong County"
   },
@@ -15507,11 +15531,22 @@
    "tags": [
     "New Announcement"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Indiana, US",
+     "lat": 39.9,
+     "lon": -86.3,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "IN"
+   ],
+   "state": "IN",
    "county": null,
-   "location_precision": null,
+   "location_precision": "source",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -18226,11 +18261,22 @@
    "tags": [
     "New Announcement"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Pine Island, Minnesota, US",
+     "lat": 44.2013,
+     "lon": -92.6463,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "MN"
+   ],
+   "state": "MN",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
@@ -19102,7 +19148,6 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "investment_usd_b": 600.0,
    "cluster_id": "34b2d27aab0d63a9",
    "cluster_title": "Meta plans $600 billion US spend as AI data centers expand"
   },

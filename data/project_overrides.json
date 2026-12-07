@@ -373,6 +373,29 @@
    "op": "merge",
    "from": "microsoft-wi-unnamed",
    "into": "fairwater"
+  },
+  {
+   "op": "split",
+   "id": "site-dekalb-county-ga-2025",
+   "headline_ids": [
+    "f73da952db23f55d",
+    "3b3238ddaae4e136",
+    "97c0ed3fd47fffc0"
+   ],
+   "new_id": "site-dekalb-il-2025-endeavour"
+  },
+  {
+   "op": "set_location",
+   "id": "site-dekalb-il-2025-endeavour",
+   "lat": 41.93,
+   "lon": -88.75,
+   "location": "DeKalb, Illinois, US",
+   "precision": "city"
+  },
+  {
+   "op": "rename",
+   "id": "site-dekalb-il-2025-endeavour",
+   "name": "Endeavour Energy DeKalb data center"
   }
  ]
 }

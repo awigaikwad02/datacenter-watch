@@ -138,7 +138,6 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "investment_usd_b": 7.0,
    "cluster_id": "10d8d9b4ff0ecd00",
    "cluster_title": "Google announces $7 billion investment in Iowa, including new Cedar Rapids data center"
   },
@@ -4787,8 +4786,8 @@
    "locations": [
     {
      "name": "New Carlisle, Indiana, US",
-     "lat": 41.7,
-     "lon": -86.17,
+     "lat": 41.7003,
+     "lon": -86.5095,
      "level": 3,
      "precision": "city",
      "country": "US"
@@ -7123,11 +7122,23 @@
     "Community",
     "Policy / Permits"
    ],
-   "locations": [],
-   "states": [],
-   "state": null,
+   "locations": [
+    {
+     "name": "Union City, Georgia, US",
+     "lat": 33.5871,
+     "lon": -84.5424,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "Atlanta"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
    "county": null,
-   "location_precision": null,
+   "location_precision": "city",
    "companies": [],
    "utilities": [],
    "investors": [],
