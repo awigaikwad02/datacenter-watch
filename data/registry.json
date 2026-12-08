@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-08T05:57:13+00:00",
- "count": 785,
- "visible": 640,
+ "updated": "2026-12-08T06:57:13+00:00",
+ "count": 786,
+ "visible": 641,
  "records": [
   {
    "id": "amazon-georgia",
@@ -40398,6 +40398,92 @@
    "investment_usd_b": 50.0,
    "last_news": "2026-12-07T22:40:00+00:00",
    "sources_count": 14,
+   "confidence": "medium",
+   "hidden": false
+  },
+  {
+   "id": "site-colleton-county-sc-2026",
+   "name": "Colleton County data center ($600M, proposed 2026)",
+   "company": "",
+   "companies": [],
+   "location": "Colleton County, South Carolina, US",
+   "state": "SC",
+   "county": "Colleton County, South Carolina, US",
+   "city": null,
+   "lat": 32.863,
+   "lon": -80.666,
+   "precision": "county",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "68cfb66509cca78a",
+     "title": "Colleton County approves new zoning changes to allow data center",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTFBNHNOOGhBXzZTMEd0WmM5VVpseDBkRk5OUUIyZ3Zoc0xBMjBxeHNZaTJZTjkwSVl3M1N2QW5KdTlpcEZsdENrcFlvNERORS1KRnZUMTBjM1h5UWREbVpwQVdPcjZlY2tEU3c2X1FYaEdnNlZQaUo4WlBrdmt3SHpTclllRUZWNDM5N0NnemRUS1dnejV1cDM3TERvSHJXV29iUGFqVGNlVVE?oc=5",
+     "source": "Walterboro Live",
+     "published": "2026-09-16T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "054b1c60914372ad"
+    },
+    {
+     "id": "350aad57149f3210",
+     "title": "VIDEO: Proposed Colleton County data center raises questions amid moratorium",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZWNHbTA2OG9nWEpVZGFYQTlzSEExemE0NHEybjdQWnpVV3pJM2UzTThGX0pwUjVPWEJ3REI0MEh1T2JUOExsR0MxS2FTOTN5MVNrN0Q0SkNpdjZGdHBvYkJWMGpMLU9BblNSTHJkbGd4c05qUW1CSFc2UHFVT1JLSC1pNlBTMHZCaE5qZDFEZk5ORDE3eE80VzJHZnZ0cGFCaklGMVRXbHVhOWdXSUxhY2xqdmQ5N05nWTVr?oc=5",
+     "source": "Live 5 News",
+     "published": "2026-11-24T20:07:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "350aad57149f3210"
+    },
+    {
+     "id": "a1ee08eb9bc57f96",
+     "title": "Proposed Colleton County data center raises questions amid moratorium",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTFoybUJfM2ZuVVBubDBucll6Y1hEZFRlYkZEMFlXTm1tMl9wQVhUcUFtOGVMTWlGZm50aUZhbkxLcDNoWHRGWTR4SXZCdXJVYU94WmRLdXV6MEhWcnN1UzJpSS0zUTIxNW9yWWVDdm9tckJiWlNxbkRka2Eza3dHYXFCRnpEdE1nX3ZoZmVLdHA0cTVJWmQyWkVsaEc1Mmx4VlZubWhXdmUyNXPSAb8BQVVfeXFMTjFaRWZwNmt3N2txeHExOXMtcGtqQjk2ZVVJampZd1Jfd3ViTDZQeTFUTjRyU0ItWFRhaUpCMWNzNllVSG1lalcwYjdJcEhGbEZteS1EUkR4OWx4b3E3M0JhUW9PWWZrdWhwclRmZTRvM0xpZGV0azJtRlBNd3BrZWxtVXNleEdCN1JyaF9JaGVWUVNUNmtBMGdiS2RkbVJCdnBOdk9hbTlCT3Z3M1hNRWVYa2RYeUU5RS1DUXVqUHM?oc=5",
+     "source": "Live 5 News",
+     "published": "2026-11-25T04:28:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "350aad57149f3210"
+    },
+    {
+     "id": "abd6c5a7c11fe1a9",
+     "title": "Colleton County approves tax agreement for $600 million data center project",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa3E3Q1VQdE5ycVlzcUV4VEN6aDI5MmlycFhLVEpxTUFJTTdKdG5EWEJsS054UElBb3RRUms1R05IZ1dkZXVXNWZmcjBvNFE4OEZqbkhYNmxYVDY2VUFIbXNXaHljUm9sZHNTRzhvZ3dPWk1HeVdCUDdFd0loYVhGYThhZ1JCYmJNSFdJVWZ0X1RKeFNPN1BMUlo5RTZWNTAwdnNVM0FkeU53U3BQ0gHAAUFVX3lxTFBqanp6a1BWWl9GTjFhcXBYUkkwOG1iUXh5LTlvYUJaRlREeFdZQjlYb1dOS0FvM3pFS3Y2S3UyenU1OV93eHJpNDloWkZtdktHcmZydXZiZnhncE54d1pXd3FyU3BVOTAzLUJ1amRWLUNSM0ZWZk1HaFJjbFo4Q0gzamxxQlhYcVBMZ2E4LTA1UE41dS1DUTlmcEVRNlF4N1ZKeUpOTzUwSS1RcmNfZmNSTGgxTk5xY2FyMGJPbzZYcA?oc=5",
+     "source": "Live 5 News",
+     "published": "2026-12-08T04:20:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "abd6c5a7c11fe1a9"
+    }
+   ],
+   "first_seen": "2026-09-16T07:00:00+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-09-16T07:00:00+00:00",
+     "status": "Announced",
+     "headline_id": "68cfb66509cca78a"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-09-16T07:00:00+00:00",
+     "type": "Approval",
+     "headline_id": "68cfb66509cca78a"
+    },
+    {
+     "date": "2026-12-08T04:20:00+00:00",
+     "type": "Approval",
+     "headline_id": "abd6c5a7c11fe1a9"
+    }
+   ],
+   "capacity_mw": null,
+   "investment_usd_b": 0.6,
+   "last_news": "2026-12-08T04:20:00+00:00",
+   "sources_count": 2,
    "confidence": "medium",
    "hidden": false
   },
