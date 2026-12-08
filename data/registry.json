@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-08T19:02:17+00:00",
- "count": 787,
- "visible": 641,
+ "updated": "2026-12-08T20:02:19+00:00",
+ "count": 788,
+ "visible": 642,
  "records": [
   {
    "id": "amazon-georgia",
@@ -45184,6 +45184,60 @@
    "investment_usd_b": 0.15,
    "last_news": "2026-12-03T04:57:00+00:00",
    "sources_count": 4,
+   "confidence": "medium",
+   "hidden": false
+  },
+  {
+   "id": "site-fairfield-county-oh-2026",
+   "name": "Fairfield County data center ($2B, proposed 2026)",
+   "company": "",
+   "companies": [],
+   "location": "Fairfield County, Ohio, US",
+   "state": "OH",
+   "county": "Fairfield County, Ohio, US",
+   "city": null,
+   "lat": 39.75,
+   "lon": -82.629,
+   "precision": "county",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "f03401b0d3b45e2f",
+     "title": "Energy project for $2B data center campus in Fairfield County approved for construction - Columbus Business First",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdGgzUmpHMl9aMUI3c2xhRWUxZVROSnhJMVRGZlBDQ3RJaVpOLXJfemN3dEFmaG95WDFCQ0JHb28xRlVTZTh5Qi1QOVFEY3dQUnl4Qy1PVFV1YWQ0QXlNRE1uZU51aEhmdHhlYlduWlg4eWRMTHRpbGhRRE5mSDVhRmhqMEFzeEJyN1lDZXltVTFmR3psMDAzMEY0aFJIZHpOSFhZ?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-07T21:03:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "f03401b0d3b45e2f"
+    }
+   ],
+   "first_seen": "2026-12-07T21:03:00+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-07T21:03:00+00:00",
+     "status": "Announced",
+     "headline_id": "f03401b0d3b45e2f"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-07T21:03:00+00:00",
+     "type": "Approval",
+     "headline_id": "f03401b0d3b45e2f"
+    }
+   ],
+   "capacity_mw": null,
+   "investment_usd_b": 2.0,
+   "last_news": "2026-12-07T21:03:00+00:00",
+   "sources_count": 1,
    "confidence": "medium",
    "hidden": false
   },
