@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-08T18:00:39+00:00",
+ "updated": "2026-12-08T18:02:29+00:00",
  "count": 787,
  "visible": 641,
  "records": [
@@ -14396,18 +14396,18 @@
   },
   {
    "id": "edged-chicago-il-2025",
-   "name": "Edged Chicago data center",
+   "name": "Edged Illinois data center",
    "company": "Edged",
    "companies": [
     "Edged"
    ],
-   "location": "Chicago, Illinois, US",
+   "location": "Illinois, US",
    "state": "IL",
    "county": null,
-   "city": "Chicago, Illinois, US",
-   "lat": 41.88,
-   "lon": -87.63,
-   "precision": "city",
+   "city": null,
+   "lat": 40.0,
+   "lon": -89.2,
+   "precision": "state",
    "curated": false,
    "verified": false,
    "notes": "",
@@ -14481,13 +14481,28 @@
      "headline_id": "55f25f2316879245"
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-08",
+     "type": "Moved to Illinois",
+     "headline_id": "2d1522ba19cc36fb",
+     "from": "Chicago, Illinois, US"
+    }
+   ],
    "capacity_mw": 96,
    "investment_usd_b": 1.7,
    "last_news": "2026-12-08T17:31:52+00:00",
    "sources_count": 4,
-   "confidence": "high",
-   "hidden": false
+   "confidence": "low",
+   "hidden": false,
+   "location_events": [
+    {
+     "date": "2026-12-08",
+     "type": "Moved to Illinois",
+     "headline_id": "2d1522ba19cc36fb",
+     "from": "Chicago, Illinois, US"
+    }
+   ]
   },
   {
    "id": "edged-il-unnamed",
