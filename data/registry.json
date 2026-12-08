@@ -58,8 +58,8 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-08T16:00:38+00:00",
- "count": 786,
+ "updated": "2026-12-08T17:00:39+00:00",
+ "count": 787,
  "visible": 641,
  "records": [
   {
@@ -7035,6 +7035,430 @@
    ]
   },
   {
+   "id": "aws-cincinnati-oh-2026",
+   "name": "Amazon Cincinnati data center",
+   "company": "Amazon",
+   "companies": [
+    "Amazon"
+   ],
+   "location": "Cincinnati, Ohio, US",
+   "state": "OH",
+   "county": null,
+   "city": "Cincinnati, Ohio, US",
+   "lat": 39.1,
+   "lon": -84.51,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "fe3510d202322a09",
+     "title": "Amazon picks Sunbury as site for $2 billion data center investment",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVUhmQXl1MzRnM1IxdllFTGxjZjI0eDE1VG5yYzRwVGFPck1BNkNhYnNsMktGcW43UnNYMnpraVNEbWd4eDBUcWJITXE3Y1BjYi1yeGhGaExGSW5xQ2VmbVVLWVYxXzhseWNqYWRjc3FKd0pHbXdxaXNDNzBMaEk3WjgyZkJiWlEyRmNjS05zck5hN0Z3YjRhT2ZZTkx3QVQ0NEJ5VDhPX3Juc1g5QW1QWDdGUmxtVXM2RkE?oc=5",
+     "source": "The Columbus Dispatch",
+     "published": "2024-11-21T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "fe3510d202322a09"
+    },
+    {
+     "id": "af32b18676e57d52",
+     "title": "AWS plans $2bn data center campus in Sunbury, Ohio",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPODRoN1A3X2QzLVA3RFFLRGFXSTJwNHFnZV9kYzNTX1pXYnVDMWpwbVNQV2lkZzAtX0tJbGNGQ29ucmVfRmpMNFpmQ1VSMnlWa0NoOTVXYU5naklubHRKb2xWTmRWT0tVUnRLc0tOM3NiRHVSVXVQd3JmZnVOVTVrdFY2U05SakNPelgtSjZGa1pyNTM1Tndr?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2024-11-22T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "af32b18676e57d52"
+    },
+    {
+     "id": "259c6b6c58d2c836",
+     "title": "Amazon Web Services to invest billions to expand Ohio data center infrastructure",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR0MwUXYtT3h4TExGVURXRWlEdHNPdngzemlOOFQ3bW1EWVBIZFdwOVY5OEtESmVwWVVJa21GcU5BTHZudEJWU05nSkJHdGpSX2VjeFc3TzRJQzE0X18wWXd5dFh0NWJNZTVvN3ViTk14YTdKR19UQjBzZ2NCdl83bGVwZ2dScnB5Q2xVSzlnVVh2dzFaQ1ZfT0R3?oc=5",
+     "source": "WLWT",
+     "published": "2024-12-16T08:00:00+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "259c6b6c58d2c836"
+    },
+    {
+     "id": "d9c7518718b4941a",
+     "title": "Governor DeWine announces $10 billion AWS investment to expand Ohio data centers",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdTRLUF8xd1ZrNzIxbVdGNE43SklWczA1anNvZ1lINGlHclFxLTQzNXlxazBfY1NjV0t2cnRXeWRlaFZudFdPdlE4OXkzQVh0WHNiYnhSelp1MEZUb2d2a0ZwU2poNEU0TjdSckZzNmdOR0ZvTktDMmVIRDZ6anJHRThUU0NCamw5R1NmNVI4WmVCaHdyZWs0cDFaVTdfWElNM0RZeUVEM0Vic19jcjEtMFNsX2xHYVI2cUNaWjAwSFNlUQ?oc=5",
+     "source": "Scioto Valley Guardian",
+     "published": "2024-12-16T08:00:00+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "d9c7518718b4941a"
+    },
+    {
+     "id": "0256309927903d5b",
+     "title": "Amazon Web Services announces $10 billion data center expansion in Ohio",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrR1VGRlp6TE10VVhpbkFMQTE5eHBMTHFqZWFxTnRoRW1BLVlSZVREU29DWVVJYk1rVUY1Z09nMWlSZkpZeXRFNWMwTnpUbU8ydGFPUUI2S0YxZ1puZXRzS1lwVkNlRk1TbUo2OHp0WUJmWEVsa3pZbXNGd1RGVDg?oc=5",
+     "source": "Ohio Tech News",
+     "published": "2024-12-17T08:00:00+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "259c6b6c58d2c836"
+    },
+    {
+     "id": "3ea1e0f7ee2b10c1",
+     "title": "Amazon picks where the first of its $10 billion in data centers will go in Ohio",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUHZ3d2FNS0JtNDZpY1daTGgwMDVvMTA4dTV4Tmt1cWRSc1p6WG9XTWJCYjF4cWx6OVBmam10VW1PYmtoa0NKVTlfX0xRYkRZSlJrT1hQbzZEU29zOTM0bkstQUZNOHNid1dDOWlTQ3pvZHdsUjJLdndSbWpzWUJ1OTJqMjFLVjBrT0RFTWd2cEdySnB0Q25iblJBbTdlYkN4ZHdrUEF2VnRaUVZVWHc?oc=5",
+     "source": "The Columbus Dispatch",
+     "published": "2025-01-21T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "3ea1e0f7ee2b10c1"
+    },
+    {
+     "id": "9853f5d2b3d77180",
+     "title": "Amazon purchases nearly 600 acres in Fayette County for new data center",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcTB0M19XcTBoMDZ0RHJWOGt1VEZIZjVQYnh5QklJRThlQzhOSmlmQllIZHhLblJpa1QwRmtaQlVtdE80eGJqNDhoTWVmX1BUQWpwNFdRd1lGaTFJdlZ0Q2o5TGVkTkh3a0ZVaFNGSGp0SHBvel90cVBIalhkY2gtWGZabWkzaS1lcW9MeHpaeW9RZENaODFTcDBpcDE3UFFmY0ExRzRUek5uUE9l0gGyAUFVX3lxTE9SdGJOd3BOZjNtb1ZnR3JmalJvOTlWVmxmSGQ0SmItU0RmRXRPenBmUDE2Sm9FWF83c0NGUGQtYkZwVU9udkNETExmclM0clBTYTM2OGZ3N1JNMHo1RWxpdzRoREhDU2c4cU91Skhlei0zZGlqR0UzWXNoZ3gzQWJtUEs3VXRFQjBtQmw2TngzTF9IYkZSTDVaeDMwRW50OWFlMUMtM25zTFJuT0VJbGNDX3c?oc=5",
+     "source": "NBC4 WCMH-TV",
+     "published": "2025-01-22T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "9853f5d2b3d77180"
+    },
+    {
+     "id": "25312b12617d534e",
+     "title": "Amazon eyes another data center campus outside Columbus, Ohio",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUmxaSGpMbE1GMmRlaTJTMEJiemJ4WDV6UXQyeGxXenlaaVk2eDQtVS1uSHVxQWpWTWdrQjI0U1lmejRmWlllWDRYQmthR0RQaVhtUFphV01XaktOZWliSjRxcE9MYnJqT3pWTVhhXzVkZUg0alhJZUpWZ29vcU5obG1uZ0Nnam1fNXpRN0lZemNZbVlFenZpTkh1SzRrRmNFajdBQWZOdw?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2025-02-06T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "25312b12617d534e"
+    },
+    {
+     "id": "094611a918fc1ecd",
+     "title": "Amazon to build data center in Marysville",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXdnN3lrbm9fVGcwVmxMbFg4V296aDZTeXQwYTdoX2ZscTMwVGhjN1c5Qk5ZZW5vUy1VSWtMSzlKM0ZSQk1jN3A3SDRNZUZjOV9NUXFrQ2c5SmM3ajFETTgta2o2eUU5anZUcXRyeUFvdDVua2Q2cDhZN1pSTEJiWmdEd2ZsUQ?oc=5",
+     "source": "WSYX",
+     "published": "2025-03-11T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "094611a918fc1ecd"
+    },
+    {
+     "id": "4e2ccf5aadacd02e",
+     "title": "Amazon picks central Ohio city for new $1 billion data center",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSTZrbHRWc2poZmlfaGZFWjhQTWpKRXhrckJXeXZULUhwX0FpSWF1ZjJKcFl4cXBUb0FxdmNsYmMwREdGcjdITUVlQnVRWUNDUUktYmNIQWRoZjM1STMyZ29rV2pyMVFGamt3Ui1MMkh0UVZ5Q0xBODhlZFNHSDgyRTVBOWJwV3M2Zi1EYU5tWWFPRWVGczVPSVNsMmx2WTlFLVZCTVZ0SGZqNjgyd0E?oc=5",
+     "source": "The Columbus Dispatch",
+     "published": "2025-03-11T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "4e2ccf5aadacd02e"
+    },
+    {
+     "id": "fcfe0d9ae2110fde",
+     "title": "As Ohio preps for Amazon data center growth, analysts say company has paused lease talks",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa0NNYVBoNk9SNy11VGNEOHhHS1RaSER2cHNNUWhjcEdLbC16MFpNTkxnYkpqcDRTREtVVzllV2hMc1M2bVFEcjFRS2Y3OUc0c3pVUFVrcXp3cnE3ZFBnNXJFOVJJZHNEa0FhYlRBQTI0YXU4a2pwa3MtMExrXzFXbkZvT1JmbU1RVTNqak5faDktSTc3djhubUpMYVNSbTByYXRsemk2Rk42ZWpLR2tWUHE5WmNVTElNU1BVTEJIUFBxZ3hIbmZvNEJvSFdXaFU4T2tZ?oc=5",
+     "source": "The Columbus Dispatch",
+     "published": "2025-04-22T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "fcfe0d9ae2110fde"
+    },
+    {
+     "id": "d3dcb4d02eb42e62",
+     "title": "Could Amazon's reported data center pullback impact its plans in Ohio? What we know",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRW9VU3lqclpFbXNFdUxTM1lfOE10N3V6SVA3c0VpSDlfNVVJOUtQLWY3TE9uemVoSkVhRkNPdzE5bUdDU0Y3Wk1FMGxOSks2c3cyLXZJTVctYUJxLUxlSEl4aF9oZVpVWlItRU1OMTVhbkJNUlI1Z1ZHb21nU29iRWlBWHRqZHdzTzZBaERYcEw2dE1aQWFXNWtGLVpYVUsydHNScnBraWdJQ3JtS2pyVWJCdS1Ec3hFZXh4b0FTNU5hUVQzVWdR?oc=5",
+     "source": "The Columbus Dispatch",
+     "published": "2025-04-27T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "d3dcb4d02eb42e62"
+    },
+    {
+     "id": "c7364476f6a2511f",
+     "title": "Amazon Web Services opens 2 data centers as part of $3.5 billion investment in New Albany",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWhYY2tiNWUyMS1BN1NobEtEdmp4dHZuai1wRzNBWWxFM1FqUVpPRlI3Vk9IOW1wamMzaHF6WWpEejk1NTN4cVEzaEdOM3oyemx5ZlNNTWhJTS1lUWJjUEVnX1F3akxLbmxXY0NUWFJlSWV3dXMtclpnU2diWmtrcHZ0dVlxbVNkVE13aTdROFdfMW5FaTA4N0FXT3puQWJj?oc=5",
+     "source": "The Columbus Dispatch",
+     "published": "2025-08-07T07:00:00+00:00",
+     "stage_signal": "Operational",
+     "cluster_id": "c7364476f6a2511f"
+    },
+    {
+     "id": "4c4a67ee050d6a2c",
+     "title": "Residents share concerns over Amazon data center plans in Clinton County",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTTZSVGNXMFNGX3UxMTA5ZDlUR0YtcmMzTTAzbFhQUDhRVF9fOW9Dcjl4TnVCWk5VY3ZYN3ZCUDZBV2lCd0IwcWFXcDFRem10Z2hfaWxpVk93ejd1UzlZU1VWVDlKVm80YXYxSmk4elRMZlBzeC1Zbmw4U3hQdUxXUUkxajVqZXdjb2xMVFl6c1lkLTdRSUdlRnVnbXQ3cU5TNU9EcEEydU9mZHp4X09NMDdaeFAtVEJuSXFvNVNoc0ZDNHVQQTlCMNIB3AFBVV95cUxPeG5WRnZlZGpkWDZvRDdlNjN3WEdYbDVrSW9NdDF2bm5OcXFueU1MUFhfQkxleUdmV0U4cV9aLTRnN3RDVzhyWVY0a3FsWUtQcjNmUEtGalN3VXpnQkg0YVdFVVZ1MkRYMzBmR21pX3IxbkZtWGlzalZJaHpmeWVKQWlKT1F5TzR6b0NXZzB5dDBqTGJvOThabFZlcjREdWxhUkZzVWtyenA0UlN5ajcweUJ4Nk1nRjYtZVpJQnE5Z1M5T3lKZFRmQTB5T0FXOEtOSUgxYVRUWF9GalFj?oc=5",
+     "source": "WHIO TV",
+     "published": "2026-01-06T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "4c4a67ee050d6a2c"
+    },
+    {
+     "id": "64f83d7667688411",
+     "title": "City leaders looking to expand plans for proposed Amazon data center in Wilmington",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTWFXWHBlR25JWlcwemxJOVFnRlAwVUtPTnY4Qm1RaGNKTHROVWh5THhCeVRkcUl5U205bC1EVkNnWUpzVTBtbGZSYmRGZFFwZktFSHY4V2NRa0JJamFNdnVEVXhua1VHZl9zTXhtSFB5bnhFUHZiUE5wQ3RDSUV6UXZhc05nSlpvMmdSU3RZS2xia25pbDQ3VXFHb29WS2JMNTBvMUc1aUxGRFhhNHlOVWVKTVJCX1dFNnZnZjJFWUItZ2NHU0xfaWlkR0htaEw50gHkAUFVX3lxTFBsMHhYQU9YUl82WktrT1NIbzkxM1BROTYxZEJHUGlaX2E5NF9ta0tSVWN3MFpRdnMwWHZ3bzdIOGRXcFpEc2pvM2xtQkZ0Y0tfaXdZaDkwckNwdTVlUnNWRGliU21RcHNQbUt6ZHoyUDlMZ2xCakNfdlJGVFBNUmU3MzhHX3N4T0JLZ213RndyLW9ZdlczY1pCNTJnb1hWYWdaaWtobnl2Vi11VlNKVFY3N1dkT0x0cmkya19vVENOMS1lakUtSTlvazl2eEZfZ3l0TnNrb1VsWEk3Y3dtTWtvY2hUQQ?oc=5",
+     "source": "WHIO TV",
+     "published": "2026-01-15T08:00:00+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "64f83d7667688411"
+    },
+    {
+     "id": "7ace31228fc88d0f",
+     "title": "Why Sunbury residents are fighting Amazon's proposed data center",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTEY2eExMNWxZd0czQzk4bVIya1JYVFpnZVdMMWxmaHllbVdIVkF1X1lXaEZDRmd5YWpjdVBOckZXaWxpSUZVTFhzSFFZQ2xnU3FDeEpSXzZrQnJSRFNpRlZCaHlha1c0SHNfdGxSQXFtN2tLaWxmdUtTSjdUek1VVlhQemo5ZkZlY2I3YmtfcTVqU1JmcWVnNlpVMWJBeldndnZQcEFRbUlVdzFXc203NVEyQ3ZlQWxJMHJzRms0LW1ScjFmVTdxTHNtcFhYUm5DZkd6TnlIeHZzR05wX1JsU0tTSQ?oc=5",
+     "source": "The Columbus Dispatch",
+     "published": "2026-03-24T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "7ace31228fc88d0f"
+    },
+    {
+     "id": "63eda9db9ba4855d",
+     "title": "Sunbury City Council passes moratorium on data centers until January, pausing Amazon project",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc280SFNhY3UtcnA1czB5cDNuUXNEM1F5VGY1NGVqYjZ6dXl2cWtKamQ5SVZFTENReGlUVjliUUNodlZJMHpybXhTVlZtdXB4OEZuZ2dRMG9ZUjRIbXgyU09fdE15Wi01eVZVeFFOTEFKTVhCSDY5TlpNQnRtVTRNNEhKeUl3S1NRSF9WRGt5QkxUOTdGcnF3Z0dZaThNbm5iUmFfMVNOZTNHYzRXVmllVjBhaXItVGpoM1RNa0dMNlhFY2dLTlI0dkw5N0I?oc=5",
+     "source": "10TV",
+     "published": "2026-04-15T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "08d7698cadc4d795"
+    },
+    {
+     "id": "d17f3a2cc17b8734",
+     "title": "Sunbury City Council passes moratorium on data centers",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmZnUGoyWlNvVGlBSUZUWWMyYjJyV2NGSC1CRFhsZDZqWHJWcUZwb2Q0LW52b0xaaWItWlBZaWNUWF9Ddk5SaGhDUnhWUjJ5bHdpTllnbW9vSDBaOVZxSzZnX3dzWmhPeEFHSkFCUFl4UUpPRGRhYUJtNjNJQTA4VVVLWDlwTHYySG9za0FPSlNDcDR6MW44YlgtUGUySUxfTW1QOG9feGxwdw?oc=5",
+     "source": "WOSU Public Media",
+     "published": "2026-04-16T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "08d7698cadc4d795"
+    },
+    {
+     "id": "cb580cf38f7713a8",
+     "title": "Wilmington hosts open house on proposed Amazon data center",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUnNsZWdieHpsTXVXQUY5b1l2TGJEdHQzMi1HS0RDWFJvY0J0SENVdnNSWndaQVdEUFQwa0Q2cUZzWFFYdWw3YkZhdVEwRk02dnhCOURhMEtCVTYyQXJ6dl9HX1pKNVhmTmYxMWs4a0o1WVlGSjJSR2N2ZjRBczlDV0pfdTF3UXBoRVlxdE5BUG9fNzF3UWI1bUdhT2rSAaIBQVVfeXFMTlNZd196MldoLTVVNGJrSzZJVXFJd0ZackNfTUNSbzU4YWVWU0g0a2pVOW1RczVDWEVLN3RsWmIwdjFWSjRuNHBJc2xYN25fOWdSUVIxTXB0RzlrRDJ4c1hFWmxQRnhGSkN4eWZkS01JUTBCY2o5b3BkcWxuUWUyVGNmRHM5WnZabG5Sc0I0Q1VOVzhpN0hOTGpvYVh2NXpBbUNB?oc=5",
+     "source": "WDTN.com",
+     "published": "2026-05-12T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "cb580cf38f7713a8"
+    },
+    {
+     "id": "ec96946f4a97275b",
+     "title": "Sunbury residents push to let voters decide on proposed Amazon data center",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUzViVi00ZTNLWjZSeWZielVsTFk4UWRWT2x6czF6TzN4cFVYaUxoemtuRW90dVBqUTEyYlA4RXp5V0xBWTVEX2haM0pZN0Q0WUstWE5GVmhNTkQ1dDJqWjJ5RGRQbXg1MnV3WUVYYnFNcjFmdDRTWW1xOFhBU09LLUF0Q0ltU2x4V19iMm9xdjU2SktRUXctYk9Vc0RBVHlMTzU4T3dCUkdFOW01NjFiazhEWi1OZXl2dTlkQXNhUzVIWjRvVURWNk1OSmp4VXJXcURDREFQdDlubEUyT08tazJEYw?oc=5",
+     "source": "10TV",
+     "published": "2026-07-06T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "ec96946f4a97275b"
+    },
+    {
+     "id": "f496c75c5ffc3604",
+     "title": "Amazon plans 18-building campus outside Cincinnati, Ohio",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVE5TYlBmQ2Zkb181VVJWUl9vcEtXS2hvbzRPRzJJaV94SEp2WW1jaUVDZGg0VEo5OFYyaklXU0hsQVU3NVU0aFhTbVgwZ1d3aUR3elRiMUxEOFcwQXJOT25uNDNzSWdLeU9vWml5Ym5ydzRlMDBtNVZUWmxTWlVDOWZkd1o1Zl9TVERJQ3lfajlLZUJtY3VRUHN3ZXVkNmRn?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2026-08-13T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "f496c75c5ffc3604"
+    },
+    {
+     "id": "1f5ba6b318c539e2",
+     "title": "Amazon eyes land for suburban county's first hyperscale data center",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVc1T0F4VWlQZlhpX2FWMjZjUzJXbm83V0NfMUJ5anE4ODNWMS1jN0FFZ0xEUXUwd2p6bVNtcVJ4TldsbEQtV1JGenl5bFBGSy1fRWdQWHhjU2MwY0ctZFU3S2ROdTJRckFnNGdkQmstNUpOMVRBeFZTWnpwREk0a0VuNEpYUHREUlhSNnhyOVdxTUNEN2NiNFYwZDdMZ3lTdTNRcA?oc=5",
+     "source": "Cincinnati Enquirer",
+     "published": "2026-08-18T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "1f5ba6b318c539e2"
+    },
+    {
+     "id": "e22ca7b9a1698685",
+     "title": "Madison Township objects to Trenton annexation for proposed Amazon data center",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOTlXLWdObTlBV2Z1RzdLeXdHa2ctSDBVOGZ4MGdzdjRBZUYzVGJKRGJ3eG9PRno5WmtRRlZjelJjUVBJQjY2bkJBd3AtRFJwRU5DdGtDWXUxcmN5QzFQR1lPSGVxanJja0RtdUpNVWhmTDFjRDEyU3Ezc1VJMlZKa29WOWVvdzlJUGpyRlR4NEx1ck1lQmtzNkVGSUFoOTdwTHI0T1RyT0lLQ0p6YmxJWmdjZ1BldjJwRXdfMmRmMEUxdW5BWFgzanQ3YThMV1pyU2NyX1BjYVFwWTAwTjVzNg?oc=5",
+     "source": "WCPO 9 Cincinnati",
+     "published": "2026-08-25T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e22ca7b9a1698685"
+    },
+    {
+     "id": "675c6e429f59b720",
+     "title": "What to know about the proposed Amazon data center in Butler County",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNUZkMm1Rc0NZWWtzUmJ5QVlMRHBHeXRrWDl5MmFkWWN3TXhpSFZBVzllMHc3RmNiU0ZNQjZZdGhQdUpKamt5Zk54TXhZalZmUGQ5bll6SmNSdkRwVkZZS1lDd1FfSjNLNGpsR0tzck5jLVNRam45WHRfcWY4VXd0WGo0NzE0RVQ3ekxXU2xhVEkyQnBQMEl5eHNKQy1sMk04UE5LdUxOQ2E3UFpySzZtdlhzMmNyZUZ6MFp1Z2FyNDgxckZIcDFZTm1NbWNRQnVUNHRLYQ?oc=5",
+     "source": "Cincinnati Enquirer",
+     "published": "2026-09-14T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "675c6e429f59b720"
+    },
+    {
+     "id": "478159911dcf2635",
+     "title": "Public hearing canceled after Trenton withdraws annexation petition for proposed Amazon data center",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOWZueDN6TFFvU3VPbVVFYTB6Z3NWS0MyV081YTJKNkxBZzJFbjZJVG1OR2dwNVhOaW5adWRZa2daaDZzT0xOMVVLdTFZenExQnZDSVdRLUVHbG5KSURlWDVESEFjOUV3LW1TM0pzczlEUlFSZ3hFNTFEbzBkMlREV3BtNW1FSkdRNXhhYWdrLXZzRDZrTkxpS09BQ0xRT3RUbVpaelNsOTg1UXpZMmNjY0kxT015RmR1SV90Q0t5VEZIMU1KVUlxZlFkSjYyZXhIOHFzV2NkclRkNUNkaVhFUDY5RmFNVGlra1VGQmpCS0pqYkg3dWhHbF9KODc?oc=5",
+     "source": "WCPO 9 Cincinnati",
+     "published": "2026-09-15T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "478159911dcf2635"
+    },
+    {
+     "id": "7b195082071bce9c",
+     "title": "Ohio Supreme Court Blocks Ballot Measure Targeting $4B AWS Data Center",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRU9ic2R3ajZ4MzNHNWY5NVpqLTJKN1lTMmN2NTFYTkE1XzRsZTY0dXE4MkU0dlp2Ul9oMnJURHNVVGI3bXFvUllXbEdaa0ZDT0ZtRVFXSGhMcFN6M1NWWEpENkFQV0FOZUNHWURSNGpfOHAxekp3Q1ZnbGw4ZUkwYUNSai1GUUo0UUhWdUhmWmFYMFVNMEVLbm13NFZRSk0tbGw0cVdwSQ?oc=5",
+     "source": "Engineering News-Record",
+     "published": "2026-09-22T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "7b195082071bce9c"
+    },
+    {
+     "id": "7f2fad7c09f99f13",
+     "title": "Amazon rallies support for Tri-State data center plan ahead of possible voter ban",
+     "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxONGNBR3R5M0VfQU9rUEppVGl5T0RXNkZiRFNSckVvdXJEM0VIcnFzZ1pzaU8zaGp4c0JsLU5yYkxFT3FiVlhvUXVIa19FRm5PT3lLV0RneEFRZU1OSDZrOXNRTkRyV3I4SHFlSTQzUXBDZmxtNUI2aEVVWE1CT1dIMjg1RkdKNWZRMjFFNXV1bmdhS052azg3ZVFPOW1FaWhuNDQwc05KQUxuRVJNaE80XzdSNFluWnRHRm5YZjJoZ0lWbnJvSmhNazA2dVp6MnEzcUZ6dHNyTlNiWW9ySEtWbnBiU0xuNElFXzRZN19TRkpiNDZmOEJGQ3Y5ajhGdHUzUlJxTDJwX0xyRG5BWXNlSDRDVFlSQU5hbGFpWjJuQ0FReC14VDZ0emN3?oc=5",
+     "source": "WKRC",
+     "published": "2026-10-16T02:41:01+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "7f2fad7c09f99f13"
+    },
+    {
+     "id": "278c984acd35b46f",
+     "title": "Amazon executive addresses concerns over proposed $2 billion Sunbury data center ahead of November vote",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHQxX2NWYVgxMFRiOFUycFctcWNXdHpBZEFQNXQtenNPSzVqdWhGRlU4ZmNDQlJsVXNHSlNnV3kxYm5QODJwX1FtcWt5LWdTeXltbzZ2Nzh0V0htMUQzR1BlS1NUUDZ5LUgwVWFmZlVYeEYtUnhuSzdkWlJ5NzBrclJPQU4ySUF3TnowZVNnVzZ2a2wwOXRjaG5TUTExX0NraVVZMm5KRXVSazhOVzRVZnBKTkdKdW04?oc=5",
+     "source": "10TV",
+     "published": "2026-10-23T15:53:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "278c984acd35b46f"
+    },
+    {
+     "id": "efec908f58b14015",
+     "title": "Amazon's US$2 billion Ohio data center plan faces new hurdle as voters approve ban",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONkpVd3hFckZYckprZ0JCZU03d2YzUHlxTktGRjJ6dVpaZWZlQURWaUM2TlhSdmdxR2Z0ZXloNEJyU3Y3aVRoWXRDNXVQSUNDdHpVOGZFb1dSbjlRVXNUWVF1ZnFGQlpRcGJXX0ZXU3ZCMFJPb2JPQjJPcDNqSUhWX1JHTzE5OWxqZ19oclFTdFhQY3gx?oc=5",
+     "source": "digitimes",
+     "published": "2026-11-04T09:27:12+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "efec908f58b14015"
+    },
+    {
+     "id": "ff7b378bdf0cb0b5",
+     "title": "Amazon’s $2B Ohio data center plan halted as voters approve ban",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUm55U3l2a1N6MHY3ZzRhZTJYcTNxNDl4cS1MVk9yY3JZSVMzbXlfWWozaFRVZFExeGc5aXp3dVQ4RFFNSlZ2bXBBeW5USWVTOFFqNlJQekhtTWg3el9ZeUphUlhWMGJlZEJWd3pFNHJGbG0zbzJWSHg2Q0ViMTZjZlBxdnZrU0tGZFNiMmZkdmN6STQ?oc=5",
+     "source": "Crypto Briefing",
+     "published": "2026-11-04T10:06:19+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "efec908f58b14015"
+    },
+    {
+     "id": "c8d3464cfd2f5758",
+     "title": "Proposed Amazon data center could face another hurdle as St. Clair Twp. moves to ban the developments",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQU5HclpOQjVGTFlSNEJQWHloTEkxX1ZUNk1MNklORXgwR0hKdzZuRU1SaExnSjhhM1FGQnpORVRXOXgxZW5LU0RlOTY4QU5PZUhXM29Ram5ZOF9VWXBCYTRvZWJ0TVZiaTMzV2Y5blZ0eDZKWHVGZlBNMEkzTXV2YU9hQ1NoUldhbm9RREFCaGU?oc=5",
+     "source": "Journal-News.com",
+     "published": "2026-11-11T00:52:38+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "c8d3464cfd2f5758"
+    },
+    {
+     "id": "d31f651ee1243a55",
+     "title": "Amazon's $17 Billion AI Data Center Expansion in Ohio Faces Vote",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWk5NWmhOWm9CSkNKM3ZTX2JDM1JWbnRXNFNGNXd0UEpBWTZVTTljbWtQRVNtWGN0U1dXRWdDMTVYczBMMGhNUW9vSldaNVpXYmx5Y3B2MTdNcGI5OUJsa3NZZUtBcmZ3dHc1U05QWmdNQXZBRm1DOGJiSnVvczBrREJ3UDBqbnJRM2wwaTJJUTRZQXBHWVAyMk1NRXQ4Y241aVRINE1SaHRZS3JvNFJra2JVZ1p1UHFEQ0c2aTlqdlpVUQ?oc=5",
+     "source": "GuruFocus",
+     "published": "2026-11-18T12:43:19+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "d31f651ee1243a55"
+    },
+    {
+     "id": "3ec247b9e170ef3d",
+     "title": "Amazon Faces $17 Billion Data Center Setback as Employees and Ohio Voters Challenge AI Expansion",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zajl6Nm9GLU1nbks4ZVdaYm96dWd3UzZTMWJWc1lDYkZ0bTlfamM2b2VCWGZVZEt5MlRVaFVaQnMxZWhWcEJZb3VoREhWWU56elZoaUxZaDlJdk8wVjducGJ1anRvV1hzSndLTmpQaDlUdHA0Y2I0aU9RWHdwZw?oc=5",
+     "source": "Hokanews",
+     "published": "2026-11-22T16:01:00+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "d31f651ee1243a55"
+    },
+    {
+     "id": "b3248e33b6bd5df1",
+     "title": "Ban that could stop Amazon data center up for final approval",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSll5TzBOUFFqMm5sQnF0M1BZRFUzRFROaFpvZlhCMjktT3E0NENsODFQb3dCMmtqWkh1NjUwWWI5U0ktZmlzd3dYZURnWDlEbFYzZ0g4T09LdW1XVFByYkhTRTFUTFJENWt0TXVOa3VkRkRpenZKSUFEVlM5enYwb3B5RGxUM0xjdzlhNXJ0SHNldzFDQW5nWTJXendRa21OdXNtem5kYV9HcXJTRVhucDBJRTdHMW9rUGxJ?oc=5",
+     "source": "Cincinnati Enquirer",
+     "published": "2026-12-03T05:25:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "b3248e33b6bd5df1"
+    },
+    {
+     "id": "1b62eae1391f89c7",
+     "title": "Tri-State township bans data centers; Amazon ends $5B project tied to annexation plan - Cincinnati Business Courier",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM2lrVXd3WENvOVdXYzN2dWhzSncybThsekRHU29zeTJMUW9GVUE0WmJuWDNRMjlPbFgyb1RjSU10OTN2NkF0TkZnLXFZRF95UDljSWpMLU5uZ1A1OXVIdWVTcGM3T3R6Y295YnRZWVdQWVhVMmVvcXVhSUs3cVVFVEFaYk1QZjBESXFvZmxkSlFjcHMwaDUyd2ZURnNpM2w4bmZhTnN1QTBFQTBiUzVZ?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-08T16:20:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "1c59261b0603d912"
+    }
+   ],
+   "first_seen": "2024-11-21T08:00:00+00:00",
+   "name_hints": [
+    "Tri-State Data Center"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Cancelled / Blocked",
+   "status_history": [
+    {
+     "date": "2024-11-21T08:00:00+00:00",
+     "status": "Announced",
+     "headline_id": "fe3510d202322a09"
+    },
+    {
+     "date": "2025-04-22T07:00:00+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "fcfe0d9ae2110fde"
+    },
+    {
+     "date": "2025-08-07T07:00:00+00:00",
+     "status": "Operational",
+     "headline_id": "c7364476f6a2511f"
+    },
+    {
+     "date": "2026-04-15T07:00:00+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "63eda9db9ba4855d"
+    }
+   ],
+   "events": [
+    {
+     "date": "2024-12-16T08:00:00+00:00",
+     "type": "Expansion",
+     "headline_id": "259c6b6c58d2c836"
+    },
+    {
+     "date": "2024-12-17T08:00:00+00:00",
+     "type": "Expansion",
+     "headline_id": "0256309927903d5b"
+    },
+    {
+     "date": "2025-04-22T07:00:00+00:00",
+     "type": "Cancelled",
+     "headline_id": "fcfe0d9ae2110fde"
+    },
+    {
+     "date": "2025-08-07T07:00:00+00:00",
+     "type": "Revived",
+     "headline_id": "c7364476f6a2511f"
+    },
+    {
+     "date": "2026-01-15T08:00:00+00:00",
+     "type": "Expansion",
+     "headline_id": "64f83d7667688411"
+    },
+    {
+     "date": "2026-04-15T07:00:00+00:00",
+     "type": "Cancelled",
+     "headline_id": "63eda9db9ba4855d"
+    },
+    {
+     "date": "2026-11-04T09:27:12+00:00",
+     "type": "Approval",
+     "headline_id": "efec908f58b14015"
+    },
+    {
+     "date": "2026-11-18T12:43:19+00:00",
+     "type": "Expansion",
+     "headline_id": "d31f651ee1243a55"
+    },
+    {
+     "date": "2026-11-22T16:01:00+00:00",
+     "type": "Expansion",
+     "headline_id": "3ec247b9e170ef3d"
+    },
+    {
+     "date": "2026-12-03T05:25:00+00:00",
+     "type": "Approval",
+     "headline_id": "b3248e33b6bd5df1"
+    }
+   ],
+   "capacity_mw": null,
+   "investment_usd_b": 17.0,
+   "last_news": "2026-12-08T16:20:00+00:00",
+   "sources_count": 21,
+   "confidence": "high",
+   "hidden": false
+  },
+  {
    "id": "aws-fargo-nd-2025",
    "name": "Amazon Fargo data center",
    "company": "Amazon",
@@ -8163,403 +8587,25 @@
    "notes": "",
    "umbrella": true,
    "umbrella_company": "Amazon",
-   "news": [
-    {
-     "id": "fe3510d202322a09",
-     "title": "Amazon picks Sunbury as site for $2 billion data center investment",
-     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVUhmQXl1MzRnM1IxdllFTGxjZjI0eDE1VG5yYzRwVGFPck1BNkNhYnNsMktGcW43UnNYMnpraVNEbWd4eDBUcWJITXE3Y1BjYi1yeGhGaExGSW5xQ2VmbVVLWVYxXzhseWNqYWRjc3FKd0pHbXdxaXNDNzBMaEk3WjgyZkJiWlEyRmNjS05zck5hN0Z3YjRhT2ZZTkx3QVQ0NEJ5VDhPX3Juc1g5QW1QWDdGUmxtVXM2RkE?oc=5",
-     "source": "The Columbus Dispatch",
-     "published": "2024-11-21T08:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "fe3510d202322a09"
-    },
-    {
-     "id": "af32b18676e57d52",
-     "title": "AWS plans $2bn data center campus in Sunbury, Ohio",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPODRoN1A3X2QzLVA3RFFLRGFXSTJwNHFnZV9kYzNTX1pXYnVDMWpwbVNQV2lkZzAtX0tJbGNGQ29ucmVfRmpMNFpmQ1VSMnlWa0NoOTVXYU5naklubHRKb2xWTmRWT0tVUnRLc0tOM3NiRHVSVXVQd3JmZnVOVTVrdFY2U05SakNPelgtSjZGa1pyNTM1Tndr?oc=5",
-     "source": "Data Center Dynamics",
-     "published": "2024-11-22T08:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "af32b18676e57d52"
-    },
-    {
-     "id": "259c6b6c58d2c836",
-     "title": "Amazon Web Services to invest billions to expand Ohio data center infrastructure",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR0MwUXYtT3h4TExGVURXRWlEdHNPdngzemlOOFQ3bW1EWVBIZFdwOVY5OEtESmVwWVVJa21GcU5BTHZudEJWU05nSkJHdGpSX2VjeFc3TzRJQzE0X18wWXd5dFh0NWJNZTVvN3ViTk14YTdKR19UQjBzZ2NCdl83bGVwZ2dScnB5Q2xVSzlnVVh2dzFaQ1ZfT0R3?oc=5",
-     "source": "WLWT",
-     "published": "2024-12-16T08:00:00+00:00",
-     "stage_signal": "Expansion",
-     "cluster_id": "259c6b6c58d2c836"
-    },
-    {
-     "id": "d9c7518718b4941a",
-     "title": "Governor DeWine announces $10 billion AWS investment to expand Ohio data centers",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdTRLUF8xd1ZrNzIxbVdGNE43SklWczA1anNvZ1lINGlHclFxLTQzNXlxazBfY1NjV0t2cnRXeWRlaFZudFdPdlE4OXkzQVh0WHNiYnhSelp1MEZUb2d2a0ZwU2poNEU0TjdSckZzNmdOR0ZvTktDMmVIRDZ6anJHRThUU0NCamw5R1NmNVI4WmVCaHdyZWs0cDFaVTdfWElNM0RZeUVEM0Vic19jcjEtMFNsX2xHYVI2cUNaWjAwSFNlUQ?oc=5",
-     "source": "Scioto Valley Guardian",
-     "published": "2024-12-16T08:00:00+00:00",
-     "stage_signal": "Expansion",
-     "cluster_id": "d9c7518718b4941a"
-    },
-    {
-     "id": "0256309927903d5b",
-     "title": "Amazon Web Services announces $10 billion data center expansion in Ohio",
-     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBrR1VGRlp6TE10VVhpbkFMQTE5eHBMTHFqZWFxTnRoRW1BLVlSZVREU29DWVVJYk1rVUY1Z09nMWlSZkpZeXRFNWMwTnpUbU8ydGFPUUI2S0YxZ1puZXRzS1lwVkNlRk1TbUo2OHp0WUJmWEVsa3pZbXNGd1RGVDg?oc=5",
-     "source": "Ohio Tech News",
-     "published": "2024-12-17T08:00:00+00:00",
-     "stage_signal": "Expansion",
-     "cluster_id": "259c6b6c58d2c836"
-    },
-    {
-     "id": "3ea1e0f7ee2b10c1",
-     "title": "Amazon picks where the first of its $10 billion in data centers will go in Ohio",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUHZ3d2FNS0JtNDZpY1daTGgwMDVvMTA4dTV4Tmt1cWRSc1p6WG9XTWJCYjF4cWx6OVBmam10VW1PYmtoa0NKVTlfX0xRYkRZSlJrT1hQbzZEU29zOTM0bkstQUZNOHNid1dDOWlTQ3pvZHdsUjJLdndSbWpzWUJ1OTJqMjFLVjBrT0RFTWd2cEdySnB0Q25iblJBbTdlYkN4ZHdrUEF2VnRaUVZVWHc?oc=5",
-     "source": "The Columbus Dispatch",
-     "published": "2025-01-21T08:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "3ea1e0f7ee2b10c1"
-    },
-    {
-     "id": "9853f5d2b3d77180",
-     "title": "Amazon purchases nearly 600 acres in Fayette County for new data center",
-     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcTB0M19XcTBoMDZ0RHJWOGt1VEZIZjVQYnh5QklJRThlQzhOSmlmQllIZHhLblJpa1QwRmtaQlVtdE80eGJqNDhoTWVmX1BUQWpwNFdRd1lGaTFJdlZ0Q2o5TGVkTkh3a0ZVaFNGSGp0SHBvel90cVBIalhkY2gtWGZabWkzaS1lcW9MeHpaeW9RZENaODFTcDBpcDE3UFFmY0ExRzRUek5uUE9l0gGyAUFVX3lxTE9SdGJOd3BOZjNtb1ZnR3JmalJvOTlWVmxmSGQ0SmItU0RmRXRPenBmUDE2Sm9FWF83c0NGUGQtYkZwVU9udkNETExmclM0clBTYTM2OGZ3N1JNMHo1RWxpdzRoREhDU2c4cU91Skhlei0zZGlqR0UzWXNoZ3gzQWJtUEs3VXRFQjBtQmw2TngzTF9IYkZSTDVaeDMwRW50OWFlMUMtM25zTFJuT0VJbGNDX3c?oc=5",
-     "source": "NBC4 WCMH-TV",
-     "published": "2025-01-22T08:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "9853f5d2b3d77180"
-    },
-    {
-     "id": "25312b12617d534e",
-     "title": "Amazon eyes another data center campus outside Columbus, Ohio",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUmxaSGpMbE1GMmRlaTJTMEJiemJ4WDV6UXQyeGxXenlaaVk2eDQtVS1uSHVxQWpWTWdrQjI0U1lmejRmWlllWDRYQmthR0RQaVhtUFphV01XaktOZWliSjRxcE9MYnJqT3pWTVhhXzVkZUg0alhJZUpWZ29vcU5obG1uZ0Nnam1fNXpRN0lZemNZbVlFenZpTkh1SzRrRmNFajdBQWZOdw?oc=5",
-     "source": "Data Center Dynamics",
-     "published": "2025-02-06T08:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "25312b12617d534e"
-    },
-    {
-     "id": "094611a918fc1ecd",
-     "title": "Amazon to build data center in Marysville",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXdnN3lrbm9fVGcwVmxMbFg4V296aDZTeXQwYTdoX2ZscTMwVGhjN1c5Qk5ZZW5vUy1VSWtMSzlKM0ZSQk1jN3A3SDRNZUZjOV9NUXFrQ2c5SmM3ajFETTgta2o2eUU5anZUcXRyeUFvdDVua2Q2cDhZN1pSTEJiWmdEd2ZsUQ?oc=5",
-     "source": "WSYX",
-     "published": "2025-03-11T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "094611a918fc1ecd"
-    },
-    {
-     "id": "4e2ccf5aadacd02e",
-     "title": "Amazon picks central Ohio city for new $1 billion data center",
-     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSTZrbHRWc2poZmlfaGZFWjhQTWpKRXhrckJXeXZULUhwX0FpSWF1ZjJKcFl4cXBUb0FxdmNsYmMwREdGcjdITUVlQnVRWUNDUUktYmNIQWRoZjM1STMyZ29rV2pyMVFGamt3Ui1MMkh0UVZ5Q0xBODhlZFNHSDgyRTVBOWJwV3M2Zi1EYU5tWWFPRWVGczVPSVNsMmx2WTlFLVZCTVZ0SGZqNjgyd0E?oc=5",
-     "source": "The Columbus Dispatch",
-     "published": "2025-03-11T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "4e2ccf5aadacd02e"
-    },
-    {
-     "id": "fcfe0d9ae2110fde",
-     "title": "As Ohio preps for Amazon data center growth, analysts say company has paused lease talks",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa0NNYVBoNk9SNy11VGNEOHhHS1RaSER2cHNNUWhjcEdLbC16MFpNTkxnYkpqcDRTREtVVzllV2hMc1M2bVFEcjFRS2Y3OUc0c3pVUFVrcXp3cnE3ZFBnNXJFOVJJZHNEa0FhYlRBQTI0YXU4a2pwa3MtMExrXzFXbkZvT1JmbU1RVTNqak5faDktSTc3djhubUpMYVNSbTByYXRsemk2Rk42ZWpLR2tWUHE5WmNVTElNU1BVTEJIUFBxZ3hIbmZvNEJvSFdXaFU4T2tZ?oc=5",
-     "source": "The Columbus Dispatch",
-     "published": "2025-04-22T07:00:00+00:00",
-     "stage_signal": "Cancelled / Blocked",
-     "cluster_id": "fcfe0d9ae2110fde"
-    },
-    {
-     "id": "d3dcb4d02eb42e62",
-     "title": "Could Amazon's reported data center pullback impact its plans in Ohio? What we know",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRW9VU3lqclpFbXNFdUxTM1lfOE10N3V6SVA3c0VpSDlfNVVJOUtQLWY3TE9uemVoSkVhRkNPdzE5bUdDU0Y3Wk1FMGxOSks2c3cyLXZJTVctYUJxLUxlSEl4aF9oZVpVWlItRU1OMTVhbkJNUlI1Z1ZHb21nU29iRWlBWHRqZHdzTzZBaERYcEw2dE1aQWFXNWtGLVpYVUsydHNScnBraWdJQ3JtS2pyVWJCdS1Ec3hFZXh4b0FTNU5hUVQzVWdR?oc=5",
-     "source": "The Columbus Dispatch",
-     "published": "2025-04-27T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "d3dcb4d02eb42e62"
-    },
-    {
-     "id": "c7364476f6a2511f",
-     "title": "Amazon Web Services opens 2 data centers as part of $3.5 billion investment in New Albany",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWhYY2tiNWUyMS1BN1NobEtEdmp4dHZuai1wRzNBWWxFM1FqUVpPRlI3Vk9IOW1wamMzaHF6WWpEejk1NTN4cVEzaEdOM3oyemx5ZlNNTWhJTS1lUWJjUEVnX1F3akxLbmxXY0NUWFJlSWV3dXMtclpnU2diWmtrcHZ0dVlxbVNkVE13aTdROFdfMW5FaTA4N0FXT3puQWJj?oc=5",
-     "source": "The Columbus Dispatch",
-     "published": "2025-08-07T07:00:00+00:00",
-     "stage_signal": "Operational",
-     "cluster_id": "c7364476f6a2511f"
-    },
-    {
-     "id": "4c4a67ee050d6a2c",
-     "title": "Residents share concerns over Amazon data center plans in Clinton County",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTTZSVGNXMFNGX3UxMTA5ZDlUR0YtcmMzTTAzbFhQUDhRVF9fOW9Dcjl4TnVCWk5VY3ZYN3ZCUDZBV2lCd0IwcWFXcDFRem10Z2hfaWxpVk93ejd1UzlZU1VWVDlKVm80YXYxSmk4elRMZlBzeC1Zbmw4U3hQdUxXUUkxajVqZXdjb2xMVFl6c1lkLTdRSUdlRnVnbXQ3cU5TNU9EcEEydU9mZHp4X09NMDdaeFAtVEJuSXFvNVNoc0ZDNHVQQTlCMNIB3AFBVV95cUxPeG5WRnZlZGpkWDZvRDdlNjN3WEdYbDVrSW9NdDF2bm5OcXFueU1MUFhfQkxleUdmV0U4cV9aLTRnN3RDVzhyWVY0a3FsWUtQcjNmUEtGalN3VXpnQkg0YVdFVVZ1MkRYMzBmR21pX3IxbkZtWGlzalZJaHpmeWVKQWlKT1F5TzR6b0NXZzB5dDBqTGJvOThabFZlcjREdWxhUkZzVWtyenA0UlN5ajcweUJ4Nk1nRjYtZVpJQnE5Z1M5T3lKZFRmQTB5T0FXOEtOSUgxYVRUWF9GalFj?oc=5",
-     "source": "WHIO TV",
-     "published": "2026-01-06T08:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "4c4a67ee050d6a2c"
-    },
-    {
-     "id": "64f83d7667688411",
-     "title": "City leaders looking to expand plans for proposed Amazon data center in Wilmington",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTWFXWHBlR25JWlcwemxJOVFnRlAwVUtPTnY4Qm1RaGNKTHROVWh5THhCeVRkcUl5U205bC1EVkNnWUpzVTBtbGZSYmRGZFFwZktFSHY4V2NRa0JJamFNdnVEVXhua1VHZl9zTXhtSFB5bnhFUHZiUE5wQ3RDSUV6UXZhc05nSlpvMmdSU3RZS2xia25pbDQ3VXFHb29WS2JMNTBvMUc1aUxGRFhhNHlOVWVKTVJCX1dFNnZnZjJFWUItZ2NHU0xfaWlkR0htaEw50gHkAUFVX3lxTFBsMHhYQU9YUl82WktrT1NIbzkxM1BROTYxZEJHUGlaX2E5NF9ta0tSVWN3MFpRdnMwWHZ3bzdIOGRXcFpEc2pvM2xtQkZ0Y0tfaXdZaDkwckNwdTVlUnNWRGliU21RcHNQbUt6ZHoyUDlMZ2xCakNfdlJGVFBNUmU3MzhHX3N4T0JLZ213RndyLW9ZdlczY1pCNTJnb1hWYWdaaWtobnl2Vi11VlNKVFY3N1dkT0x0cmkya19vVENOMS1lakUtSTlvazl2eEZfZ3l0TnNrb1VsWEk3Y3dtTWtvY2hUQQ?oc=5",
-     "source": "WHIO TV",
-     "published": "2026-01-15T08:00:00+00:00",
-     "stage_signal": "Expansion",
-     "cluster_id": "64f83d7667688411"
-    },
-    {
-     "id": "7ace31228fc88d0f",
-     "title": "Why Sunbury residents are fighting Amazon's proposed data center",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOTEY2eExMNWxZd0czQzk4bVIya1JYVFpnZVdMMWxmaHllbVdIVkF1X1lXaEZDRmd5YWpjdVBOckZXaWxpSUZVTFhzSFFZQ2xnU3FDeEpSXzZrQnJSRFNpRlZCaHlha1c0SHNfdGxSQXFtN2tLaWxmdUtTSjdUek1VVlhQemo5ZkZlY2I3YmtfcTVqU1JmcWVnNlpVMWJBeldndnZQcEFRbUlVdzFXc203NVEyQ3ZlQWxJMHJzRms0LW1ScjFmVTdxTHNtcFhYUm5DZkd6TnlIeHZzR05wX1JsU0tTSQ?oc=5",
-     "source": "The Columbus Dispatch",
-     "published": "2026-03-24T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "7ace31228fc88d0f"
-    },
-    {
-     "id": "63eda9db9ba4855d",
-     "title": "Sunbury City Council passes moratorium on data centers until January, pausing Amazon project",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc280SFNhY3UtcnA1czB5cDNuUXNEM1F5VGY1NGVqYjZ6dXl2cWtKamQ5SVZFTENReGlUVjliUUNodlZJMHpybXhTVlZtdXB4OEZuZ2dRMG9ZUjRIbXgyU09fdE15Wi01eVZVeFFOTEFKTVhCSDY5TlpNQnRtVTRNNEhKeUl3S1NRSF9WRGt5QkxUOTdGcnF3Z0dZaThNbm5iUmFfMVNOZTNHYzRXVmllVjBhaXItVGpoM1RNa0dMNlhFY2dLTlI0dkw5N0I?oc=5",
-     "source": "10TV",
-     "published": "2026-04-15T07:00:00+00:00",
-     "stage_signal": "Cancelled / Blocked",
-     "cluster_id": "08d7698cadc4d795"
-    },
-    {
-     "id": "d17f3a2cc17b8734",
-     "title": "Sunbury City Council passes moratorium on data centers",
-     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmZnUGoyWlNvVGlBSUZUWWMyYjJyV2NGSC1CRFhsZDZqWHJWcUZwb2Q0LW52b0xaaWItWlBZaWNUWF9Ddk5SaGhDUnhWUjJ5bHdpTllnbW9vSDBaOVZxSzZnX3dzWmhPeEFHSkFCUFl4UUpPRGRhYUJtNjNJQTA4VVVLWDlwTHYySG9za0FPSlNDcDR6MW44YlgtUGUySUxfTW1QOG9feGxwdw?oc=5",
-     "source": "WOSU Public Media",
-     "published": "2026-04-16T07:00:00+00:00",
-     "stage_signal": "Cancelled / Blocked",
-     "cluster_id": "08d7698cadc4d795"
-    },
-    {
-     "id": "cb580cf38f7713a8",
-     "title": "Wilmington hosts open house on proposed Amazon data center",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUnNsZWdieHpsTXVXQUY5b1l2TGJEdHQzMi1HS0RDWFJvY0J0SENVdnNSWndaQVdEUFQwa0Q2cUZzWFFYdWw3YkZhdVEwRk02dnhCOURhMEtCVTYyQXJ6dl9HX1pKNVhmTmYxMWs4a0o1WVlGSjJSR2N2ZjRBczlDV0pfdTF3UXBoRVlxdE5BUG9fNzF3UWI1bUdhT2rSAaIBQVVfeXFMTlNZd196MldoLTVVNGJrSzZJVXFJd0ZackNfTUNSbzU4YWVWU0g0a2pVOW1RczVDWEVLN3RsWmIwdjFWSjRuNHBJc2xYN25fOWdSUVIxTXB0RzlrRDJ4c1hFWmxQRnhGSkN4eWZkS01JUTBCY2o5b3BkcWxuUWUyVGNmRHM5WnZabG5Sc0I0Q1VOVzhpN0hOTGpvYVh2NXpBbUNB?oc=5",
-     "source": "WDTN.com",
-     "published": "2026-05-12T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "cb580cf38f7713a8"
-    },
-    {
-     "id": "ec96946f4a97275b",
-     "title": "Sunbury residents push to let voters decide on proposed Amazon data center",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUzViVi00ZTNLWjZSeWZielVsTFk4UWRWT2x6czF6TzN4cFVYaUxoemtuRW90dVBqUTEyYlA4RXp5V0xBWTVEX2haM0pZN0Q0WUstWE5GVmhNTkQ1dDJqWjJ5RGRQbXg1MnV3WUVYYnFNcjFmdDRTWW1xOFhBU09LLUF0Q0ltU2x4V19iMm9xdjU2SktRUXctYk9Vc0RBVHlMTzU4T3dCUkdFOW01NjFiazhEWi1OZXl2dTlkQXNhUzVIWjRvVURWNk1OSmp4VXJXcURDREFQdDlubEUyT08tazJEYw?oc=5",
-     "source": "10TV",
-     "published": "2026-07-06T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "ec96946f4a97275b"
-    },
-    {
-     "id": "f496c75c5ffc3604",
-     "title": "Amazon plans 18-building campus outside Cincinnati, Ohio",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVE5TYlBmQ2Zkb181VVJWUl9vcEtXS2hvbzRPRzJJaV94SEp2WW1jaUVDZGg0VEo5OFYyaklXU0hsQVU3NVU0aFhTbVgwZ1d3aUR3elRiMUxEOFcwQXJOT25uNDNzSWdLeU9vWml5Ym5ydzRlMDBtNVZUWmxTWlVDOWZkd1o1Zl9TVERJQ3lfajlLZUJtY3VRUHN3ZXVkNmRn?oc=5",
-     "source": "Data Center Dynamics",
-     "published": "2026-08-13T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "f496c75c5ffc3604"
-    },
-    {
-     "id": "1f5ba6b318c539e2",
-     "title": "Amazon eyes land for suburban county's first hyperscale data center",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWVc1T0F4VWlQZlhpX2FWMjZjUzJXbm83V0NfMUJ5anE4ODNWMS1jN0FFZ0xEUXUwd2p6bVNtcVJ4TldsbEQtV1JGenl5bFBGSy1fRWdQWHhjU2MwY0ctZFU3S2ROdTJRckFnNGdkQmstNUpOMVRBeFZTWnpwREk0a0VuNEpYUHREUlhSNnhyOVdxTUNEN2NiNFYwZDdMZ3lTdTNRcA?oc=5",
-     "source": "Cincinnati Enquirer",
-     "published": "2026-08-18T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "1f5ba6b318c539e2"
-    },
-    {
-     "id": "e22ca7b9a1698685",
-     "title": "Madison Township objects to Trenton annexation for proposed Amazon data center",
-     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOTlXLWdObTlBV2Z1RzdLeXdHa2ctSDBVOGZ4MGdzdjRBZUYzVGJKRGJ3eG9PRno5WmtRRlZjelJjUVBJQjY2bkJBd3AtRFJwRU5DdGtDWXUxcmN5QzFQR1lPSGVxanJja0RtdUpNVWhmTDFjRDEyU3Ezc1VJMlZKa29WOWVvdzlJUGpyRlR4NEx1ck1lQmtzNkVGSUFoOTdwTHI0T1RyT0lLQ0p6YmxJWmdjZ1BldjJwRXdfMmRmMEUxdW5BWFgzanQ3YThMV1pyU2NyX1BjYVFwWTAwTjVzNg?oc=5",
-     "source": "WCPO 9 Cincinnati",
-     "published": "2026-08-25T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "e22ca7b9a1698685"
-    },
-    {
-     "id": "675c6e429f59b720",
-     "title": "What to know about the proposed Amazon data center in Butler County",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNUZkMm1Rc0NZWWtzUmJ5QVlMRHBHeXRrWDl5MmFkWWN3TXhpSFZBVzllMHc3RmNiU0ZNQjZZdGhQdUpKamt5Zk54TXhZalZmUGQ5bll6SmNSdkRwVkZZS1lDd1FfSjNLNGpsR0tzck5jLVNRam45WHRfcWY4VXd0WGo0NzE0RVQ3ekxXU2xhVEkyQnBQMEl5eHNKQy1sMk04UE5LdUxOQ2E3UFpySzZtdlhzMmNyZUZ6MFp1Z2FyNDgxckZIcDFZTm1NbWNRQnVUNHRLYQ?oc=5",
-     "source": "Cincinnati Enquirer",
-     "published": "2026-09-14T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "675c6e429f59b720"
-    },
-    {
-     "id": "478159911dcf2635",
-     "title": "Public hearing canceled after Trenton withdraws annexation petition for proposed Amazon data center",
-     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNOWZueDN6TFFvU3VPbVVFYTB6Z3NWS0MyV081YTJKNkxBZzJFbjZJVG1OR2dwNVhOaW5adWRZa2daaDZzT0xOMVVLdTFZenExQnZDSVdRLUVHbG5KSURlWDVESEFjOUV3LW1TM0pzczlEUlFSZ3hFNTFEbzBkMlREV3BtNW1FSkdRNXhhYWdrLXZzRDZrTkxpS09BQ0xRT3RUbVpaelNsOTg1UXpZMmNjY0kxT015RmR1SV90Q0t5VEZIMU1KVUlxZlFkSjYyZXhIOHFzV2NkclRkNUNkaVhFUDY5RmFNVGlra1VGQmpCS0pqYkg3dWhHbF9KODc?oc=5",
-     "source": "WCPO 9 Cincinnati",
-     "published": "2026-09-15T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "478159911dcf2635"
-    },
-    {
-     "id": "7b195082071bce9c",
-     "title": "Ohio Supreme Court Blocks Ballot Measure Targeting $4B AWS Data Center",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRU9ic2R3ajZ4MzNHNWY5NVpqLTJKN1lTMmN2NTFYTkE1XzRsZTY0dXE4MkU0dlp2Ul9oMnJURHNVVGI3bXFvUllXbEdaa0ZDT0ZtRVFXSGhMcFN6M1NWWEpENkFQV0FOZUNHWURSNGpfOHAxekp3Q1ZnbGw4ZUkwYUNSai1GUUo0UUhWdUhmWmFYMFVNMEVLbm13NFZRSk0tbGw0cVdwSQ?oc=5",
-     "source": "Engineering News-Record",
-     "published": "2026-09-22T07:00:00+00:00",
-     "stage_signal": "Cancelled / Blocked",
-     "cluster_id": "7b195082071bce9c"
-    },
-    {
-     "id": "7f2fad7c09f99f13",
-     "title": "Amazon rallies support for Tri-State data center plan ahead of possible voter ban",
-     "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxONGNBR3R5M0VfQU9rUEppVGl5T0RXNkZiRFNSckVvdXJEM0VIcnFzZ1pzaU8zaGp4c0JsLU5yYkxFT3FiVlhvUXVIa19FRm5PT3lLV0RneEFRZU1OSDZrOXNRTkRyV3I4SHFlSTQzUXBDZmxtNUI2aEVVWE1CT1dIMjg1RkdKNWZRMjFFNXV1bmdhS052azg3ZVFPOW1FaWhuNDQwc05KQUxuRVJNaE80XzdSNFluWnRHRm5YZjJoZ0lWbnJvSmhNazA2dVp6MnEzcUZ6dHNyTlNiWW9ySEtWbnBiU0xuNElFXzRZN19TRkpiNDZmOEJGQ3Y5ajhGdHUzUlJxTDJwX0xyRG5BWXNlSDRDVFlSQU5hbGFpWjJuQ0FReC14VDZ0emN3?oc=5",
-     "source": "WKRC",
-     "published": "2026-10-16T02:41:01+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "7f2fad7c09f99f13"
-    },
-    {
-     "id": "278c984acd35b46f",
-     "title": "Amazon executive addresses concerns over proposed $2 billion Sunbury data center ahead of November vote",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHQxX2NWYVgxMFRiOFUycFctcWNXdHpBZEFQNXQtenNPSzVqdWhGRlU4ZmNDQlJsVXNHSlNnV3kxYm5QODJwX1FtcWt5LWdTeXltbzZ2Nzh0V0htMUQzR1BlS1NUUDZ5LUgwVWFmZlVYeEYtUnhuSzdkWlJ5NzBrclJPQU4ySUF3TnowZVNnVzZ2a2wwOXRjaG5TUTExX0NraVVZMm5KRXVSazhOVzRVZnBKTkdKdW04?oc=5",
-     "source": "10TV",
-     "published": "2026-10-23T15:53:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "278c984acd35b46f"
-    },
-    {
-     "id": "efec908f58b14015",
-     "title": "Amazon's US$2 billion Ohio data center plan faces new hurdle as voters approve ban",
-     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONkpVd3hFckZYckprZ0JCZU03d2YzUHlxTktGRjJ6dVpaZWZlQURWaUM2TlhSdmdxR2Z0ZXloNEJyU3Y3aVRoWXRDNXVQSUNDdHpVOGZFb1dSbjlRVXNUWVF1ZnFGQlpRcGJXX0ZXU3ZCMFJPb2JPQjJPcDNqSUhWX1JHTzE5OWxqZ19oclFTdFhQY3gx?oc=5",
-     "source": "digitimes",
-     "published": "2026-11-04T09:27:12+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "efec908f58b14015"
-    },
-    {
-     "id": "ff7b378bdf0cb0b5",
-     "title": "Amazon’s $2B Ohio data center plan halted as voters approve ban",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUm55U3l2a1N6MHY3ZzRhZTJYcTNxNDl4cS1MVk9yY3JZSVMzbXlfWWozaFRVZFExeGc5aXp3dVQ4RFFNSlZ2bXBBeW5USWVTOFFqNlJQekhtTWg3el9ZeUphUlhWMGJlZEJWd3pFNHJGbG0zbzJWSHg2Q0ViMTZjZlBxdnZrU0tGZFNiMmZkdmN6STQ?oc=5",
-     "source": "Crypto Briefing",
-     "published": "2026-11-04T10:06:19+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "efec908f58b14015"
-    },
-    {
-     "id": "c8d3464cfd2f5758",
-     "title": "Proposed Amazon data center could face another hurdle as St. Clair Twp. moves to ban the developments",
-     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQU5HclpOQjVGTFlSNEJQWHloTEkxX1ZUNk1MNklORXgwR0hKdzZuRU1SaExnSjhhM1FGQnpORVRXOXgxZW5LU0RlOTY4QU5PZUhXM29Ram5ZOF9VWXBCYTRvZWJ0TVZiaTMzV2Y5blZ0eDZKWHVGZlBNMEkzTXV2YU9hQ1NoUldhbm9RREFCaGU?oc=5",
-     "source": "Journal-News.com",
-     "published": "2026-11-11T00:52:38+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "c8d3464cfd2f5758"
-    },
-    {
-     "id": "d31f651ee1243a55",
-     "title": "Amazon's $17 Billion AI Data Center Expansion in Ohio Faces Vote",
-     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWk5NWmhOWm9CSkNKM3ZTX2JDM1JWbnRXNFNGNXd0UEpBWTZVTTljbWtQRVNtWGN0U1dXRWdDMTVYczBMMGhNUW9vSldaNVpXYmx5Y3B2MTdNcGI5OUJsa3NZZUtBcmZ3dHc1U05QWmdNQXZBRm1DOGJiSnVvczBrREJ3UDBqbnJRM2wwaTJJUTRZQXBHWVAyMk1NRXQ4Y241aVRINE1SaHRZS3JvNFJra2JVZ1p1UHFEQ0c2aTlqdlpVUQ?oc=5",
-     "source": "GuruFocus",
-     "published": "2026-11-18T12:43:19+00:00",
-     "stage_signal": "Expansion",
-     "cluster_id": "d31f651ee1243a55"
-    },
-    {
-     "id": "3ec247b9e170ef3d",
-     "title": "Amazon Faces $17 Billion Data Center Setback as Employees and Ohio Voters Challenge AI Expansion",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zajl6Nm9GLU1nbks4ZVdaYm96dWd3UzZTMWJWc1lDYkZ0bTlfamM2b2VCWGZVZEt5MlRVaFVaQnMxZWhWcEJZb3VoREhWWU56elZoaUxZaDlJdk8wVjducGJ1anRvV1hzSndLTmpQaDlUdHA0Y2I0aU9RWHdwZw?oc=5",
-     "source": "Hokanews",
-     "published": "2026-11-22T16:01:00+00:00",
-     "stage_signal": "Expansion",
-     "cluster_id": "d31f651ee1243a55"
-    },
-    {
-     "id": "b3248e33b6bd5df1",
-     "title": "Ban that could stop Amazon data center up for final approval",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSll5TzBOUFFqMm5sQnF0M1BZRFUzRFROaFpvZlhCMjktT3E0NENsODFQb3dCMmtqWkh1NjUwWWI5U0ktZmlzd3dYZURnWDlEbFYzZ0g4T09LdW1XVFByYkhTRTFUTFJENWt0TXVOa3VkRkRpenZKSUFEVlM5enYwb3B5RGxUM0xjdzlhNXJ0SHNldzFDQW5nWTJXendRa21OdXNtem5kYV9HcXJTRVhucDBJRTdHMW9rUGxJ?oc=5",
-     "source": "Cincinnati Enquirer",
-     "published": "2026-12-03T05:25:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "b3248e33b6bd5df1"
-    }
-   ],
+   "news": [],
    "first_seen": "2024-11-21T08:00:00+00:00",
    "utilities": [],
-   "status": "Cancelled / Blocked",
-   "status_history": [
-    {
-     "date": "2024-11-21T08:00:00+00:00",
-     "status": "Announced",
-     "headline_id": "fe3510d202322a09"
-    },
-    {
-     "date": "2025-04-22T07:00:00+00:00",
-     "status": "Cancelled / Blocked",
-     "headline_id": "fcfe0d9ae2110fde"
-    },
-    {
-     "date": "2025-08-07T07:00:00+00:00",
-     "status": "Operational",
-     "headline_id": "c7364476f6a2511f"
-    },
-    {
-     "date": "2026-04-15T07:00:00+00:00",
-     "status": "Cancelled / Blocked",
-     "headline_id": "63eda9db9ba4855d"
-    }
-   ],
-   "events": [
-    {
-     "date": "2024-12-16T08:00:00+00:00",
-     "type": "Expansion",
-     "headline_id": "259c6b6c58d2c836"
-    },
-    {
-     "date": "2024-12-17T08:00:00+00:00",
-     "type": "Expansion",
-     "headline_id": "0256309927903d5b"
-    },
-    {
-     "date": "2025-04-22T07:00:00+00:00",
-     "type": "Cancelled",
-     "headline_id": "fcfe0d9ae2110fde"
-    },
-    {
-     "date": "2025-08-07T07:00:00+00:00",
-     "type": "Revived",
-     "headline_id": "c7364476f6a2511f"
-    },
-    {
-     "date": "2026-01-15T08:00:00+00:00",
-     "type": "Expansion",
-     "headline_id": "64f83d7667688411"
-    },
-    {
-     "date": "2026-04-15T07:00:00+00:00",
-     "type": "Cancelled",
-     "headline_id": "63eda9db9ba4855d"
-    },
-    {
-     "date": "2026-11-04T09:27:12+00:00",
-     "type": "Approval",
-     "headline_id": "efec908f58b14015"
-    },
-    {
-     "date": "2026-11-18T12:43:19+00:00",
-     "type": "Expansion",
-     "headline_id": "d31f651ee1243a55"
-    },
-    {
-     "date": "2026-11-22T16:01:00+00:00",
-     "type": "Expansion",
-     "headline_id": "3ec247b9e170ef3d"
-    },
-    {
-     "date": "2026-12-03T05:25:00+00:00",
-     "type": "Approval",
-     "headline_id": "b3248e33b6bd5df1"
-    }
-   ],
+   "status": "Announced",
+   "status_history": [],
+   "events": [],
    "capacity_mw": null,
-   "investment_usd_b": 17.0,
-   "last_news": "2026-12-03T05:25:00+00:00",
-   "sources_count": 20,
+   "investment_usd_b": null,
+   "last_news": null,
+   "sources_count": 0,
    "confidence": "low",
-   "hidden": false,
+   "hidden": true,
    "investors": [],
    "builders": [],
    "suppliers": [],
    "name_hints": [
     "Tri-State Data Center"
-   ]
+   ],
+   "merged_into": "aws-cincinnati-oh-2026"
   },
   {
    "id": "aws-or-unnamed",
@@ -40381,6 +40427,15 @@
      "published": "2026-12-07T22:40:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "7d213ced22edd93a"
+    },
+    {
+     "id": "22c3caa092eae7d3",
+     "title": "SpaceX seeks to double size of proposed Cochise County data center site",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMVFaTGZuZGw3ZzFYNHhBSENWTzJETFV0RFZRYW5URU9ETFVKeFVRQUN4SDYyVnhrc1FOdC1wamQtODB6WjFRTVZGSmxqTzV3blFMNlNwQ3RBcG43NzFDa1FSaGljR2o4UTV5X3ZfRnhEODBZTDFFNGVRclp5ZDNKVmRYUi1kOWQ3T1UwVXVZS0x6elMxZzdEQ18xaEU2Vm9B?oc=5",
+     "source": "Arizona Daily Star",
+     "published": "2026-12-07T22:49:50+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "7d213ced22edd93a"
     }
    ],
    "first_seen": "2026-11-03T01:08:00+00:00",
@@ -40419,7 +40474,7 @@
    ],
    "capacity_mw": 6000,
    "investment_usd_b": 50.0,
-   "last_news": "2026-12-07T22:40:00+00:00",
+   "last_news": "2026-12-07T22:49:50+00:00",
    "sources_count": 14,
    "confidence": "medium",
    "hidden": false
