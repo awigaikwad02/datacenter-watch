@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-08T17:00:39+00:00",
+ "updated": "2026-12-08T18:00:39+00:00",
  "count": 787,
  "visible": 641,
  "records": [
@@ -7036,17 +7036,17 @@
   },
   {
    "id": "aws-cincinnati-oh-2026",
-   "name": "Amazon Cincinnati data center",
+   "name": "Amazon Trenton data center",
    "company": "Amazon",
    "companies": [
     "Amazon"
    ],
-   "location": "Cincinnati, Ohio, US",
+   "location": "Trenton, Ohio, US",
    "state": "OH",
    "county": null,
-   "city": "Cincinnati, Ohio, US",
-   "lat": 39.1,
-   "lon": -84.51,
+   "city": "Trenton, Ohio, US",
+   "lat": 39.4809,
+   "lon": -84.4577,
    "precision": "city",
    "curated": false,
    "verified": false,
@@ -7449,6 +7449,12 @@
      "date": "2026-12-03T05:25:00+00:00",
      "type": "Approval",
      "headline_id": "b3248e33b6bd5df1"
+    },
+    {
+     "date": "2026-12-08",
+     "type": "Moved to Trenton",
+     "headline_id": "478159911dcf2635",
+     "from": "Cincinnati, Ohio, US"
     }
    ],
    "capacity_mw": null,
@@ -7456,7 +7462,15 @@
    "last_news": "2026-12-08T16:20:00+00:00",
    "sources_count": 21,
    "confidence": "high",
-   "hidden": false
+   "hidden": false,
+   "location_events": [
+    {
+     "date": "2026-12-08",
+     "type": "Moved to Trenton",
+     "headline_id": "478159911dcf2635",
+     "from": "Cincinnati, Ohio, US"
+    }
+   ]
   },
   {
    "id": "aws-fargo-nd-2025",
@@ -14442,6 +14456,15 @@
      "published": "2026-06-05T07:00:00+00:00",
      "stage_signal": "Under construction",
      "cluster_id": "8f9913f30131e894"
+    },
+    {
+     "id": "2d1522ba19cc36fb",
+     "title": "Edged US Secures $1.7B as Data Center Construction Advances in Iowa, Illinois and Georgia",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOM2pwLXd5NkNieGV6X1dXQ1NiSEVDTjBJbloyN3BkbHpsNHVGS3J5RTJHTkJsTjJfU3JpMWZMdWFIZGo1OV8zUkhZdVNEX3M0UlpzWGl1dmExS3praVQ3N0hRV2hyb1UtakxzbVdQOE10bTdjc3l0ZWMxUmVmVGJPa3ZLOHdyX2ZBbVJKRkI5TEhHSldEVTY3TUl3Z3gzOHlrdDhwQ1JmTHF6WlJlVnlOWElDRjNXdmFHenNpaXQ5Z3ZBdXc?oc=5",
+     "source": "Construction Review",
+     "published": "2026-12-08T17:31:52+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "2d1522ba19cc36fb"
     }
    ],
    "first_seen": "2025-02-27T08:00:00+00:00",
@@ -14460,9 +14483,9 @@
    ],
    "events": [],
    "capacity_mw": 96,
-   "investment_usd_b": null,
-   "last_news": "2026-06-05T07:00:00+00:00",
-   "sources_count": 3,
+   "investment_usd_b": 1.7,
+   "last_news": "2026-12-08T17:31:52+00:00",
+   "sources_count": 4,
    "confidence": "high",
    "hidden": false
   },
@@ -54942,6 +54965,15 @@
      "cluster_id": "a52e4489751e2d4c"
     },
     {
+     "id": "1c2497ab067a8e3f",
+     "title": "Nashville Zoo celebrates after zoning board denies application for nearby data center",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcW5aVUxDRzJtY3Z1MFhtM0xKWkxVNmx4SGcxd0JVTDRCVVZNaFU5cWp2em42Tnk1RDk2RnM2bUxjVEFXSkt5dFBEWlFtOUdGOHN1TlFFU1N0RUFKSHZyVEw4aUFuRWNnTXVaNTByS3NHby1GeWZXa2c1Sm4wMmVtaS1zT3YwUU5mVmlpenVkVFZOQdIBlwFBVV95cUxNWmxWeE51Vnd0elFyNDZnT2RWNTRScTRNbVdLTC05dUk3VEJPTjF2Tlh2TXU0SUYyX2tnUWF2c2doTkgydlBiN2kyc0drNWZScEpwZ3NpcmhDWm9wTy1Lb2F2dWNVeVNmbTBjZE1CSUowWGlaMmsyZlVJVkdVOGU1OVZ5VG9ZX09nbmNRM3YtX0lSR1g1Q3VF?oc=5",
+     "source": "The Hill",
+     "published": "2026-12-04T17:59:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "a52e4489751e2d4c"
+    },
+    {
      "id": "0a9a96d9b7362182",
      "title": "‘We won!’ Nashville Zoo celebrates zoning decision blocking proposed data center next door",
      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY0RMaDlzLTZiTnNhT0ZWUnNFd05nWU1fWTJJaWdCcENrRkZPT0dsbm5VelB2dkEwS2VkX1JkNDFMWUVfeElqWUlFQm0zYlZkb191anhCcUhvbVFJQzZKZWJWYjBUNjk2VEMwV2FfV1BmNC01Q1ZjMDdmWlVqbmQxZ2FUMU1ydWUycEJSVzBOWTA4eGFyaDk0S09SNkl6RWZ5Y3ZTT0dMeHFlaGNQTGQwdEozYlpCVVBLQTl5YQ?oc=5",
@@ -54953,12 +54985,17 @@
    ],
    "first_seen": "2026-05-18T07:00:00+00:00",
    "utilities": [],
-   "status": "Announced",
+   "status": "Cancelled / Blocked",
    "status_history": [
     {
      "date": "2026-05-18T07:00:00+00:00",
      "status": "Announced",
      "headline_id": "f35bf93bba30053e"
+    },
+    {
+     "date": "2026-12-04T17:59:00+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "1c2497ab067a8e3f"
     }
    ],
    "events": [
@@ -54966,12 +55003,17 @@
      "date": "2026-08-05T07:00:00+00:00",
      "type": "Approval",
      "headline_id": "c688fa86614d1566"
+    },
+    {
+     "date": "2026-12-04T17:59:00+00:00",
+     "type": "Cancelled",
+     "headline_id": "1c2497ab067a8e3f"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": 0.4,
    "last_news": "2026-12-04T19:56:00+00:00",
-   "sources_count": 12,
+   "sources_count": 13,
    "confidence": "medium",
    "hidden": false,
    "investors": [],
