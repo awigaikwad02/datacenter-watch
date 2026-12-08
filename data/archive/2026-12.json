@@ -39,8 +39,125 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 1697,
+ "count": 1706,
  "items": [
+  {
+   "id": "d8580b5a15676df0",
+   "title": "Data centers are topics for discussion on KUMA Coffee Break",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWNPNWlGeTYzd1Ftckc2V3FjU2RkSE5IaXllYnRVdkM5ZFNqb2NOck5RcldGcjlNUEhjNjlBNlJmTW5aRk9nbi1pVmREX05Jd1dWSHZZdmpzYlZ1V2hqOFRwSVhsNDdXQjFUOHZMY3RRY2RlZ01LTTIzUTdYTTNvb0FmeHNtdlB0dXdwV0tONXk2VWxM?oc=5",
+   "source": "Elkhorn Media Group",
+   "published": "2026-12-08T14:22:38+00:00",
+   "feed": "Google News: West",
+   "category": "General",
+   "tags": [],
+   "locations": [
+    {
+     "name": "Washington, US",
+     "lat": 47.4,
+     "lon": -120.5,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WA"
+   ],
+   "state": "WA",
+   "county": null,
+   "location_precision": "source",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "d8580b5a15676df0",
+   "cluster_title": "Data centers are topics for discussion on KUMA Coffee Break"
+  },
+  {
+   "id": "435f2183ea9aa619",
+   "title": "Regulators approve power plant for Denver developer's $2.1B data center campus",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQanBOcE1rT2RLWnRPTnFaNXdDVmNoUVhwdlBnT3lCa3ExMXFOS25uN19aWlVERWxSdmlicktDajFILW9GbEQyakE2UFpaWVRjblNBY3BxVlRJRVUtOHVORmdWazN6alBOTG1TbHNhbHJLNkVKVXk5Rm9fYk5tcjAybm51eVp4WEgzYUlrZ04tbU4xZFc1eVFFV0lIRjlCdWlEYWpaemRmYw?oc=5",
+   "source": "The Business Journals",
+   "published": "2026-12-08T14:15:00+00:00",
+   "feed": "Google News: Midwest",
+   "category": "Power / Utility",
+   "tags": [
+    "Power / Utility",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Denver, Colorado, US",
+     "lat": 39.74,
+     "lon": -104.99,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "Denver"
+    }
+   ],
+   "states": [
+    "CO"
+   ],
+   "state": "CO",
+   "county": null,
+   "location_precision": "city",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "investment_usd_b": 2.1,
+   "cluster_id": "435f2183ea9aa619",
+   "cluster_title": "Regulators approve power plant for Denver developer's $2.1B data center campus"
+  },
+  {
+   "id": "46a412e96305a46d",
+   "title": "Proposed Massillon data center raises concerns over proximity to Washington High School",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZWEwM0RsNjZDdmJuNlpaRjJXdjNiRk9fMHRSZ1gzXzhfRkNmbEl0UFpuNHFjZmgzdnF6QUtCcmZuazYzdGQ5VExFNHNNdl90TWlVeXJoZF9YaTliaGR4TEkzZG41anJVdG54aWs3UTNyMmRmbmNreHFkc296TTBPLXE2SDVud3h1RlN6YzZPQkJlT1VYd2V6SUMzUS1SUXBLVlZYelE4MGlIQVcxT0tHZjJtcEVsSjBQOEhwSXptMFc0akhTbGNtUlN1Ty00MWM?oc=5",
+   "source": "News 5 Cleveland WEWS",
+   "published": "2026-12-08T14:07:42+00:00",
+   "feed": "Google News: Data center announced",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Deals / Investment",
+    "Community"
+   ],
+   "locations": [
+    {
+     "name": "Massillon, Ohio, US",
+     "lat": 40.7967,
+     "lon": -81.5215,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    },
+    {
+     "name": "Washington, US",
+     "lat": 47.4,
+     "lon": -120.5,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "OH",
+    "WA"
+   ],
+   "state": "OH",
+   "county": null,
+   "location_precision": "city",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "46a412e96305a46d",
+   "cluster_title": "Proposed Massillon data center raises concerns over proximity to Washington High School"
+  },
   {
    "id": "648456a2f09b8366",
    "title": "Companies are eyeing Newton and Jasper County for data center development",
@@ -226,6 +343,37 @@
    "name_hint": "SpaceX Data Center",
    "cluster_id": "7e4ff6d7eae59fe0",
    "cluster_title": "SpaceX plans $50B data center campus in Cochise County"
+  },
+  {
+   "id": "daa92385da6112fb",
+   "title": "Facebook owner Meta abandons use of NDAs for AI data center building — tech giant joins Amazon, Microsoft as secretive projects face backlash from communities",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPeGw3VXQ4dHNaVXYtSWVjeW1mY0lmZXpwU1lvYjdGdk0ydTRHU3VtMUxCZGFia0xXRlZJSC12bHdFRWpzWXZkZGx0M19RVnFrTUgyenU3dDFTYnFGQWVsQ2FfV0NJWUFsd3UzbDQ0WnluTWt3YmJpSGJmcjlVR1NYazZVSW1wZXcxN2RsemR1LXhUbmpDNTZ5aFFmd3RPWFdsbjk3WWRhbWhLYl83eUMtSWRZV3RfazBPMGtneDBxQmhrbG5KVVZDWVh5U1VOOVlJdkxSUU5hZ0lCRGZhdENQeHZLQkk3MExpdzNEMUJTeXdoZ0lCOTRlU2VHUEhickZ4ckUwQmF4NWZLd3NwZk5aMTZfSjU1WFVLN0l6RXExSEpKd1BiblNMQU12SVByQjFYLWhUZmZn?oc=5",
+   "source": "Tom's Hardware",
+   "published": "2026-12-08T13:10:00+00:00",
+   "feed": "Google News: AI and hyperscale",
+   "category": "Cancelled / Blocked",
+   "tags": [
+    "Cancelled / Blocked",
+    "Community",
+    "AI Infrastructure",
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [
+    "Microsoft",
+    "Meta",
+    "Amazon"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "daa92385da6112fb",
+   "cluster_title": "Facebook owner Meta abandons use of NDAs for AI data center building — tech giant joins Amazon, Microsoft as secretive projects face backlash from communities"
   },
   {
    "id": "1933783725784a73",
@@ -535,6 +683,28 @@
    "suppliers": [],
    "cluster_id": "934c33f3af1b1098",
    "cluster_title": "‘It’s like a hellscape’: Residents sue xAI over data center"
+  },
+  {
+   "id": "4122c6249af51240",
+   "title": "The Data Center Industry Promises It’s Going to Do Better",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1OUUFueDI1MFhZTzdXUUVvWXVxd1g0X05kSVlRcmI0Q3l4NlpfSTdfd0VkNTVnQW4tRmptMnpybWprckFmaDNYUFVJNmtCb2hyY1ZDNFgtTEtMdXdLUm5RZjczN280ZU1RanRMTFZoTFBXWVVsVXhQZkk1QQ?oc=5",
+   "source": "WIRED",
+   "published": "2026-12-08T11:00:00+00:00",
+   "feed": "Google News: Data center construction",
+   "category": "General",
+   "tags": [],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "4122c6249af51240",
+   "cluster_title": "The Data Center Industry Promises It’s Going to Do Better"
   },
   {
    "id": "1b5fe6d603755c21",
@@ -3171,6 +3341,46 @@
    "cluster_title": "Raskin expanding investigation into Musk, QTS data center developer"
   },
   {
+   "id": "f9ef0c85d62a76ab",
+   "title": "Chesterfield’s new administrator addresses Google data center violations, future tax revenue",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQY004ZUNuYmNBdi1lOWhhNnUtVXY0cF9qTXZIeGpjeFZfaF9LTHpNRTBDWko0TW5DTWdjWEdjY2E3eGZHZTNHXzlpb3M4MWw2bW1jUW5UUGVmUXFEdy1Fb3dBYWdvSnBUcHVMdmhsbmRPeW1GMkc5S0FaaTJFNTZabGl2MzJLdkdFRk0zVjl1VUdHOHE2d01Xc2o4S1hlZnoyYk1hRXRSMGlPMFIyemtfbnBmUGFyQ0R3MEdHbUNQRmZVNUxuWVp6REY2dTBndmRQVEVhazFGdjF0cVRudkZpUA?oc=5",
+   "source": "WTVR.com",
+   "published": "2026-12-07T21:48:37+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "Economy / Jobs",
+   "tags": [
+    "Economy / Jobs",
+    "AI Infrastructure",
+    "Analysis / Opinion"
+   ],
+   "locations": [
+    {
+     "name": "Chesterfield, Virginia, US",
+     "lat": 37.3771,
+     "lon": -77.5058,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "Richmond"
+    }
+   ],
+   "states": [
+    "VA"
+   ],
+   "state": "VA",
+   "county": null,
+   "location_precision": "city",
+   "companies": [
+    "Google"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "f9ef0c85d62a76ab",
+   "cluster_title": "Chesterfield’s new administrator addresses Google data center violations, future tax revenue"
+  },
+  {
    "id": "d68c60f616fa1abf",
    "title": "$137 million in tax breaks approved for 4 Nevada data centers",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ0V4ZXhOcTluM0tyajVkODY2dkdUVTY0dVI5UGRsV1VwOGJqamdfTkVQcURSQVd3VnBaREZYYksyZ2sxNC1yWDNtZ2tOYmU5TmRiYUpSZ0l2OWdmNXZGa1FvVTRMNnVwR1B2eGlRUVh0eTJ3Wlc0RU1CcG5BSnhaMGhwSjNFVkUza0k1QjJnRENjRFpFQ3Q4aVlIVjNmNC1UY1pKeg?oc=5",
@@ -4538,6 +4748,32 @@
    "suppliers": [],
    "cluster_id": "11d4ec248866fc94",
    "cluster_title": "VEIR and the Superconducting Future of AI Data Center Power"
+  },
+  {
+   "id": "b3c3fbcca94b3c2a",
+   "title": "Loveland City Council to review potential data center utility safeguards",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWEdCTzh2X2dLS2xKYUZPeDRFaGdNMEJrWGtzTExfQnJ1RWNIUmNoUVZ0UzFRbUkxcmxYZ0FReUk2X3lHWWkxVmtkanFRN1RnRTZEMnRFUGQxckhocUZKMDh5QVdmVjhWNWRkeHlQc3NvYk91R0I1Q1FnYnVxQWY0Z3hSb3dDendiSWZUTUpUZ19pTnRfeVhVVUpzZw?oc=5",
+   "source": "Loveland Reporter-Herald",
+   "published": "2026-12-07T19:14:17+00:00",
+   "feed": "Google News: Data center power",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Power / Utility",
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "b3c3fbcca94b3c2a",
+   "cluster_title": "Loveland City Council to review potential data center utility safeguards"
   },
   {
    "id": "dacbd5b2bafcd4fa",
@@ -6267,6 +6503,35 @@
    "capacity_mw": 15,
    "cluster_id": "ffe6dd3bdd705af7",
    "cluster_title": "Cypherpunk acquires 15MW Tennessee data center for Zcash mining"
+  },
+  {
+   "id": "bfa0022c24dd76fe",
+   "title": "Shapiro admin secures agreements with data center developers Amazon, QTS",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWnM2WXJxS2NJYm13MVRQakxucmpUVGhPM1FITjJ1eEhPMDBTLUxKRnEwWVZ5TVVRazlydW9ESGxFZ2VCYzRJdzIxdlJIc0ZjTlJYV3VPNEctcUtqNmVHU3c2M1E0cVJSZTlseHF5QjNaYUdvaDZGYzNlYW4wM2MyUXFtdmV6VHlleVBELXhwVU9IZVJuM25INHdjUXlBY3E1b3REUmxRZEpfWlhMUGc3MW53?oc=5",
+   "source": "The River Reporter",
+   "published": "2026-12-07T14:33:29+00:00",
+   "feed": "Google News: Mid-Atlantic and Southeast",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "AI Infrastructure",
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [
+    "Amazon",
+    "QTS"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "bfa0022c24dd76fe",
+   "cluster_title": "Shapiro admin secures agreements with data center developers Amazon, QTS"
   },
   {
    "id": "b09bdd9b6700e2fc",
@@ -8717,6 +8982,42 @@
    "suppliers": [],
    "cluster_id": "6f6b671b878e1937",
    "cluster_title": "Five meetings, four days: Data centers power Lackawanna County agendas"
+  },
+  {
+   "id": "6d5a3c82ec42c012",
+   "title": "Army seeks data center, power plant proposals for North Carolina’s Fort Bragg",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORDZVcU1KNnZuUzZscnk3SjFzZl9leVlmNEp0Y1hrSzI5bzFZdGpsaklJc0dJbWtRWWJybFA2dWF2UWhiNk1tamRoeHptWDVhVTBjNF82YVFJcE9MRjBpMnZMX2dTczFaUlNtckRIR1N3V08zc2xJLWFXZC1Fal9YOVFHdkZWd21EZF93WFdJNllSZV9PeTVsMTJB?oc=5",
+   "source": "Jefferson City News Tribune",
+   "published": "2026-12-06T10:00:01+00:00",
+   "feed": "Google News: Mid-Atlantic and Southeast",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Power / Utility"
+   ],
+   "locations": [
+    {
+     "name": "North Carolina, US",
+     "lat": 35.6,
+     "lon": -79.4,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "NC"
+   ],
+   "state": "NC",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "ee26f51d231ab316",
+   "cluster_title": "Army seeks data center, power plant proposals for North Carolina’s Fort Bragg"
   },
   {
    "id": "52206f257ef82441",

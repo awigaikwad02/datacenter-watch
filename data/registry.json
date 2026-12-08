@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-08T14:00:47+00:00",
+ "updated": "2026-12-08T15:00:41+00:00",
  "count": 786,
  "visible": 641,
  "records": [
@@ -42774,6 +42774,15 @@
      "published": "2026-10-07T07:00:00+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "de687852558b9de7"
+    },
+    {
+     "id": "435f2183ea9aa619",
+     "title": "Regulators approve power plant for Denver developer's $2.1B data center campus",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQanBOcE1rT2RLWnRPTnFaNXdDVmNoUVhwdlBnT3lCa3ExMXFOS25uN19aWlVERWxSdmlicktDajFILW9GbEQyakE2UFpaWVRjblNBY3BxVlRJRVUtOHVORmdWazN6alBOTG1TbHNhbHJLNkVKVXk5Rm9fYk5tcjAybm51eVp4WEgzYUlrZ04tbU4xZFc1eVFFV0lIRjlCdWlEYWpaemRmYw?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-08T14:15:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "435f2183ea9aa619"
     }
    ],
    "first_seen": "2025-05-06T07:00:00+00:00",
@@ -42796,11 +42805,16 @@
      "date": "2026-05-18T07:00:00+00:00",
      "type": "Cancelled",
      "headline_id": "16224e79df1d81aa"
+    },
+    {
+     "date": "2026-12-08T14:15:00+00:00",
+     "type": "Approval",
+     "headline_id": "435f2183ea9aa619"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": 4.0,
-   "last_news": "2026-10-07T07:00:00+00:00",
+   "last_news": "2026-12-08T14:15:00+00:00",
    "sources_count": 13,
    "confidence": "medium",
    "hidden": false,
