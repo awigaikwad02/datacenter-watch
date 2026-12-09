@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-09T01:03:38+00:00",
+ "updated": "2026-12-09T02:03:38+00:00",
  "count": 788,
  "visible": 642,
  "records": [
@@ -16444,6 +16444,15 @@
      "published": "2026-11-24T05:04:52+00:00",
      "stage_signal": "Announced",
      "cluster_id": "44580eef55138088"
+    },
+    {
+     "id": "88815d058b74dc4b",
+     "title": "Google continues arguments for proposed Botetourt County data center",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc1pfLWFTa0EtMDR2Slc2emFCeWRfNEJQNnZBSFVRMnRLYWNyNXRiVDRFUktjWGdvdFNHc0lXODJ1RUZMaTBPVHpHbDBwWl9vZzRlM1RKdDEwUXk4c29HRzZCQmp6R1hWM1pLYkhtX0xUdzFaTHVxSVpUdzlHSGdEb0NfSmpBZDMzNEhMbDl5bTdGVGdoZmZ2eXVkc1c?oc=5",
+     "source": "WSLS",
+     "published": "2026-12-09T01:40:07+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "88815d058b74dc4b"
     }
    ],
    "first_seen": "2025-06-24T07:00:00+00:00",
@@ -16490,7 +16499,7 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-11-24T05:04:52+00:00",
+   "last_news": "2026-12-09T01:40:07+00:00",
    "sources_count": 9,
    "confidence": "high",
    "hidden": false,
@@ -30350,6 +30359,15 @@
      "published": "2026-04-29T07:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "95dc19dbad58b84d"
+    },
+    {
+     "id": "63690e223c4f2e75",
+     "title": "Michigan approves solar farm near Oracle data center despite local opposition",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzZJS0tkNmIyMkZibjl2OXBGNzkybmtIU2l0R2d1UmlSVXlxOWFvQUhWQjNEbFNmQlpRYjlONWJkYXlnU3c1enF1bGYxUDhIU2dlcGxzaHMxQk1lV2IyUVc1RFZkZ2JuWGgxN0ZvWHBpbkdTdDhJNkJGemtfS1pwaExZY1VpTGpFVDI3RV83Zw?oc=5",
+     "source": "Crain's Detroit Business",
+     "published": "2026-12-08T21:58:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "63690e223c4f2e75"
     }
    ],
    "first_seen": "2026-04-01T07:00:00+00:00",
@@ -30372,12 +30390,17 @@
      "date": "2026-04-29T07:00:00+00:00",
      "type": "Power deal",
      "headline_id": "95dc19dbad58b84d"
+    },
+    {
+     "date": "2026-12-08T21:58:00+00:00",
+     "type": "Approval",
+     "headline_id": "63690e223c4f2e75"
     }
    ],
    "capacity_mw": 1300,
    "investment_usd_b": 16.0,
-   "last_news": "2026-04-29T07:00:00+00:00",
-   "sources_count": 6,
+   "last_news": "2026-12-08T21:58:00+00:00",
+   "sources_count": 7,
    "confidence": "low",
    "hidden": false,
    "investors": [],
@@ -40511,6 +40534,15 @@
      "published": "2026-12-08T23:16:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "7e4ff6d7eae59fe0"
+    },
+    {
+     "id": "b26891ee81c8b21d",
+     "title": "Kris Mayes urges SpaceX to slow Cochise County data center plans",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT0YyZmdtY2hVN0xhdC1OVHcxU2hjZnNabjRlSzhXeG5tSVFSbkdKeElBaUFDOXFCNWVFU0JuRVI3eU1IdDF6dTZJTDE0c3l3QnVGX2hhNFZ5RHZrc05VN2FHQ2lOeFZEQS1UQnhBcUk1RG83aDFjNXQyM3pKQ2pCYWxNNzJTbTFZb0lSRTdtV3NOem8tQkxRdHZaZm0?oc=5",
+     "source": "KTAR News 92.3 FM",
+     "published": "2026-12-09T01:36:46+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "7e4ff6d7eae59fe0"
     }
    ],
    "first_seen": "2026-11-03T01:08:00+00:00",
@@ -40549,7 +40581,7 @@
    ],
    "capacity_mw": 6000,
    "investment_usd_b": 50.0,
-   "last_news": "2026-12-08T23:16:00+00:00",
+   "last_news": "2026-12-09T01:36:46+00:00",
    "sources_count": 14,
    "confidence": "medium",
    "hidden": false
