@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-09T07:05:20+00:00",
+ "updated": "2026-12-09T08:05:21+00:00",
  "count": 788,
  "visible": 642,
  "records": [
@@ -59224,7 +59224,7 @@
   },
   {
    "id": "site-san-diego-ca-2026",
-   "name": "San Diego data center (500 MW, proposed 2026)",
+   "name": "San Diego data center (500 MW, cancelled 2026)",
    "company": "",
    "companies": [],
    "location": "San Diego, California, US",
@@ -59264,6 +59264,15 @@
      "published": "2026-11-26T17:09:09+00:00",
      "stage_signal": "Announced",
      "cluster_id": "3fe2725324f7c553"
+    },
+    {
+     "id": "f52ae4ef52646261",
+     "title": "San Diego City Council extends data center moratorium",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWVZkN3hzMEtiekJsMlVTMVZWeGVwYi1OaUc4UEkxbGNMSE54YUZrMGV2bFNpUWVGQkRQWE53bnJORzE1VGlCVkRnaW81ZG5MXzJoUFVudlpxUlE0WXZIb2I0Z0FlRHg4Z2VtWm1nZEFOS0VUM2QzVmlFWXdkSjRrc0pKcS1zVWsyenZYbzhBQ0s2VTQ5THhFb1pmLTlhOTNKUmM40gGrAUFVX3lxTFAwWnFZdFFoWEszUmZlNHVZZF9URy1PS0VBMVkzcXhpNkFPajA0SmhNQkVzZDVpbnZ3bE9YNDRxanpyb04zQ1FxdUZWN3hHQ2puLXBDWmFINkhsVVhSMTRrdl85aTNLa095Z1pubk5RcUR3cUt6ZnJBTmYwU3plbjNKeWVEYnVkWEtzMkQzZVJVdmFBUkZGa0pyVlFvdk1Wc1M2b0c1QlRzc0JGWQ?oc=5",
+     "source": "NBC 7 San Diego",
+     "published": "2026-12-09T06:07:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "256d748fb0bd6050"
     }
    ],
    "first_seen": "2026-10-23T05:42:11+00:00",
@@ -59272,18 +59281,29 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "status": "Announced",
+   "status": "Cancelled / Blocked",
    "status_history": [
     {
      "date": "2026-10-23T05:42:11+00:00",
      "status": "Announced",
      "headline_id": "0c5c9c90315ec0ed"
+    },
+    {
+     "date": "2026-12-09T06:07:00+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "f52ae4ef52646261"
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-09T06:07:00+00:00",
+     "type": "Cancelled",
+     "headline_id": "f52ae4ef52646261"
+    }
+   ],
    "capacity_mw": 500,
    "investment_usd_b": null,
-   "last_news": "2026-11-26T17:09:09+00:00",
+   "last_news": "2026-12-09T06:07:00+00:00",
    "sources_count": 3,
    "confidence": "medium",
    "hidden": false
