@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-09T18:08:34+00:00",
- "count": 788,
- "visible": 642,
+ "updated": "2026-12-09T19:08:33+00:00",
+ "count": 790,
+ "visible": 644,
  "records": [
   {
    "id": "amazon-georgia",
@@ -27718,6 +27718,56 @@
    "last_news": "2026-11-13T12:46:42+00:00",
    "sources_count": 3,
    "confidence": "high",
+   "hidden": false
+  },
+  {
+   "id": "microsoft-sturtevant-wi-2026",
+   "name": "Microsoft Sturtevant data center",
+   "company": "Microsoft",
+   "companies": [
+    "Microsoft"
+   ],
+   "location": "Sturtevant, Wisconsin, US",
+   "state": "WI",
+   "county": null,
+   "city": "Sturtevant, Wisconsin, US",
+   "lat": 42.6981,
+   "lon": -87.8945,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "74d0f72b897d76c0",
+     "title": "Microsoft plans to renovate Sturtevant building into small data center",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbEdROGZBbUVjSlpsd2xzd1NONzg2THV3V2x2b2dhYjdvZWV3dzlJX0NocnNlYnJ5N09Vbl9nbi1ROXVLRXhVNU1oc1hmUUo3LXlGVEwyUnRxaWY4MmpBdU5QcU96azd4b2lucmVkc2lOV2dkckRpUUpjd1RvUERRdF9Hc3U3WndCV1ZwRy0zN0psSE84UUhWR0RraXFYY2RiZmxZMGlLNTRveDJKdTcwdFROQmY2SXFSWGlXZnJNaTRjWV9jYkkxQUpKWmhlUQ?oc=5",
+     "source": "Milwaukee Journal Sentinel",
+     "published": "2026-12-09T18:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "74d0f72b897d76c0"
+    }
+   ],
+   "first_seen": "2026-12-09T18:00:00+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-09T18:00:00+00:00",
+     "status": "Announced",
+     "headline_id": "74d0f72b897d76c0"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": "2026-12-09T18:00:00+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
    "hidden": false
   },
   {
@@ -62856,6 +62906,60 @@
    "confidence": "low",
    "hidden": true,
    "merged_into": "qts-fort-wayne-in-2026"
+  },
+  {
+   "id": "site-walker-county-al-2026",
+   "name": "Walker County data center ($6B, proposed 2026)",
+   "company": "",
+   "companies": [],
+   "location": "Walker County, Alabama, US",
+   "state": "AL",
+   "county": "Walker County, Alabama, US",
+   "city": null,
+   "lat": 33.802,
+   "lon": -87.296,
+   "precision": "county",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "d9da0a7213b6f117",
+     "title": "Walker County Approves $6 Billion Data Center At Heritage Industrial Park",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWZi13ZER4OVFVR0ZveUgwZjgydHN2ak85Q0ZKN01ackJ6bWJFbVB0TVVDV0wyWjREZ0NyalRoN3JwTVlFQVB3Y2pNOFljemFteDFoZzdVQlZVYl9LXzIxcnQzNXhZWUs0b2g0LWN0S1N3UQ?oc=5",
+     "source": "Tuscaloosa Thread",
+     "published": "2026-12-09T17:00:23+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "d9da0a7213b6f117"
+    }
+   ],
+   "first_seen": "2026-12-09T17:00:23+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-09T17:00:23+00:00",
+     "status": "Announced",
+     "headline_id": "d9da0a7213b6f117"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-09T17:00:23+00:00",
+     "type": "Approval",
+     "headline_id": "d9da0a7213b6f117"
+    }
+   ],
+   "capacity_mw": null,
+   "investment_usd_b": 6.0,
+   "last_news": "2026-12-09T17:00:23+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
+   "hidden": false
   },
   {
    "id": "site-walla-walla-wa-2024",
