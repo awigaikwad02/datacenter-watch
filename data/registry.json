@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-09T08:05:21+00:00",
+ "updated": "2026-12-09T09:05:20+00:00",
  "count": 788,
  "visible": 642,
  "records": [
@@ -59578,6 +59578,15 @@
      "published": "2026-11-22T20:24:17+00:00",
      "stage_signal": "Announced",
      "cluster_id": "10b08f3a0d1fdb64"
+    },
+    {
+     "id": "e582d40219ed7a99",
+     "title": "San Jose City Council approves new data center development standards",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeWZhN2N2TENPbWNtcW9KZUNubDFGRjN5bE0zRXg2UE1MWERlQTFFOG14QUxuTW5LRUNKV0IyWDB6WUwxVU1qc1p2TmFMY2tFd1VmUlhIVHJpQTRncmpaVFNtT3E3dk5PNFhETjM5cVVEVHBqSDJKOEl1aUR3a0dVVTF6b3lLRFNGSFg3Sk9nUQ?oc=5",
+     "source": "CBS News",
+     "published": "2026-12-09T02:43:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "f4ccc2f66943564a"
     }
    ],
    "first_seen": "2024-11-14T08:00:00+00:00",
@@ -59637,12 +59646,17 @@
      "date": "2026-11-19T23:59:19+00:00",
      "type": "Approval",
      "headline_id": "4ec4840fc4a4c651"
+    },
+    {
+     "date": "2026-12-09T02:43:00+00:00",
+     "type": "Approval",
+     "headline_id": "e582d40219ed7a99"
     }
    ],
    "capacity_mw": 200,
    "investment_usd_b": null,
-   "last_news": "2026-11-22T20:24:17+00:00",
-   "sources_count": 10,
+   "last_news": "2026-12-09T02:43:00+00:00",
+   "sources_count": 11,
    "confidence": "medium",
    "hidden": false,
    "investors": [],
