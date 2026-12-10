@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-10T11:15:49+00:00",
+ "updated": "2026-12-10T12:15:51+00:00",
  "count": 791,
  "visible": 645,
  "records": [
@@ -29225,6 +29225,15 @@
      "published": "2026-10-31T01:28:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "2a9afe2d84559026"
+    },
+    {
+     "id": "4650ad03ba45242e",
+     "title": "Nscale pauses West Virginia AI data center construction amid financing delays",
+     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZU5mQVlhMUNJci1yamt1Mk5NMU1nWEdha0QzckxtSFpRbVpwLXVDMzdVLUJiaFVhRXRIS0dqbzNoYUtzUkVTS292WmpDWi1OdEhRQzdJUzA1MDdhdUE1NUJta1JQTEQxd1RESGcweGJ0anR4d0dCNUVtdTB0UzRZOGhlTURWUjZVSUtreVZKVGJTbXZYdl9DMkpoWW9rYmtKMXE5Y2tJN0w1OEFDWldFSUROTzdNUl9hdmlJMTA2TEc4MVNVaDJidnhuSUlvUnFjTVN5eUVkTjNRTE5xeUZaQnl0N0hsc1JSMjZaYUY2eExDOEJrbDRFOFhvUdIBgAJBVV95cUxPWUh5eGVqYlUxeXUyR05JYW4tdnUwb0hOcEwzTk9TeHdBRi14UmpjUHY5X2NuNXItRF80alpJc2tsdERjV1E0b00xZUJ5eHFWNEZOUlhQdUN3VHhybWRvZUhrbWQ0RFIzNlVRb3ZKWENqa0ZXNkU3cEVmdVVRcWc3dGdkVkFMZHJ0VkM1ZEUxTlpGOXpkYW9FNmdRcW8xSFVEZzdPZGZUV21KR05BaTJrYUpQdTlQbENQamZ3WEpxMHB0YnVCNjVQSGp4c25BdWQxQzhGUWdQU01aSEM4WEhwZFhPZFFwU0swX3JJTEZJR1VUUGJXaFN3dklfeEpNTUpX?oc=5",
+     "source": "ET Datacenters",
+     "published": "2026-12-10T11:43:19+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "fb5023e3771f3d13"
     }
    ],
    "first_seen": "2026-10-31T01:28:00+00:00",
@@ -29234,20 +29243,33 @@
    "suppliers": [
     "Nvidia"
    ],
-   "name_hints": [],
-   "status": "Announced",
+   "name_hints": [
+    "West Virginia AI Data Center"
+   ],
+   "status": "Cancelled / Blocked",
    "status_history": [
     {
      "date": "2026-10-31T01:28:00+00:00",
      "status": "Announced",
      "headline_id": "2a9afe2d84559026"
+    },
+    {
+     "date": "2026-12-10T11:43:19+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "4650ad03ba45242e"
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-10T11:43:19+00:00",
+     "type": "Cancelled",
+     "headline_id": "4650ad03ba45242e"
+    }
+   ],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-10-31T01:28:00+00:00",
-   "sources_count": 1,
+   "last_news": "2026-12-10T11:43:19+00:00",
+   "sources_count": 2,
    "confidence": "low",
    "hidden": false
   },
