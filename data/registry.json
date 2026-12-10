@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-10T21:19:31+00:00",
+ "updated": "2026-12-10T22:19:32+00:00",
  "count": 792,
  "visible": 645,
  "records": [
@@ -59438,18 +59438,18 @@
   },
   {
    "id": "site-san-antonio-tx-2025",
-   "name": "Rowan Digital Texas data center",
+   "name": "Rowan Digital Temple data center",
    "company": "Rowan Digital",
    "companies": [
     "Rowan Digital"
    ],
-   "location": "Texas, US",
+   "location": "Temple, Texas, US",
    "state": "TX",
    "county": null,
-   "city": null,
-   "lat": 31.5,
-   "lon": -99.3,
-   "precision": "state",
+   "city": "Temple, Texas, US",
+   "lat": 31.1,
+   "lon": -97.34,
+   "precision": "city",
    "curated": false,
    "verified": false,
    "notes": "",
@@ -59498,6 +59498,15 @@
      "published": "2026-12-10T20:33:00+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "28c4ff69ef0b07ab"
+    },
+    {
+     "id": "fa8103b9f52a4437",
+     "title": "Rowan Digital Pauses Texas Data Center Project Amid Grid Audit",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2NXLUprSml4VU1hS2VjM19yLUVoSXN1SU9meUY4dlg0d0VYaU00RXRUUEhGcV80X1VxX1Nvd3NiUVVTMzdyLU02SmJ5VkVKdEozbEFhamRGRXpwd0pxeGRZSEkzblFrZFl5T05zSF94alBtTE9hSlUxZzlzM0N6X3E1RC1mTDVHeGJLNFBvcWJlTWoyN1lQd2wwajZQZWZpbVRXN01QODBINmhjbUFKZXNLcU5CUmJpeXR3X0dR?oc=5",
+     "source": "Bloomberg",
+     "published": "2026-12-10T20:42:30+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "28c4ff69ef0b07ab"
     }
    ],
    "first_seen": "2025-08-08T07:00:00+00:00",
@@ -59526,13 +59535,19 @@
      "type": "Moved to Texas",
      "headline_id": "895b90d7787f0f9a",
      "from": "San Antonio, Texas, US"
+    },
+    {
+     "date": "2026-12-10",
+     "type": "Moved to Temple",
+     "headline_id": "67f2e9af21842f6c",
+     "from": "Texas, US"
     }
    ],
    "capacity_mw": 300,
    "investment_usd_b": null,
-   "last_news": "2026-12-10T20:33:00+00:00",
+   "last_news": "2026-12-10T20:42:30+00:00",
    "sources_count": 5,
-   "confidence": "low",
+   "confidence": "high",
    "hidden": false,
    "investors": [],
    "builders": [],
@@ -59546,6 +59561,12 @@
      "type": "Moved to Texas",
      "headline_id": "895b90d7787f0f9a",
      "from": "San Antonio, Texas, US"
+    },
+    {
+     "date": "2026-12-10",
+     "type": "Moved to Temple",
+     "headline_id": "67f2e9af21842f6c",
+     "from": "Texas, US"
     }
    ]
   },
