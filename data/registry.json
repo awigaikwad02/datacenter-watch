@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-10T05:13:54+00:00",
+ "updated": "2026-12-10T06:13:55+00:00",
  "count": 791,
  "visible": 645,
  "records": [
@@ -52688,7 +52688,7 @@
   },
   {
    "id": "site-mason-county-wv-2026",
-   "name": "Mason County data center ($12B, proposed 2026)",
+   "name": "Mason County data center ($12B, cancelled 2026)",
    "company": "",
    "companies": [],
    "location": "Mason County, West Virginia, US",
@@ -52737,6 +52737,15 @@
      "published": "2026-09-03T07:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "53a0dbd5f1e4ff1a"
+    },
+    {
+     "id": "3d2f67d4e8ebef26",
+     "title": "Development of Mason County data center project paused to address financing",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaWVuRU5TckRYSGxjUnJyaWVJdHBJOWdaRHFiX3VFY0MxcEVnUVRXUHBEU0VUUzdta0tWQUx0RjBEN1lIRmhFNlJZQ1hiU2M4cklOcTZhNUxNZ0pXUldOS0NETXNER3hPQ056cU9rZWxWS1ByWUpkQzI5TDh6dEJiY0tHNVpMTTV1d2NDWTJJVzJEbWhlNGFFR1NLb2xNeDdteWRETUZNTmpZU0NaVWNwTU1JVQ?oc=5",
+     "source": "WCHS",
+     "published": "2026-12-09T23:47:19+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "3d2f67d4e8ebef26"
     }
    ],
    "first_seen": "2026-01-28T08:00:00+00:00",
@@ -52745,18 +52754,29 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "status": "Announced",
+   "status": "Cancelled / Blocked",
    "status_history": [
     {
      "date": "2026-01-28T08:00:00+00:00",
      "status": "Announced",
      "headline_id": "4796f4f3a246c5a1"
+    },
+    {
+     "date": "2026-12-09T23:47:19+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "3d2f67d4e8ebef26"
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-09T23:47:19+00:00",
+     "type": "Cancelled",
+     "headline_id": "3d2f67d4e8ebef26"
+    }
+   ],
    "capacity_mw": null,
    "investment_usd_b": 12.0,
-   "last_news": "2026-09-03T07:00:00+00:00",
+   "last_news": "2026-12-09T23:47:19+00:00",
    "sources_count": 4,
    "confidence": "medium",
    "hidden": false
