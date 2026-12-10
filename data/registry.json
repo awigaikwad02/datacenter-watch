@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-10T00:12:00+00:00",
- "count": 790,
- "visible": 644,
+ "updated": "2026-12-10T01:12:03+00:00",
+ "count": 791,
+ "visible": 645,
  "records": [
   {
    "id": "amazon-georgia",
@@ -6770,6 +6770,56 @@
    "builders": [],
    "suppliers": [],
    "name_hints": []
+  },
+  {
+   "id": "aws-butler-county-oh-2026",
+   "name": "Amazon Butler County data center",
+   "company": "Amazon",
+   "companies": [
+    "Amazon"
+   ],
+   "location": "Butler County, Ohio, US",
+   "state": "OH",
+   "county": "Butler County, Ohio, US",
+   "city": null,
+   "lat": 39.439,
+   "lon": -84.576,
+   "precision": "county",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "cdc5b25427bdaf44",
+     "title": "Amazon ends plan for potential data center in Butler County",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRmdMc2F6TWRzWUVtaHpkTEVTc3NpRkpHZzBkMElnckpoMGxHR20tcjNCZnZ6dzBDX0Z6MUVLNmlLQ21VZ3JncXVHNGVpbWg0S01nMU14RkVIczRIQ3BXNGVDcmtGMjhoUXduYkt0V0FiX1VSeDBHaFBMRU91b0E2UmhHb2g3cVBGZ1k4T3dBNzVzbHc?oc=5",
+     "source": "WLWT",
+     "published": "2026-12-10T00:22:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "cdc5b25427bdaf44"
+    }
+   ],
+   "first_seen": "2026-12-10T00:22:00+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-10T00:22:00+00:00",
+     "status": "Announced",
+     "headline_id": "cdc5b25427bdaf44"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": "2026-12-10T00:22:00+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
+   "hidden": false
   },
   {
    "id": "aws-ca-unnamed",
@@ -27780,6 +27830,15 @@
      "published": "2026-12-09T20:07:44+00:00",
      "stage_signal": "Announced",
      "cluster_id": "600aaa04f771d606"
+    },
+    {
+     "id": "7e84c4d4e0a37793",
+     "title": "Microsoft details plans for Sturtevant data center project - BizTimes - Milwaukee Business News",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRV9kRDFxMU85YXJldkNrVnd2dFlKV0dRSUU0ZnB4eEhJWXJZWGRSb2g2Um8wQU9ab21TR00tX19saFVEUXBXMkJQajZIOGxhQW80YTRPTFVPSEFQUDBmOFRvVEIwd1JyQkc3QlQ3WjhjVG8zM0RkblZjaXhNSVZ5UEpFOVdnQWc?oc=5",
+     "source": "BizTimes - Milwaukee Business News",
+     "published": "2026-12-09T23:50:34+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "600aaa04f771d606"
     }
    ],
    "first_seen": "2026-12-09T18:00:00+00:00",
@@ -27799,8 +27858,8 @@
    "events": [],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-12-09T20:07:44+00:00",
-   "sources_count": 2,
+   "last_news": "2026-12-09T23:50:34+00:00",
+   "sources_count": 3,
    "confidence": "high",
    "hidden": false
   },
