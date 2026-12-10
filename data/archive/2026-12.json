@@ -39,8 +39,38 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 2154,
+ "count": 2160,
  "items": [
+  {
+   "id": "7849c9223c8c7809",
+   "title": "How much does it take to build a data center for Meta? One developer is issuing $1.49 billion in debt",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPbXN5VUlKQmoxbjktRGNpczVXMGhaWk0xclpISVcyTXp5WC1yS3hfdldzYV9YYWFtaF9CS0V1Z0ZURnpSUThpRTEtY3lidlpGVzlWWDFELUVydGlVTFh4ZXI1M1htQUpzN25jemVWcV9LTDZZWGhHUy1nS2NnZGZ1T2ln?oc=5",
+   "source": "Fortune",
+   "published": "2026-12-10T08:00:00+00:00",
+   "feed": "Google News: South and Texas",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Deals / Investment",
+    "AI Infrastructure",
+    "Analysis / Opinion"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [
+    "Meta"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "investment_usd_b": 1.49,
+   "cluster_id": "7849c9223c8c7809",
+   "cluster_title": "How much does it take to build a data center for Meta? One developer is issuing $1.49 billion in debt"
+  },
   {
    "id": "178a868ef904af8e",
    "title": "SpaceX Clears Key Hurdle Toward $50 Billion Arizona Data Center",
@@ -212,6 +242,73 @@
    "suppliers": [],
    "cluster_id": "1404a8368f2f755c",
    "cluster_title": "Nscale funding squeeze halts work on giant US data center"
+  },
+  {
+   "id": "2ca72a2243337764",
+   "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Amid Financing Holdup",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5",
+   "source": "WSJ",
+   "published": "2026-12-10T06:20:00+00:00",
+   "feed": "Google News: Data center",
+   "category": "Cancelled / Blocked",
+   "tags": [
+    "Cancelled / Blocked",
+    "Deals / Investment",
+    "AI Infrastructure",
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [
+    "Anthropic",
+    "Nscale"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "2ca72a2243337764",
+   "cluster_title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Amid Financing Holdup"
+  },
+  {
+   "id": "467a9a9e2ff6668e",
+   "title": "Leavenworth County planning commission recommends denying rezoning for proposed data center",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMnJXQ0l6WDFRYzhuWk1HMjY0VnVKLTRwUW1FbUZCMS1WYTl2Mmd1bjN0dzJSRjF2RmVCRG05cjFFMmt6Y0tibmNKUEJXTlB6cnJDZWp1aUtnc2liXzNMN0Y0U2RyTTF0U0JWblc4R2RRLTBVYjRhRk1WbkVOTjF3YkU4a0FZRFBtYUs4bHF2aHJqbU5NeVNzNGQzSjRVV1hEeXNzSmhKMmU0NUJPeHVvZVV6bnlBVE1BMU8yU0JNWkowNTVxdkd0OVF5Znl6TVczYTR0VnJYSEFyeEdob2NZNEp6NA?oc=5",
+   "source": "KSHB 41 Kansas City",
+   "published": "2026-12-10T06:00:51+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Leavenworth County, Kansas, US",
+     "lat": 39.2,
+     "lon": -95.037,
+     "level": 3,
+     "precision": "county",
+     "country": "US",
+     "metro": "Kansas City"
+    }
+   ],
+   "states": [
+    "KS"
+   ],
+   "state": "KS",
+   "county": "Leavenworth County, Kansas, US",
+   "location_precision": "county",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "467a9a9e2ff6668e",
+   "cluster_title": "Leavenworth County planning commission recommends denying rezoning for proposed data center"
   },
   {
    "id": "179382d2c8d13616",
@@ -675,6 +772,43 @@
    "suppliers": [],
    "cluster_id": "85f921488db38bb5",
    "cluster_title": "Proposed data center substation faces vote months after Prince William County leaders denied it"
+  },
+  {
+   "id": "22ba22f0e70dd5d3",
+   "title": "Prince William Co. data center substation gets Planning Commission approval during second vote",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQkdRUElvTzVZZndaV0h2aUJ3VlJOVHoxR21jY29XOENITXpjSFNqZzlzZWhyQ2h4cG5UWmpNZC1jMGJZY3YzUENkX2ZWTHdoRVRROHhWci0tVEtQOU1HTk9RMWpSeUNJUjJaYnBmbzR5alp6WkR4WDNkcThhMnR1LWE3bzBacmZ5V2R0eTJwakktYk1zbmVxTFZFcVlzYjI0WWxkYkZyTVNvRFVzUDV2ejZ2QVgwQdIBuwFBVV95cUxOQnk4MUc1eW9hbW01MmlfSnRibUtwOUlIT1lYZFNBc1lYTFQ1bEd1UkkwWW9IVnRweFFScDVla211OTBPbEw2VWNnbjh2dmdNRVJLcDVzdlVuVWg3WS1wTWJ6N0UxQllLVEFJQ01OYUZ6bGJKTXg5eXU1LXpleDZrc0NuWVZOQVMxVGx4NzJ3Vmpza29NeXQ0RVM2LU1nblFRSGk1RTJvRExfeHZ3STNHWXNTQnRzbG56Mjdz?oc=5",
+   "source": "FOX 5 DC",
+   "published": "2026-12-10T03:18:48+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "Power / Utility",
+   "tags": [
+    "Power / Utility",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Prince William County, Virginia, US",
+     "lat": 38.7,
+     "lon": -77.48,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "VA"
+   ],
+   "state": "VA",
+   "county": "Prince William County, Virginia, US",
+   "location_precision": "county",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "name_hint": "Prince William Co. Data Center",
+   "cluster_id": "22ba22f0e70dd5d3",
+   "cluster_title": "Prince William Co. data center substation gets Planning Commission approval during second vote"
   },
   {
    "id": "e7bff507e636ab43",
@@ -2381,6 +2515,30 @@
    "suppliers": [],
    "cluster_id": "abfce19be8808ed0",
    "cluster_title": "Fayetteville Reverses Course, Enacts 180-Day Data Center Moratorium"
+  },
+  {
+   "id": "4e153db743d5dc4f",
+   "title": "Data Center Construction Drives Business Decisions",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQR0MzM1JUaklBNERmZDA4UlBmMnB3Z0pubHFLSmtQMWFYaEg4aGYtT1ppWDd0b3JwUnpNeEJkZDhZbHdTNzlNMHBrRDNEMlc2aXhBRjhCWmpVclZlenZZRWw0cVpqYUVRRTJnVEpqSkNYVk1CVVBDZTRqQ3F6YS1wS1h3?oc=5",
+   "source": "WGTD",
+   "published": "2026-12-09T21:59:27+00:00",
+   "feed": "Google News: Data center construction",
+   "category": "Construction",
+   "tags": [
+    "Construction"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "4e153db743d5dc4f",
+   "cluster_title": "Data Center Construction Drives Business Decisions"
   },
   {
    "id": "17102c82a00dc40b",
@@ -14542,6 +14700,41 @@
    "suppliers": [],
    "cluster_id": "8eb2ed01d984bac6",
    "cluster_title": "Data Center Dividends Would Give Neighbors Tangible Benefits from Data Center Activity"
+  },
+  {
+   "id": "94a622d0418e3743",
+   "title": "TIMELINE: Natrona County's proposed data center",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSGcwaXl5dTd5Qm9QYjRudUZIYkE3dlRkazlUZjkyUlB0OWw0V3F4SEQ4RXBTdXpNSUxfTHZjVXZmeFZBeDJJMXhhbW9Eb3dIVWxuSzZYb3hzUTJ5bVlxVTE4MFBXaEJQZTh5bGJaT3MzX1Q5RGpSdUdpWW5ubjhDVWE4SUttSDVzUThLcW9iLTFyWGs?oc=5",
+   "source": "Casper Star-Tribune",
+   "published": "2026-12-08T08:00:00+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement"
+   ],
+   "locations": [
+    {
+     "name": "Natrona County, Wyoming, US",
+     "lat": 42.961,
+     "lon": -106.798,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WY"
+   ],
+   "state": "WY",
+   "county": "Natrona County, Wyoming, US",
+   "location_precision": "county",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "94a622d0418e3743",
+   "cluster_title": "TIMELINE: Natrona County's proposed data center"
   },
   {
    "id": "4cfe0702204c9c32",
