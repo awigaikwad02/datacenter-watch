@@ -8,7 +8,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "count": 786,
+ "count": 784,
  "items": [
   {
    "id": "9de8465ff56d1231",
@@ -100,6 +100,19 @@
    "suppliers": [],
    "precision": "county",
    "reason": "no operator, code name or figure"
+  },
+  {
+   "id": "1c59057714ce7925",
+   "title": "Hollis voters overwhelmingly approve 6-month data center moratorium",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc1dLTjV1eEx5Rk1pYjdPSEdZUGx6ZnNXbVFXRW5FNnhrYkFFcUZxaGNZdXh4cHluWmpWaFlYS0szd2hsMG91QzBTYy1xVTJQVEt0eDI1bWVjd1ZMNXpRc21nU2Y5TElJWjNhSHhiTWFvcktjSUNROExxdER3dEs3aUxvTUxOZUtZa3hwc3JOVExkVDZybS1FN2FYUQ?oc=5",
+   "source": "WGME",
+   "published": "2026-12-09T22:43:32+00:00",
+   "state": "ME",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "source",
+   "reason": "no operator, and only a state"
   },
   {
    "id": "4d8c2da9557a02f6",
@@ -255,19 +268,6 @@
    "builders": [],
    "suppliers": [],
    "precision": "state",
-   "reason": "no operator, and only a state"
-  },
-  {
-   "id": "1c59057714ce7925",
-   "title": "Hollis voters overwhelmingly approve 6-month data center moratorium",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc1dLTjV1eEx5Rk1pYjdPSEdZUGx6ZnNXbVFXRW5FNnhrYkFFcUZxaGNZdXh4cHluWmpWaFlYS0szd2hsMG91QzBTYy1xVTJQVEt0eDI1bWVjd1ZMNXpRc21nU2Y5TElJWjNhSHhiTWFvcktjSUNROExxdER3dEs3aUxvTUxOZUtZa3hwc3JOVExkVDZybS1FN2FYUQ?oc=5",
-   "source": "WGME",
-   "published": "2026-12-09T12:31:28+00:00",
-   "state": "ME",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "source",
    "reason": "no operator, and only a state"
   },
   {
@@ -691,7 +691,7 @@
   {
    "id": "f3c61dd65ca72dba",
    "title": "Hundreds attend Chazy meeting on proposed 40-megawatt data center",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWWRpM1RmbzNWWV8xcTlmbmd1Z25DNC04ejBSWHJYSzREOG51SVYtcWtlTXYxZkRXcENoSkRGWWZHS1RMMVVxb0RDanBEREh5a2J5dHFGZlIzNzFwNC1sWEhSUUFlR1kxUXppckloVzdvbmhSZVE0QThONTg0dmhyUNIBlAFBVV95cUxNU2VDRWlBMnVjS1g0SldDQnNZaTJFTVNpYUZ0SU5YQm1MNTVtZklMX3ZTR29FLWMyRGQ4NWRiQVk5cm9iblZKUzRBd3kwWVZTbDVZS3JoMHVHMzFKUV9VVVRSV1EwcWtzMmtQVVBkQldMNlVtb3ZpbW9zaVo5YXNqMGp0ZHJLQTZyTlhMUXVqRmFuM0ZI?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWlpSbXBTVWxwNGVMQ1NQMFRnRTlrZzVucVd2Um9faGxyMXJXNUtEVklzVHh0cGY1V0t2S0JraHNVLW1QTk5OZWt6OFJOSV9tQ2toeFlBVFlrNEx5MUV1Y01EYm1Dckx1UENuWnJsWGxGRFR3SnBsM0Vjek94LWE5SG5NcldRTmxKTldvMm5pc3d1VzNSWkFDcnJpONIBrwFBVV95cUxOemlDTV9wWlJoU2pfUVJGX2dUOUNxRFZQc3B5RnY3ejktZUJ0WXBBTTRVVXZtdGFYc01GQXZDNURwUVg3MVR3dkFrZVR5WGpQSnlnXzJrRTlHaG5zelNmYndnWjhVZ1NGeG5GdzlUc3hmWWtodHp4SHZtZXJTaWJxcEhEejJmeEtQLV94MzhYMEpYbFdGU1JWQkFYaVdSTngwV2dUZE9hRk11Y3Noa0xB?oc=5",
    "source": "WCAX",
    "published": "2026-12-07T23:29:00+00:00",
    "state": "VT",
@@ -10217,32 +10217,6 @@
    "suppliers": [],
    "precision": "county",
    "reason": "no operator, code name or figure"
-  },
-  {
-   "id": "7e952ddb0a65984a",
-   "title": "Romulus approves 180-day moratorium on data centers",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM2Fwd0RyWkl5M2lyYkZWanhzWS0zU21NQXFQX0QyODUycGlDNjlkNHIzT184MzBPZk9FUWx4S1h5UUlsMEdBd1RCeUk3dFJwU2NaaXhXMWFRbEdHVllUcHBOazdaV2tBNVVWT2U0NHlSb1VWV0JkNkI5cWw0aHgyZ0tqU3hQUU0yNkFNSHpKQUZxemc3dUUxaHdpZUlfMkJDN0FmT3B4YXg?oc=5",
-   "source": "ClickOnDetroit | WDIV Local 4",
-   "published": "2026-11-10T03:50:32+00:00",
-   "state": "MI",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "city",
-   "reason": "no operator, code name or figure"
-  },
-  {
-   "id": "9c24f9807d4a353f",
-   "title": "Warrick County commissioners table proposed data center ordinance",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVG1Mek5ZZFZvRWxGdGI3Y1RXRm1RT25MdmNBVmIwbExCNWxWTjE2aXp0SnRaWTYzem9JWE5IcVlLZHdSSVlQWE5vTnRhWlVHYl9WYXdoUnktNmJQOV9Vbmd0OGkwTm93SVA3XzB3bjR4djFQUHBlTGVobUVMTU45SjJrLVhRNDM2dUUzWl9XcnluZzNpUlhRWks2V1VyU0JMbkHSAbYBQVVfeXFMT1p5eXpMa0UwSWlJT0dZZkd2NUN3ZzBhaEFBS01VRmtaRU4yQkFkd0lQaHZaanBZZDBvUEZzN0Z5QlBWTW5PYTRkSldETTJIMlhVMHdHVklfNjNYOFo1Z0otaEVrS0RjaDNVZUpNT3R2dk5kaG1XX0NZZU9kMl9MVXFNMGlzdFFYekNBQUVMbE1IN19sNTBYMGh2ckNxZGc1dGpmLW9pM3JpUEgwSEFCOE4zWGNhbEE?oc=5",
-   "source": "WFIE | 14 News",
-   "published": "2026-11-10T03:22:00+00:00",
-   "state": "IN",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "county",
-   "reason": "a public body or residents weighing a restriction"
   }
  ]
 }
