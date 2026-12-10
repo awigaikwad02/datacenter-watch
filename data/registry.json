@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-10T20:19:31+00:00",
+ "updated": "2026-12-10T21:19:31+00:00",
  "count": 792,
  "visible": 645,
  "records": [
@@ -59480,6 +59480,24 @@
      "published": "2026-12-10T18:22:33+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "28c4ff69ef0b07ab"
+    },
+    {
+     "id": "ef8ee801dad3727c",
+     "title": "Rowan pauses Texas data center amid state grid audit, Bloomberg reports",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nZUJsNTM2NHdRS0stS2tqcWdWSHFYM3NDNzhSekZxRTlMNlF6b0pEM21FQ3BNc2E5ZkpzU1k0TVA1Y0JDeHdWVGcxOHNadkk5NXFjREJ3LWdHUkItbHotdXB5YnpnbHdJM0lOTTN6ZFVpMVdRVmlILQ?oc=5",
+     "source": "Crypto Briefing",
+     "published": "2026-12-10T20:08:43+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "28c4ff69ef0b07ab"
+    },
+    {
+     "id": "67f2e9af21842f6c",
+     "title": "Rowan Digital Pauses 300 MW Project Stampede Data Center in Temple, Texas",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNV9TY1pwYmxqU1dIMFNjaGh2elVxbVNDVTljSXlFc2Q4cXhIYWZ2cDNiSWdYbjhpdFI3NS1FaXp1YkRKUnhiUW1CMnZ6cUYwWTI2TWhYTjZjMW1Qa2JxYkNubTd0UndFMjhWYW5oSmI4aTlQMFZuTU1YUVpwWGVPTWw2aU1hZlR1YVhQeFBmWFNIa240Qk9DRkJKZFc?oc=5",
+     "source": "Wisevoter",
+     "published": "2026-12-10T20:33:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "28c4ff69ef0b07ab"
     }
    ],
    "first_seen": "2025-08-08T07:00:00+00:00",
@@ -59512,14 +59530,16 @@
    ],
    "capacity_mw": 300,
    "investment_usd_b": null,
-   "last_news": "2026-12-10T18:22:33+00:00",
-   "sources_count": 3,
+   "last_news": "2026-12-10T20:33:00+00:00",
+   "sources_count": 5,
    "confidence": "low",
    "hidden": false,
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "name_hints": [],
+   "name_hints": [
+    "Project Stampede"
+   ],
    "location_events": [
     {
      "date": "2026-11-01",
@@ -63343,6 +63363,15 @@
      "published": "2026-12-10T01:01:22+00:00",
      "stage_signal": "Announced",
      "cluster_id": "cadec52b8fa92b4d"
+    },
+    {
+     "id": "f8330e48c4d9e3ce",
+     "title": "Proposed data center in Walker County",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93cFZBSEg0TkpaZ09URjB5NFhBMkd6SDNjVm9IZVBmSWFrWTZyMVdONkE0c1N3cWpZTnVfb0FoSXZRWEdKb3B0S1Y1NWlGSXFTZ3VFMDVqd0ZFTXNLX011Z2JMRC1mb1FKS2ZObWFYZjBKeENTZEUwTmF5RmhDZw?oc=5",
+     "source": "WBRC",
+     "published": "2026-12-10T02:06:45+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "cadec52b8fa92b4d"
     }
    ],
    "first_seen": "2026-12-09T17:00:23+00:00",
@@ -63368,7 +63397,7 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": 6.0,
-   "last_news": "2026-12-10T01:01:22+00:00",
+   "last_news": "2026-12-10T02:06:45+00:00",
    "sources_count": 2,
    "confidence": "medium",
    "hidden": false
