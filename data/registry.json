@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-10T15:17:35+00:00",
- "count": 791,
- "visible": 644,
+ "updated": "2026-12-10T16:17:35+00:00",
+ "count": 792,
+ "visible": 645,
  "records": [
   {
    "id": "amazon-georgia",
@@ -11887,6 +11887,56 @@
    "last_news": "2025-07-02T07:00:00+00:00",
    "sources_count": 1,
    "confidence": "low",
+   "hidden": false
+  },
+  {
+   "id": "coreweave-indiantown-fl-2026",
+   "name": "CoreWeave Indiantown data center",
+   "company": "CoreWeave",
+   "companies": [
+    "CoreWeave"
+   ],
+   "location": "Indiantown, Florida, US",
+   "state": "FL",
+   "county": null,
+   "city": "Indiantown, Florida, US",
+   "lat": 27.0273,
+   "lon": -80.4856,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "0c40da4e8c8163a6",
+     "title": "CoreWeave Plans 192.5MW AI Data Center Campus in Indiantown, Florida",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ2t5RF9HSnV6blRfSlNrVEFvOTdLdHNRa1EwZ0JHVVd0MXJycS1ZdlpxdHN4Vi1hQ2E1SnZCU3RxRlNzWFdDR2g0NnA2SFU4QlR6R2QzcEFybEIwM3FvMnJ0TUtJQ3A5R0x4dGR2RnFNV29oeVpoRlRCYXlqeG9oT213YS1xSEtTZGhsWDJEd2dCVnc?oc=5",
+     "source": "TheEnergyMag",
+     "published": "2026-12-10T14:23:36+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "0c40da4e8c8163a6"
+    }
+   ],
+   "first_seen": "2026-12-10T14:23:36+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-10T14:23:36+00:00",
+     "status": "Announced",
+     "headline_id": "0c40da4e8c8163a6"
+    }
+   ],
+   "events": [],
+   "capacity_mw": 192,
+   "investment_usd_b": null,
+   "last_news": "2026-12-10T14:23:36+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
    "hidden": false
   },
   {
@@ -40873,6 +40923,15 @@
      "published": "2026-12-10T06:55:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "0fbea57bf2a856f1"
+    },
+    {
+     "id": "64a905b4e55ba88a",
+     "title": "Cochise County approves $50B SpaceX data center in southeastern Arizona",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONVhETEM3d1lVaENyUjVybXdfWTYzcU1hUnlKTHNIcjdVRF85VlBhSnMwenBLN1ZQeVNvZkFUSThkbzBlclR3ZFVWRzg5LVRIeWdWcmJJYThWcnJtVjdTb0ZLQ0NCb1NmeWlJWVlidXhMVy1MeVYwTzNIM2lTYWdxMDVxRmFVNlFfajFfYmNxWmU0UVRoSUpKeXJZRE9EdExiMHZ5ZTVDM1FXaVpmUUFoTmpRS3JtSHdzY1BHS0wzRlZXa2xNZzFIZWhXVlBFZ09BUzFFbVdvSTluQm1kanhPLUE2SUZfRkV0?oc=5",
+     "source": "12News",
+     "published": "2026-12-10T12:19:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "7e4ff6d7eae59fe0"
     },
     {
      "id": "f224fb6e456d8de6",
