@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-10T19:17:34+00:00",
+ "updated": "2026-12-10T20:17:36+00:00",
  "count": 792,
  "visible": 645,
  "records": [
@@ -59462,19 +59462,47 @@
      "published": "2025-08-08T07:00:00+00:00",
      "stage_signal": "Under construction",
      "cluster_id": "895b90d7787f0f9a"
+    },
+    {
+     "id": "28c4ff69ef0b07ab",
+     "title": "Rowan Digital pauses Texas data center project amid power audit",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbDBjZUpITG5vQzFBQmpLRWthNEoyekZZRjIzZFpNcmZzMHRFRWwxQWpUYVJVNjZ5UjFibVZ3djk1aVJiVURGLVNTTDhiR0JFQUJDbHhyb2JMM3lFUmFiWlBERHRjWmVKZldpa19iYTVLZ2dDOHdvOUNQM01NWXdHdDJpM2U3dXhVdHYwYTdSdHBOZDdPSGVacE55ZnBQcEVJNjRhQnVPcEhnd3Itd3pBMFJQaENGRk1oX1pQX3Nfaw?oc=5",
+     "source": "StreetInsider",
+     "published": "2026-12-10T17:56:22+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "28c4ff69ef0b07ab"
+    },
+    {
+     "id": "8fb18dc52bdbad57",
+     "title": "Rowan Pauses Texas Data Center Project Amid Grid Audit",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2NXLUprSml4VU1hS2VjM19yLUVoSXN1SU9meUY4dlg0d0VYaU00RXRUUEhGcV80X1VxX1Nvd3NiUVVTMzdyLU02SmJ5VkVKdEozbEFhamRGRXpwd0pxeGRZSEkzblFrZFl5T05zSF94alBtTE9hSlUxZzlzM0N6X3E1RC1mTDVHeGJLNFBvcWJlTWoyN1lQd2wwajZQZWZpbVRXN01QODBINmhjbUFKZXNLcU5CUmJpeXR3X0dR?oc=5",
+     "source": "Bloomberg",
+     "published": "2026-12-10T18:22:33+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "28c4ff69ef0b07ab"
     }
    ],
    "first_seen": "2025-08-08T07:00:00+00:00",
    "utilities": [],
-   "status": "Under construction",
+   "status": "Cancelled / Blocked",
    "status_history": [
     {
      "date": "2025-08-08T07:00:00+00:00",
      "status": "Under construction",
      "headline_id": "895b90d7787f0f9a"
+    },
+    {
+     "date": "2026-12-10T17:56:22+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "28c4ff69ef0b07ab"
     }
    ],
    "events": [
+    {
+     "date": "2026-12-10T17:56:22+00:00",
+     "type": "Cancelled",
+     "headline_id": "28c4ff69ef0b07ab"
+    },
     {
      "date": "2026-11-01",
      "type": "Moved to Texas",
@@ -59484,8 +59512,8 @@
    ],
    "capacity_mw": 300,
    "investment_usd_b": null,
-   "last_news": "2025-08-08T07:00:00+00:00",
-   "sources_count": 1,
+   "last_news": "2026-12-10T18:22:33+00:00",
+   "sources_count": 3,
    "confidence": "low",
    "hidden": false,
    "investors": [],
