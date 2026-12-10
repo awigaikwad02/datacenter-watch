@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-10T12:15:51+00:00",
+ "updated": "2026-12-10T13:15:48+00:00",
  "count": 791,
- "visible": 645,
+ "visible": 644,
  "records": [
   {
    "id": "amazon-georgia",
@@ -40380,9 +40380,11 @@
   },
   {
    "id": "site-cochise-county-az-2026",
-   "name": "Cochise Co. Data Center (Cochise County)",
-   "company": "",
-   "companies": [],
+   "name": "xAI Cochise County data center",
+   "company": "xAI",
+   "companies": [
+    "xAI"
+   ],
    "location": "Cochise County, Arizona, US",
    "state": "AZ",
    "county": "Cochise County, Arizona, US",
@@ -40611,6 +40613,15 @@
      "cluster_id": "7e4ff6d7eae59fe0"
     },
     {
+     "id": "aa081da0edbeb936",
+     "title": "Planned mega data center in Cochise County revealed as SpaceX's Colossus 3",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaV9IbHRydmhQMEZmcVFQWXU4OFEteWVuT2pUV01WVUw3dE04ckVSblRvem1lbFhRZ01WYVZOWFNpYzVBUHNFNjBiV3JMbUFlcWZOemFuVEwteUNmMXRTVzlCMjFWZkxIejJPcHM3d2tLaE9Ba09hdHZaZU9FbS1URU51aWV0cXVhbjhxcVRBTVYzTXRTMWs4ZFJTUFlkVXdtSEd5aHNRNW8wWUJMUmN1VEk2WG8?oc=5",
+     "source": "KJZZ",
+     "published": "2026-11-27T20:56:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "aa081da0edbeb936"
+    },
+    {
      "id": "f4eeca21e061f154",
      "title": "Cochise County supervisors send letter to AG over SpaceX data center proposal",
      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQdFlGRGRTdzA5Y0pyVlpyY2d0YWlFejJ5Ymp3RzFiaGxwd0I4NTFqeVMxNlM5QjVVcUtnQkw5Q1RDNU1Tc2x2WTBSTXYybFlBNGNhd1dEWVZtSEVNRDlIY0RsN3VqY2luZlFiTm5ZSk5LeTlxTWVzZTI0SXZIZ2kwaFE1NHVKSENvc2pHbTc1eFFLc3NzUkJXS0Ixb0VabWJlYU1OS2g0cHpQRXM4TzZGSGpHUVE5cTR0aE0wYThnbFZ5cGdqOFhhaG5tbkhYVDYzekhtaUdMUm9sNG5MVmh5RlRjVQ?oc=5",
@@ -40834,6 +40845,24 @@
      "published": "2026-12-10T06:55:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "0fbea57bf2a856f1"
+    },
+    {
+     "id": "f224fb6e456d8de6",
+     "title": "SpaceX wins vote for controversial $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona despite huge public opposition — residents boo approval after nearly 10-hour hearing, which saw concerns raised over water, power, and wildlife",
+     "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOREhOUUdOYjVsSjlSVURRbVBMU1FWZk5ROTJpX0ItN1hLa0pfQ21zdnNSc19HLUFFS3hvTmpWN3Ytb0xqeDRrbkJwR1NPYlZwNHhraXpKbW1tcWdvaWRCTGRSb0ljT1Zad0hfckhtVDROZmVYcXBYQ3pNa2lIZUxuYlp2QVZYMFhEOFlnZ2FhTjhLVjYyUi0xWVcxYVJLcWppTkU3MEI2bEtSTUh4bWZkcnlCZ21RUTJJcG1YVlZmR2RNMHQybjQwWkVnckZyTkxBUG1Dd29LODBSZ2R1UGt3M29vd1N6elJ2azZ4S1l3Q2RLTXFSNktHa2d2QTRhdG5JUElQeGZUSjJlQTk5TlNXWkk2N2VfQlRpUWhZZTR0VzBLVloydXd5ZFFMdUlZQXl6VUFUeGxhY1BZaFVmc3ZPM2wxTnZiN05BZWE0YW9YYnROUUlBWlBNUGZZcU9LMTRhOVpWWFF1alBSejN2RW9tNllaX3BndjhNWE84S19FY0liWHJPdzc1YlVmbGZSMGVTZlpVZy1DYXZDT2dmMnJnRA?oc=5",
+     "source": "Tom's Hardware",
+     "published": "2026-12-10T12:35:47+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "f224fb6e456d8de6"
+    },
+    {
+     "id": "c2c473b326ebc6d1",
+     "title": "$50B SpaceX data center approved in southeastern Arizona",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSnY3UHE3XzRTb1lFSTk4SUJFVjBJU2xEb2pWOE90SjlLWllXenF2ekhVUEo3MUNLRVZNYWxwZ2xIanZMcERmS2dGLVdUc082bk1zWE1abXpzcV9UVEdCN2RGSUIwMWpQS1hHbS1yX05GRnZwUFNNNFFmbEZjV01yTWZ0WGVub1FBY29yNnB4UkkyOWFMM2NTcVNyelVsdWNOUlpBX1JHWEVfaVNBeC0tR2psYUZqU25IMGdyMGMwV3NFX3FoZEVSOG12VVdqbzkxOWwzQ0NNcUFiZ3M?oc=5",
+     "source": "12News",
+     "published": "2026-12-10T12:54:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "7e4ff6d7eae59fe0"
     }
    ],
    "first_seen": "2026-11-03T01:08:00+00:00",
@@ -40877,9 +40906,9 @@
    ],
    "capacity_mw": 6000,
    "investment_usd_b": 50.0,
-   "last_news": "2026-12-10T06:55:00+00:00",
-   "sources_count": 18,
-   "confidence": "medium",
+   "last_news": "2026-12-10T12:54:00+00:00",
+   "sources_count": 19,
+   "confidence": "high",
    "hidden": false
   },
   {
@@ -67259,17 +67288,7 @@
    "curated": false,
    "verified": false,
    "notes": "",
-   "news": [
-    {
-     "id": "aa081da0edbeb936",
-     "title": "Planned mega data center in Cochise County revealed as SpaceX's Colossus 3",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaV9IbHRydmhQMEZmcVFQWXU4OFEteWVuT2pUV01WVUw3dE04ckVSblRvem1lbFhRZ01WYVZOWFNpYzVBUHNFNjBiV3JMbUFlcWZOemFuVEwteUNmMXRTVzlCMjFWZkxIejJPcHM3d2tLaE9Ba09hdHZaZU9FbS1URU51aWV0cXVhbjhxcVRBTVYzTXRTMWs4ZFJTUFlkVXdtSEd5aHNRNW8wWUJMUmN1VEk2WG8?oc=5",
-     "source": "KJZZ",
-     "published": "2026-11-27T20:56:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "aa081da0edbeb936"
-    }
-   ],
+   "news": [],
    "first_seen": "2026-11-27T20:56:00+00:00",
    "name_hints": [],
    "utilities": [],
@@ -67277,20 +67296,15 @@
    "builders": [],
    "suppliers": [],
    "status": "Announced",
-   "status_history": [
-    {
-     "date": "2026-11-27T20:56:00+00:00",
-     "status": "Announced",
-     "headline_id": "aa081da0edbeb936"
-    }
-   ],
+   "status_history": [],
    "events": [],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-11-27T20:56:00+00:00",
-   "sources_count": 1,
+   "last_news": null,
+   "sources_count": 0,
    "confidence": "medium",
-   "hidden": false
+   "hidden": true,
+   "merged_into": "site-cochise-county-az-2026"
   },
   {
    "id": "xai-ms-unnamed",
