@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-10T22:19:32+00:00",
+ "updated": "2026-12-10T23:19:31+00:00",
  "count": 792,
  "visible": 645,
  "records": [
@@ -29320,6 +29320,15 @@
      "published": "2026-12-10T18:49:31+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "fb5023e3771f3d13"
+    },
+    {
+     "id": "2827948da45d26ed",
+     "title": "News | Delay of Nscale’s West Virginia data center signals financial challenges for AI expansion",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVzFPUnl1ZEhTeTdpLXptbGh0YWJuQ3ZCdHA1RUhKYkZpNEN3c0d2dlgxQU5jdkxieU1tT3RNd2tic09sUm04RjVxVDhHN2JtZ3NOWWg0VVNQUGhkdFE5TlNqZF9YT2ZNakN1UzlnZmljNVM0MnZLM3V1MkprRFFnUHZDeVdJVC00MFNDY3pvbmVaMTJpN09zeXpDamdyYVZ0YXpyTkZ1S0NkeEk2VzkzUF80X1otWGttT3pUY2ZrTVlpckFJREtwWkVR?oc=5",
+     "source": "CoStar",
+     "published": "2026-12-10T22:57:35+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "2827948da45d26ed"
     }
    ],
    "first_seen": "2026-10-31T01:28:00+00:00",
@@ -29352,12 +29361,17 @@
      "date": "2026-12-10T11:43:19+00:00",
      "type": "Cancelled",
      "headline_id": "4650ad03ba45242e"
+    },
+    {
+     "date": "2026-12-10T22:57:35+00:00",
+     "type": "Expansion",
+     "headline_id": "2827948da45d26ed"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-12-10T18:49:31+00:00",
-   "sources_count": 6,
+   "last_news": "2026-12-10T22:57:35+00:00",
+   "sources_count": 7,
    "confidence": "low",
    "hidden": false
   },
@@ -52972,6 +52986,15 @@
      "published": "2026-12-09T23:47:19+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "3d2f67d4e8ebef26"
+    },
+    {
+     "id": "c0461a50ad4c0ea6",
+     "title": "Construction Of Mason County Data Center Paused",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbHVlMDBMelBHT3hfOW1HM2tHVGZFaU5hS0hVd2V4aDVDZ0RsYTFkbXpNbTZyeUZnbFc5dnhGcE5KMzhqUGRzb2ZNeUd2Y2pWb3VjWlNXM21JVExIdEZMMGJSNjRrUGpQNjl1a05sZEtvSmhUY3FJYVNKbmVDdEZGM3ZKX0dWZ2pmZzRRV0gwZ2F5NjV5MjZLdGd3?oc=5",
+     "source": "West Virginia Public Broadcasting",
+     "published": "2026-12-10T20:53:19+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "c0461a50ad4c0ea6"
     }
    ],
    "first_seen": "2026-01-28T08:00:00+00:00",
@@ -53002,7 +53025,7 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": 12.0,
-   "last_news": "2026-12-09T23:47:19+00:00",
+   "last_news": "2026-12-10T20:53:19+00:00",
    "sources_count": 4,
    "confidence": "medium",
    "hidden": false
@@ -59812,6 +59835,15 @@
      "published": "2026-12-09T06:07:00+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "256d748fb0bd6050"
+    },
+    {
+     "id": "51a5255469d425ea",
+     "title": "Pittsburg extends data center moratorium by 60 days",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeG5LM2tQbUhBV3FIam5QcFFsTWlnZW9yR2E0eVpTNUdvNmhtemJWNFZtYjJWNGhGaTgzNkpDdG8xWFRnQzhkUXFSR19KdkhJRnRtbk9oeWZhMURFREhnRlBfQ1oxdzJEU1lkbXNUel9tZmQ3eXAwUFpZOTh6eUlNWXA1QldQZGs5V1I1TVF5MlZ6X2UzOWc?oc=5",
+     "source": "The Mercury News",
+     "published": "2026-12-09T21:37:20+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "256d748fb0bd6050"
     }
    ],
    "first_seen": "2026-10-23T05:42:11+00:00",
@@ -59842,8 +59874,8 @@
    ],
    "capacity_mw": 500,
    "investment_usd_b": null,
-   "last_news": "2026-12-09T06:07:00+00:00",
-   "sources_count": 3,
+   "last_news": "2026-12-09T21:37:20+00:00",
+   "sources_count": 4,
    "confidence": "medium",
    "hidden": false
   },
