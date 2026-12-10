@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-10T18:17:35+00:00",
+ "updated": "2026-12-10T19:17:34+00:00",
  "count": 792,
  "visible": 645,
  "records": [
@@ -29311,6 +29311,15 @@
      "published": "2026-12-10T14:29:45+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "fb5023e3771f3d13"
+    },
+    {
+     "id": "a71cfd2dda861119",
+     "title": "Caterpillar stock falls after Nscale halts a West Virginia AI data center",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeEZwV1FkUTFvTFY3ZHZvNHp4djZQdFV6dUZSMmZVQmlEdVQzZ2dCdDlUcmcxLWg3RkZiOVJ5Q0pHUGZXU1pSN1FDVlJnQVdGRmViMWJVd1lsRERGWjZkQl9EMFBZRVNjTk15UlVYaW03Q0Y5bS1KX3NjVlhlWEk1LTJkRXdxc1dWV0c1cUxHUzdSMU5XQzVZcExsTmd2bTA0SjBN?oc=5",
+     "source": "Startup Fortune",
+     "published": "2026-12-10T18:49:31+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "fb5023e3771f3d13"
     }
    ],
    "first_seen": "2026-10-31T01:28:00+00:00",
@@ -29318,6 +29327,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [
+    "Caterpillar",
     "Nvidia"
    ],
    "name_hints": [
@@ -29346,8 +29356,8 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-12-10T14:29:45+00:00",
-   "sources_count": 5,
+   "last_news": "2026-12-10T18:49:31+00:00",
+   "sources_count": 6,
    "confidence": "low",
    "hidden": false
   },
