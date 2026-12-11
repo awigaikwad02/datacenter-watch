@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-11T11:24:59+00:00",
- "count": 793,
- "visible": 646,
+ "updated": "2026-12-11T12:24:59+00:00",
+ "count": 794,
+ "visible": 647,
  "records": [
   {
    "id": "amazon-georgia",
@@ -5549,6 +5549,15 @@
      "published": "2025-02-26T08:00:00+00:00",
      "stage_signal": "Expansion",
      "cluster_id": "5e78fce01874f83c"
+    },
+    {
+     "id": "cb21d3e7e02b0b6b",
+     "title": "Apple eyes major expansion of Waukee data center campus",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYzc5Y0JyQ1lkUVZSYWdSQlZlQUNCbzdSMVFPTU92SzM1dE9YN0x5M1AzVTQ1QV95aUlyVzN3X296MU12d0xFd2dla3NIbEVsWWFBNFAtNXo2WVo2T05TcDh0QmUzRnBsWDc3REVucHpmVVVCZkczaExuczNCcGl0Z0dfdkR4eXY5Nkh0SW4za0oyQ1lxYVE?oc=5",
+     "source": "Axios",
+     "published": "2026-12-11T12:22:35+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "cb21d3e7e02b0b6b"
     }
    ],
    "first_seen": "2024-10-16T07:00:00+00:00",
@@ -5566,12 +5575,17 @@
      "date": "2025-02-26T08:00:00+00:00",
      "type": "Expansion",
      "headline_id": "5e78fce01874f83c"
+    },
+    {
+     "date": "2026-12-11T12:22:35+00:00",
+     "type": "Expansion",
+     "headline_id": "cb21d3e7e02b0b6b"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2025-02-26T08:00:00+00:00",
-   "sources_count": 2,
+   "last_news": "2026-12-11T12:22:35+00:00",
+   "sources_count": 3,
    "confidence": "high",
    "hidden": false,
    "investors": [],
@@ -6183,6 +6197,56 @@
    "builders": [],
    "suppliers": [],
    "name_hints": []
+  },
+  {
+   "id": "aws-aurora-co-2026",
+   "name": "Amazon Aurora data center",
+   "company": "Amazon",
+   "companies": [
+    "Amazon"
+   ],
+   "location": "Aurora, Colorado, US",
+   "state": "CO",
+   "county": null,
+   "city": "Aurora, Colorado, US",
+   "lat": 39.7294,
+   "lon": -104.8319,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "bbaae92a875d4d14",
+     "title": "AWS buys 150 acres for data center project in Aurora, Colorado",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNamxfY0RhTXcybFQyaUVUM0QxQl9TQnBKM0R6MHU2YW9kWTlyY25vWjlQZk5yUmpFT2JvNHpWdVd3VU1Nd19ud3JNY2MyQnBHYy1CVjZja2p0emwtbDVFUmxJMEMxMXJnWmdQYmlYNFpzdFBPSC1SWGhSU2pkdW1RaW1VNDRpQVR3YkpYMXZJeEx2dnZZVG1xRFQ4dXNuOElHU0hqZnBfM0Y?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2026-12-11T12:12:19+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "bbaae92a875d4d14"
+    }
+   ],
+   "first_seen": "2026-12-11T12:12:19+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-11T12:12:19+00:00",
+     "status": "Announced",
+     "headline_id": "bbaae92a875d4d14"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": "2026-12-11T12:12:19+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
+   "hidden": false
   },
   {
    "id": "aws-az-unnamed",
