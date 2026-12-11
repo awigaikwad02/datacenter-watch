@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-11T14:25:03+00:00",
+ "updated": "2026-12-11T15:25:00+00:00",
  "count": 795,
  "visible": 648,
  "records": [
@@ -28268,10 +28268,21 @@
      "published": "2026-12-01T18:24:24+00:00",
      "stage_signal": "Announced",
      "cluster_id": "192b3e3c674bbe31"
+    },
+    {
+     "id": "8484947dd429f3f6",
+     "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection — operator complains of unfair ERCOT reclassification following Governor Abbot moratorium",
+     "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQU2tBMUhkSjZ2ZmtFUWVYR2ZkM3ZxdEJKTEJGQjhWUFIyejBJWi1QbDNCRlp3eFB5ei1HYktnN1lCdVJKNXdIREROOVVDWDd0TmE2aWFzeGJzRC1abXhEVlJuNXBvdjNSdzFpTUNSMHB0b2VkYzdXSFQxYmVvVGRBZDcwSENhRXZpTk10VHJtT0JMcU9YYm1vODZDV19lVHNJNGNYemlyNy1LalFPc1lnY29acWNQVVRLZnpxcE9BdUdTMHRWSW04NFFMeDJEcEpERThwRDV6ZmJMRnlQVDNKMy00WE9objBRWjlEdUNpVGJ2X2xGdV96aHA2LVlXdjV3Q19hYjFQUGpieDNua3ItVUNzT29KTU8zUVlNd2FwR2tRLVRZaXFtZzg1TGlRQWlSbVR5Tmc4MkVMMHJZZjBxMUhGUkdGSkwtY2k2MTl3MXhBZFVkOEFjNnJyTGhHSHFoVUVWV2NB?oc=5",
+     "source": "Tom's Hardware",
+     "published": "2026-12-11T14:22:13+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "8484947dd429f3f6"
     }
    ],
    "first_seen": "2024-12-18T08:00:00+00:00",
-   "utilities": [],
+   "utilities": [
+    "ERCOT"
+   ],
    "status": "Cancelled / Blocked",
    "status_history": [
     {
@@ -28314,8 +28325,8 @@
    ],
    "capacity_mw": 4300,
    "investment_usd_b": null,
-   "last_news": "2026-12-01T18:24:24+00:00",
-   "sources_count": 19,
+   "last_news": "2026-12-11T14:22:13+00:00",
+   "sources_count": 20,
    "confidence": "low",
    "hidden": false,
    "investors": [],
