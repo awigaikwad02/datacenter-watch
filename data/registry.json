@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-11T22:28:47+00:00",
- "count": 795,
- "visible": 648,
+ "updated": "2026-12-11T23:28:50+00:00",
+ "count": 796,
+ "visible": 649,
  "records": [
   {
    "id": "amazon-georgia",
@@ -9040,6 +9040,56 @@
      "from": "Seattle, Washington, US"
     }
    ]
+  },
+  {
+   "id": "aws-sidney-oh-2026",
+   "name": "Amazon Sidney data center",
+   "company": "Amazon",
+   "companies": [
+    "Amazon"
+   ],
+   "location": "Sidney, Ohio, US",
+   "state": "OH",
+   "county": null,
+   "city": "Sidney, Ohio, US",
+   "lat": 40.2842,
+   "lon": -84.1555,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "e593877c031e5677",
+     "title": "Amazon plans $3 billion data center campus in Sidney, Ohio",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBES2dfRld1LUxzUXkxU3NoNl9BbnhIeUtHbWNaUm4tQmwxN2dFR0tlcVhnMVFDNEZCUDUxUzFpQm82azRabU91LU5HRGJnbW9HOVl4eUx0X3VaOVQ0N2ZiT1YxVkZEeGt0LVc0X3dlbC1rbFBFRGo4?oc=5",
+     "source": "Crypto Briefing",
+     "published": "2026-12-11T14:44:37+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e593877c031e5677"
+    }
+   ],
+   "first_seen": "2026-12-11T14:44:37+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-11T14:44:37+00:00",
+     "status": "Announced",
+     "headline_id": "e593877c031e5677"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": 3.0,
+   "last_news": "2026-12-11T14:44:37+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
+   "hidden": false
   },
   {
    "id": "aws-st-joseph-county-in-2026",
