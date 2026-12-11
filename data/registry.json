@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-11T13:25:00+00:00",
- "count": 794,
- "visible": 647,
+ "updated": "2026-12-11T14:25:03+00:00",
+ "count": 795,
+ "visible": 648,
  "records": [
   {
    "id": "amazon-georgia",
@@ -8934,6 +8934,15 @@
      "published": "2026-10-23T03:00:06+00:00",
      "stage_signal": "Announced",
      "cluster_id": "f331bc64861ddf70"
+    },
+    {
+     "id": "f5a6fdb735fdfd8e",
+     "title": "Amazon plans zoning petition after Posey County passes data center ordinance",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUHM4SGFuQXZyT09CMkp1MmJNQnVWWHNvSHNnZHZmZXVQdFExamc1OVRJazRINTdla05UdWhNTUowSWVGMWFCZFpWbHMwMm5jTkNqcG9iN1FVNzQ3OTJGSk5NYXM0TFJZZTJWcnFobmVZTldjaHVERnNjR3N2QkNIZE5mWHprcUpVUTIxTHhDS1hESEd1b1NHNlhVS0d6dTRZZ0l1YzZsdy15VUxGS2ZEZQ?oc=5",
+     "source": "14 News",
+     "published": "2026-12-11T13:11:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "f5a6fdb735fdfd8e"
     }
    ],
    "first_seen": "2026-10-23T03:00:06+00:00",
@@ -8949,9 +8958,9 @@
    "events": [],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-10-23T03:00:06+00:00",
-   "sources_count": 1,
-   "confidence": "medium",
+   "last_news": "2026-12-11T13:11:00+00:00",
+   "sources_count": 2,
+   "confidence": "high",
    "hidden": false,
    "investors": [],
    "builders": [],
@@ -14213,6 +14222,62 @@
    "last_news": null,
    "sources_count": 0,
    "confidence": "medium"
+  },
+  {
+   "id": "edgeconnex-johnstown-oh-2026",
+   "name": "EdgeConneX Johnstown data center",
+   "company": "EdgeConneX",
+   "companies": [
+    "EdgeConneX"
+   ],
+   "location": "Johnstown, Ohio, US",
+   "state": "OH",
+   "county": null,
+   "city": "Johnstown, Ohio, US",
+   "lat": 40.1537,
+   "lon": -82.6852,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "225fd360ed1899b5",
+     "title": "EdgeConneX proposes Johnstown data center and $51 million in community benefits, but not if voters approve ban",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMTNQdWJKNndRXzNTdkpGMkZuOFBpTWdzd2NhaExadGZwZXU5YzZsUzBpcmpUSjQ5UWZPOThZWlRQU0lBaTB2R3ExNDlLVXB5RzQtRFh3YWExSjUwMjg0Uzdmd3RmYlVpUWZBWXZ0Y2Z6Vm9QSHBoZTZWZEZqWVE4V3ZqeGNoNkFTNTRnbWI3YzhVRS13OTZ6cDRDUDg0ZXY1SEU1S0xZcU9tdkprUzctWVYtbVZ3TzVRdms5Mlo5TThITEYtOWl1SEE3Y2taNTgxb2VZVzVuczR1VmVIZEE?oc=5",
+     "source": "The Reporting Project",
+     "published": "2026-12-09T20:58:14+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "225fd360ed1899b5"
+    }
+   ],
+   "first_seen": "2026-12-09T20:58:14+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-09T20:58:14+00:00",
+     "status": "Announced",
+     "headline_id": "225fd360ed1899b5"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-09T20:58:14+00:00",
+     "type": "Approval",
+     "headline_id": "225fd360ed1899b5"
+    }
+   ],
+   "capacity_mw": null,
+   "investment_usd_b": 0.051,
+   "last_news": "2026-12-09T20:58:14+00:00",
+   "sources_count": 1,
+   "confidence": "medium",
+   "hidden": false
   },
   {
    "id": "edgeconnex-pickaway-county-oh-2025",
