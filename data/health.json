@@ -11,27 +11,27 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "checked_at": "2026-12-10T23:00:53+00:00",
+ "checked_at": "2026-12-11T15:20:13+00:00",
  "overall": "pass",
  "context": "full",
  "checks": [
   {
    "name": "Last data commit within 3h",
    "status": "pass",
-   "value": "40m ago",
-   "detail": "2026-12-10T22:20:15Z"
+   "value": "54m ago",
+   "detail": "2026-12-11T14:26:02Z"
   },
   {
    "name": "Workflow runs (last 10)",
    "status": "pass",
-   "value": "8/8 succeeded, 0 superseded, avg 77s",
+   "value": "8/8 succeeded, 0 superseded, avg 53s",
    "detail": ""
   },
   {
    "name": "Feeds all returned data (status.json)",
    "status": "pass",
    "value": "12/12",
-   "detail": "run at 2026-12-10T22:19:05+00:00, 15 new"
+   "detail": "run at 2026-12-11T14:24:25+00:00, 17 new"
   },
   {
    "name": "Fetcher runs on sample feed",
@@ -60,13 +60,13 @@
   {
    "name": "news.json updated within 3h",
    "status": "pass",
-   "value": "41m ago",
-   "detail": "2026-12-10T22:19:05+00:00"
+   "value": "55m ago",
+   "detail": "2026-12-11T14:24:25+00:00"
   },
   {
    "name": "News items well formed",
    "status": "pass",
-   "value": "4407 items, 0 problems",
+   "value": "4404 items, 0 problems",
    "detail": ""
   },
   {
@@ -85,36 +85,36 @@
    "name": "No category above 30%",
    "status": "pass",
    "value": "top: New Announcement 20.4%",
-   "detail": "New Announcement 901, Policy / Permits 776, Power / Utility 449, Community 364, Deals / Investment 305, General 298, AI Infrastructure 249, Environment 207, Cancelled / Blocked 193, Construction 188, Analysis / Opinion 156, Politics 80, Markets / Earnings 69, Economy / Jobs 65, Expansion 63, Land Acquisition 23, Operations 21"
+   "detail": "New Announcement 898, Policy / Permits 754, Power / Utility 458, Community 367, General 308, Deals / Investment 308, AI Infrastructure 251, Environment 204, Cancelled / Blocked 199, Construction 188, Analysis / Opinion 154, Politics 79, Markets / Earnings 66, Economy / Jobs 63, Expansion 62, Land Acquisition 24, Operations 21"
   },
   {
    "name": "General under 10% of headlines",
    "status": "pass",
-   "value": "6.8%",
+   "value": "7.0%",
    "detail": ""
   },
   {
    "name": "Policy / Permits under 20% of headlines",
    "status": "pass",
-   "value": "17.6%",
+   "value": "17.1%",
    "detail": ""
   },
   {
    "name": "At least 55% of headlines located",
    "status": "pass",
-   "value": "2485/4407 (56.4%)",
-   "detail": "with a company: 516"
+   "value": "2522/4404 (57.3%)",
+   "detail": "with a company: 532"
   },
   {
    "name": "No non-U.S. locations in headlines",
    "status": "pass",
-   "value": "0 of 4401 items",
+   "value": "0 of 4398 items",
    "detail": ""
   },
   {
    "name": "Archive ids unique across all months",
    "status": "pass",
-   "value": "29467 ids, 0 in two months",
+   "value": "29629 ids, 0 in two months",
    "detail": ""
   },
   {
@@ -126,19 +126,19 @@
   {
    "name": "Archive consistent with news.json",
    "status": "pass",
-   "value": "29 month(s), 29467 headlines, earliest 2019-11-18",
+   "value": "29 month(s), 29629 headlines, earliest 2019-11-18",
    "detail": ""
   },
   {
    "name": "Registry ids unique",
    "status": "pass",
-   "value": "792 records, 645 visible",
+   "value": "795 records, 648 visible",
    "detail": ""
   },
   {
    "name": "No registry record lost since the last commit",
    "status": "pass",
-   "value": "792 -> 792",
+   "value": "795 -> 795",
    "detail": ""
   },
   {
@@ -162,19 +162,19 @@
   {
    "name": "Registry news all in the archive",
    "status": "pass",
-   "value": "3168 attached headlines, 0 missing",
+   "value": "3185 attached headlines, 0 missing",
    "detail": ""
   },
   {
    "name": "Likely duplicate pins under 20%",
    "status": "pass",
-   "value": "4.4% of 455 pins",
+   "value": "4.4% of 457 pins",
    "detail": "records at the same exact point with the same operator, or both anonymous: see docs/RUNBOOK.md, 'Fix a project record'"
   },
   {
    "name": "Pins sharing an exact point under 20%",
    "status": "warn",
-   "value": "42.6% of 455 pins",
+   "value": "42.7% of 457 pins",
    "detail": "different operators in one city share its point (headlines name the city, not the site); the map groups them"
   },
   {
@@ -192,7 +192,7 @@
   {
    "name": "Overview 'announced' excludes Cancelled / Blocked",
    "status": "pass",
-   "value": "13",
+   "value": "15",
    "detail": "0 cancelled or blocked records this month are left out"
   },
   {
@@ -210,13 +210,13 @@
   {
    "name": "Sitemap matches pages",
    "status": "pass",
-   "value": "651 entries (6 site pages + 645 project pages)",
+   "value": "654 entries (6 site pages + 648 project pages)",
    "detail": ""
   },
   {
    "name": "Project pages under 5 MB",
    "status": "pass",
-   "value": "782 pages, 4477 KB",
+   "value": "785 pages, 4498 KB",
    "detail": ""
   },
   {
@@ -276,7 +276,7 @@
   {
    "name": "No secrets in the repo",
    "status": "pass",
-   "value": "0 matches in 896 files",
+   "value": "0 matches in 899 files",
    "detail": ""
   },
   {
@@ -306,7 +306,7 @@
   {
    "name": "Tests pass (pytest)",
    "status": "pass",
-   "value": "277 passed in 1.82s",
+   "value": "277 passed in 1.49s",
    "detail": ""
   },
   {
@@ -366,8 +366,8 @@
   {
    "name": "Browser: Overview 'announced' matches recomputed value",
    "status": "pass",
-   "value": "13",
-   "detail": "Python recomputed 13 (Cancelled / Blocked excluded)"
+   "value": "15",
+   "detail": "Python recomputed 15 (Cancelled / Blocked excluded)"
   },
   {
    "name": "Browser: /newsroom @1280px loads cleanly",
@@ -378,8 +378,8 @@
   {
    "name": "Browser: Freshness badge shows news.json time",
    "status": "pass",
-   "value": "Updated 43m ago",
-   "detail": "expected Updated 43m ago or Updated 42m ago, title \"Data last updated Dec 10, 2026\""
+   "value": "Updated 57m ago",
+   "detail": "expected Updated 57m ago or Updated 56m ago, title \"Data last updated Dec 11, 2026\""
   },
   {
    "name": "Browser: /radar @1280px loads cleanly",
@@ -408,13 +408,13 @@
   {
    "name": "Browser: Rack Radar filters change the list",
    "status": "pass",
-   "value": "1 in view · 350 total -> 10 in view · 10 total (state AL)",
+   "value": "1 in view · 352 total -> 10 in view · 10 total (state AL)",
    "detail": ""
   },
   {
    "name": "Browser: Rack Radar registry filters (cancelled off, low-confidence toggle, Operational only)",
    "status": "pass",
-   "value": "default 350 (0 cancelled: true), with low-confidence 357, Operational only 50",
+   "value": "default 352 (0 cancelled: true), with low-confidence 359, Operational only 50",
    "detail": ""
   },
   {
@@ -480,7 +480,7 @@
   {
    "name": "Browser: Sitemap entries return 200",
    "status": "pass",
-   "value": "651 entries",
+   "value": "654 entries",
    "detail": ""
   },
   {
@@ -490,5 +490,5 @@
    "detail": ""
   }
  ],
- "browser_checked_at": "2026-12-10T23:02:43+00:00"
+ "browser_checked_at": "2026-12-11T15:21:56+00:00"
 }
