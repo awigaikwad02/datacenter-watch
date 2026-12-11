@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-11T03:21:10+00:00",
+ "updated": "2026-12-11T04:21:11+00:00",
  "count": 792,
  "visible": 645,
  "records": [
@@ -47436,6 +47436,15 @@
      "published": "2026-12-04T02:59:05+00:00",
      "stage_signal": "Announced",
      "cluster_id": "8680a71578b65b6b"
+    },
+    {
+     "id": "967731452d45830b",
+     "title": "Fridley moratorium could stall massive data center proposal",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0ydzVXbEQ5UnV1bE9fNlR2cUF1ZzduU29ZaGI2bGFCc1c3Wkh2T1Y1RHVFR05Dc2VZY2lBNGo0d3FrUFQ3LWk0bUtYZGVqR19BaUFqUDVaUHhrTW56N21BX3IwWnpLTlpOVDZTMk9jNTVEQkpDTkdN?oc=5",
+     "source": "Star Tribune",
+     "published": "2026-12-11T00:15:24+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "967731452d45830b"
     }
    ],
    "first_seen": "2026-11-23T22:34:00+00:00",
@@ -47463,7 +47472,7 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": 4.8,
-   "last_news": "2026-12-04T02:59:05+00:00",
+   "last_news": "2026-12-11T00:15:24+00:00",
    "sources_count": 6,
    "confidence": "medium",
    "hidden": false
@@ -52937,7 +52946,7 @@
   },
   {
    "id": "site-mason-county-wv-2026",
-   "name": "Mason County data center ($12B, cancelled 2026)",
+   "name": "Monarch Data Center (Mason County)",
    "company": "",
    "companies": [],
    "location": "Mason County, West Virginia, US",
@@ -53004,10 +53013,21 @@
      "published": "2026-12-10T20:53:19+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "c0461a50ad4c0ea6"
+    },
+    {
+     "id": "7d3809ab58cbf6f2",
+     "title": "Monarch data center campus work paused in Mason County",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSUUxcnNsZkJ4QmkzNldLaURCM1VWRTRCZy1GcE5OcW5acFdyQVdzNmFReUxCeEwwWER3NUhnMGJlcWVGRElCOTJ1Um5RRkk0d2NnQkV2dlRlSTQwR2VYT3VCOVFuUUFnVW52aVM1c3NmVG1aaFRHUmRqSjcwb2ZBRW1FVG1DNlZIa0hldQ?oc=5",
+     "source": "WCHS",
+     "published": "2026-12-11T04:12:26+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "c0461a50ad4c0ea6"
     }
    ],
    "first_seen": "2026-01-28T08:00:00+00:00",
-   "name_hints": [],
+   "name_hints": [
+    "Monarch Data Center"
+   ],
    "utilities": [],
    "investors": [],
    "builders": [],
@@ -53034,7 +53054,7 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": 12.0,
-   "last_news": "2026-12-10T20:53:19+00:00",
+   "last_news": "2026-12-11T04:12:26+00:00",
    "sources_count": 4,
    "confidence": "medium",
    "hidden": false
