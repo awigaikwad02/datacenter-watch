@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-11T05:21:10+00:00",
- "count": 792,
- "visible": 645,
+ "updated": "2026-12-11T06:21:10+00:00",
+ "count": 793,
+ "visible": 646,
  "records": [
   {
    "id": "amazon-georgia",
@@ -67561,6 +67561,64 @@
    "name_hints": [],
    "notes": "",
    "verified": false
+  },
+  {
+   "id": "xai-az-unnamed",
+   "name": "xAI, Arizona (site not yet named)",
+   "company": "xAI",
+   "companies": [
+    "xAI"
+   ],
+   "location": "Arizona, US",
+   "state": "AZ",
+   "county": null,
+   "city": null,
+   "lat": 34.3,
+   "lon": -111.7,
+   "precision": "state",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "umbrella": true,
+   "umbrella_company": "xAI",
+   "news": [
+    {
+     "id": "5aa81680304055e1",
+     "title": "SpaceX Wins First Approval for $50 Billion Colossus 3 AI Data Center in Arizona",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMkdLbEE1N0w3bXhuQXZmNDRIb3FiYlI3Zl93QVE5TjBFNUJLZ3Bjd1I4MzdsNTQ1Q3lfbjBPXy1XdXl0UUM4b0gwMlZzOHhJb0ZHZWtxbC1MOHRtR3BUd0x3LUEzalZoNEhyQlByQ1VLQ1k2dEJ2UWtZbmlWYkM1SXlnVkZzdC1nNFl4YThETU1Cb1lkaVF4VzRXMVVadGtReU40bEc0T2ZKcmI3WnFibXZwaXM1eGVmQ0hZ?oc=5",
+     "source": "KarloBag.eu",
+     "published": "2026-12-11T03:10:21+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "8a47552713b143c0"
+    }
+   ],
+   "first_seen": "2026-12-11T03:10:21+00:00",
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "name_hints": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-11T03:10:21+00:00",
+     "status": "Announced",
+     "headline_id": "5aa81680304055e1"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-11T03:10:21+00:00",
+     "type": "Approval",
+     "headline_id": "5aa81680304055e1"
+    }
+   ],
+   "capacity_mw": null,
+   "investment_usd_b": 50.0,
+   "last_news": "2026-12-11T03:10:21+00:00",
+   "sources_count": 1,
+   "confidence": "low",
+   "hidden": false
   },
   {
    "id": "xai-cochise-county-az-2026",
