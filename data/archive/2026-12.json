@@ -39,8 +39,49 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 2599,
+ "count": 2601,
  "items": [
+  {
+   "id": "b07cf5b3e6f7fc35",
+   "title": "Anthropic data center provider Nscale pauses $69B West Virginia project",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVZPMzJSZFRNb1FFWjZDQ2t3T1pqWmR0a3d0MUpFVUgyUDN1cDk5RFJaREcwQmZpNmFId0dOOEtaSDBuaWJVUmd1UUlDMzVwUkx2Y3ZaUllsY3VRU3ZlX1FVaTd3M1huWUgwUHB0ZHB1VUhZTW8tb0FxNTdZY0I0dmsyR0pSdU1mMXBWWjMtM19pVm5HX0ViRXVyVF9yV09GcHdOOXUyMEM1X1NpNGdOTE5n?oc=5",
+   "source": "Construction Dive",
+   "published": "2026-12-11T21:25:20+00:00",
+   "feed": "Google News: Data center construction",
+   "category": "Cancelled / Blocked",
+   "tags": [
+    "Cancelled / Blocked",
+    "AI Infrastructure",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "West Virginia, US",
+     "lat": 38.6,
+     "lon": -80.6,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WV"
+   ],
+   "state": "WV",
+   "county": null,
+   "location_precision": "state",
+   "companies": [
+    "Anthropic",
+    "Nscale"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "investment_usd_b": 69.0,
+   "cluster_id": "fb5023e3771f3d13",
+   "cluster_title": "Construction to temporarily pause at West Virginia data center campus amid financing delays"
+  },
   {
    "id": "cb394b6068ffd138",
    "title": "Ercot Reports on Data Center Impact",
@@ -5001,6 +5042,43 @@
    "suppliers": [],
    "cluster_id": "9587a6d7412be320",
    "cluster_title": "ERCOT disqualifies 18 Texas data center projects worth 11 GW in Abbott-ordered audit"
+  },
+  {
+   "id": "ec99369114b261d9",
+   "title": "Rabbit Hill Road data center: Holly Springs officials advance $75M project",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVFdnYmI2OFE1SGpaMjU2WWRDWGd6bHFIbDczYVVkNFFJdkJoZzRWXzN1ZU5lSEd5WWI0Q2VwYmdFazRhNHgxMVdGVWxJX3F0eWlZSEd6Tk4yd1MzMi1UUFVSRzBtbkJyNDZsSlpzUjRTUzJRN1h2OG9iMjV5RWVZZnNhMW9WVlVKSGtwbXNkaExmVkp3N0R4UjQxaWowUVlGMTJYbGVZeVfSAa4BQVVfeXFMTWtvSTJDdUVEdndqVDF6UzU1eWxnZ24xTUlsVGRxTWo2cjYzM19HTVItSmVtTzJOT21RVDVmUHBJNW51NzRLZFdReV9uZFVWYVhmYmd4YlVlMHVwNGZGUmRlY1JSdjhYWExleTZhcWdQWnNraWhXcXZURjZ4QzNTbHhXZmlBMXZXa2I4Tjd5VjJxZTc0VHdnTm9KWk5MODlZc0ozaVVNTktBaXNnR2V3?oc=5",
+   "source": "FOX 5 Atlanta",
+   "published": "2026-12-11T03:52:17+00:00",
+   "feed": "Google News: Data center",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Georgia, US",
+     "lat": 32.7,
+     "lon": -83.4,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "GA"
+   ],
+   "state": "GA",
+   "county": null,
+   "location_precision": "source",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "name_hint": "Rabbit Hill Road Data Center",
+   "investment_usd_b": 0.075,
+   "cluster_id": "ec99369114b261d9",
+   "cluster_title": "Rabbit Hill Road data center: Holly Springs officials advance $75M project"
   },
   {
    "id": "3b4755c32d5a7afd",
