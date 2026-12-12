@@ -11,15 +11,15 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "checked_at": "2026-12-12T02:50:20+00:00",
+ "checked_at": "2026-12-12T09:44:00+00:00",
  "overall": "pass",
  "context": "full",
  "checks": [
   {
    "name": "Last data commit within 3h",
    "status": "pass",
-   "value": "20m ago",
-   "detail": "2026-12-12T02:29:34Z"
+   "value": "10m ago",
+   "detail": "2026-12-12T09:33:07Z"
   },
   {
    "name": "Workflow runs (last 10)",
@@ -31,7 +31,7 @@
    "name": "Feeds all returned data (status.json)",
    "status": "pass",
    "value": "12/12",
-   "detail": "run at 2026-12-12T02:28:17+00:00, 9 new"
+   "detail": "run at 2026-12-12T09:31:38+00:00, 9 new"
   },
   {
    "name": "Fetcher runs on sample feed",
@@ -54,19 +54,19 @@
   {
    "name": "news.json under 3 MB",
    "status": "pass",
-   "value": "2524 KB",
+   "value": "2529 KB",
    "detail": ""
   },
   {
    "name": "news.json updated within 3h",
    "status": "pass",
-   "value": "2m ago",
-   "detail": "2026-12-12T02:47:31+00:00"
+   "value": "12m ago",
+   "detail": "2026-12-12T09:31:38+00:00"
   },
   {
    "name": "News items well formed",
    "status": "pass",
-   "value": "4343 items, 0 problems",
+   "value": "4351 items, 0 problems",
    "detail": ""
   },
   {
@@ -84,8 +84,8 @@
   {
    "name": "No category above 30%",
    "status": "pass",
-   "value": "top: New Announcement 20.6%",
-   "detail": "New Announcement 895, Policy / Permits 734, Power / Utility 470, Community 360, General 309, Deals / Investment 303, AI Infrastructure 243, Environment 204, Cancelled / Blocked 197, Construction 174, Analysis / Opinion 157, Markets / Earnings 65, Economy / Jobs 64, Expansion 62, Politics 62, Land Acquisition 23, Operations 21"
+   "value": "top: New Announcement 20.7%",
+   "detail": "New Announcement 901, Policy / Permits 736, Power / Utility 475, Community 358, General 309, Deals / Investment 302, AI Infrastructure 241, Environment 204, Cancelled / Blocked 197, Construction 173, Analysis / Opinion 157, Markets / Earnings 65, Expansion 64, Economy / Jobs 64, Politics 61, Land Acquisition 23, Operations 21"
   },
   {
    "name": "General under 10% of headlines",
@@ -102,19 +102,19 @@
   {
    "name": "At least 55% of headlines located",
    "status": "pass",
-   "value": "2522/4343 (58.1%)",
-   "detail": "with a company: 530"
+   "value": "2531/4351 (58.2%)",
+   "detail": "with a company: 531"
   },
   {
    "name": "No non-U.S. locations in headlines",
    "status": "pass",
-   "value": "0 of 4338 items",
+   "value": "0 of 4346 items",
    "detail": ""
   },
   {
    "name": "Archive ids unique across all months",
    "status": "pass",
-   "value": "29761 ids, 0 in two months",
+   "value": "29788 ids, 0 in two months",
    "detail": ""
   },
   {
@@ -126,7 +126,7 @@
   {
    "name": "Archive consistent with news.json",
    "status": "pass",
-   "value": "29 month(s), 29761 headlines, earliest 2019-11-18",
+   "value": "29 month(s), 29788 headlines, earliest 2019-11-18",
    "detail": ""
   },
   {
@@ -162,7 +162,7 @@
   {
    "name": "Registry news all in the archive",
    "status": "pass",
-   "value": "3200 attached headlines, 0 missing",
+   "value": "3203 attached headlines, 0 missing",
    "detail": ""
   },
   {
@@ -216,7 +216,7 @@
   {
    "name": "Project pages under 5 MB",
    "status": "pass",
-   "value": "787 pages, 4499 KB",
+   "value": "787 pages, 4500 KB",
    "detail": ""
   },
   {
@@ -306,7 +306,7 @@
   {
    "name": "Tests pass (pytest)",
    "status": "pass",
-   "value": "284 passed in 1.80s",
+   "value": "284 passed in 2.30s",
    "detail": ""
   },
   {
@@ -378,8 +378,8 @@
   {
    "name": "Browser: Freshness badge shows news.json time",
    "status": "pass",
-   "value": "Updated 4m ago",
-   "detail": "expected Updated 4m ago or Updated 3m ago, title \"Data last updated Dec 12, 2026\""
+   "value": "Updated 14m ago",
+   "detail": "expected Updated 14m ago or Updated 13m ago, title \"Data last updated Dec 12, 2026\""
   },
   {
    "name": "Browser: /radar @1280px loads cleanly",
@@ -490,5 +490,5 @@
    "detail": ""
   }
  ],
- "browser_checked_at": "2026-12-12T02:52:12+00:00"
+ "browser_checked_at": "2026-12-12T09:46:02+00:00"
 }
