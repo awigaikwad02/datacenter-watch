@@ -396,6 +396,169 @@
    "op": "rename",
    "id": "site-dekalb-il-2025-endeavour",
    "name": "Endeavour Energy DeKalb data center"
+  },
+  {
+   "op": "merge",
+   "from": "xai-az-unnamed",
+   "into": "site-cochise-county-az-2026"
+  },
+  {
+   "op": "split",
+   "id": "site-mason-county-wv-2026",
+   "headline_ids": [
+    "2ed1e6c17651b832",
+    "3325075e142ff5d8",
+    "53a0dbd5f1e4ff1a"
+   ],
+   "new_id": "starwood-mason-county-wv-2026"
+  },
+  {
+   "op": "rename",
+   "id": "starwood-mason-county-wv-2026",
+   "name": "Starwood Digital Ventures Mason County data center"
+  },
+  {
+   "op": "merge",
+   "from": "nscale-wv-unnamed",
+   "into": "site-mason-county-wv-2026"
+  },
+  {
+   "op": "rename",
+   "id": "site-mason-county-wv-2026",
+   "name": "Nscale Monarch Compute Campus (Mason County)"
+  },
+  {
+   "op": "merge",
+   "from": "site-licking-county-oh-2026",
+   "into": "site-millersport-oh-2025"
+  },
+  {
+   "op": "merge",
+   "from": "site-fairfield-county-oh-2026",
+   "into": "site-millersport-oh-2025"
+  },
+  {
+   "op": "rename",
+   "id": "site-millersport-oh-2025",
+   "name": "Vantage Millersport data center"
+  },
+  {
+   "op": "set_location",
+   "id": "site-millersport-oh-2025",
+   "lat": 39.9001,
+   "lon": -82.534,
+   "location": "Millersport, Ohio, US",
+   "precision": "city"
+  },
+  {
+   "op": "split",
+   "id": "google-hermantown-mn-2026",
+   "headline_ids": [
+    "115bfcba3c25c11b",
+    "132bc6bb4205168d",
+    "13b64ddb84546e93",
+    "291cb74c60296b03",
+    "347ac95acf0ecb58",
+    "8bbcfb880428bb1f",
+    "8ed9a58c3211e805",
+    "ffcf5240397d1d8e",
+    "187e88254065086a",
+    "76a554ee81e6ea4a",
+    "a3d48ad8442fd32e",
+    "e5d74029d23b8559",
+    "5723120ae2c6c929",
+    "3f4878c4e1f8d9e4",
+    "e54d32518356a262",
+    "6cb6676bee191b1a",
+    "be448bfab8554c5d",
+    "0f78c581f080b401"
+   ],
+   "new_id": "google-pine-island-mn-2026-2"
+  },
+  {
+   "op": "split",
+   "id": "site-san-antonio-tx-2025",
+   "headline_ids": [
+    "28c4ff69ef0b07ab",
+    "8fb18dc52bdbad57",
+    "ef8ee801dad3727c",
+    "67f2e9af21842f6c",
+    "fa8103b9f52a4437"
+   ],
+   "new_id": "site-temple-tx-2026"
+  },
+  {
+   "op": "split",
+   "id": "microsoft-tx-unnamed",
+   "headline_ids": [
+    "8484947dd429f3f6"
+   ],
+   "new_id": "site-temple-tx-2026"
+  },
+  {
+   "op": "rename",
+   "id": "site-temple-tx-2026",
+   "name": "Rowan Project Stampede (Temple)"
+  },
+  {
+   "op": "set_location",
+   "id": "site-san-antonio-tx-2025",
+   "lat": 29.4241,
+   "lon": -98.4936,
+   "location": "San Antonio, Texas, US",
+   "precision": "city"
+  },
+  {
+   "op": "rename",
+   "id": "site-san-antonio-tx-2025",
+   "name": "Rowan Digital San Antonio data center"
+  },
+  {
+   "op": "split",
+   "id": "microsoft-tx-unnamed",
+   "headline_ids": [
+    "3b88ac6dfffc5716",
+    "0ca7979586c2fe2f",
+    "1e6d40b358302a03",
+    "c29bc5d29fee32da",
+    "c99c6874e18ffd0f",
+    "28e2bd35b08cfe3d"
+   ],
+   "new_id": "spacex-tx-fuel-cells-2026"
+  },
+  {
+   "op": "hide",
+   "id": "spacex-tx-fuel-cells-2026"
+  },
+  {
+   "op": "split",
+   "id": "microsoft-tx-unnamed",
+   "headline_ids": [
+    "1d2475561d232f31",
+    "5cae59bfbc341741",
+    "c2ae95679f177467",
+    "724f21bad0aee27d",
+    "cd2b7e602afbfb47",
+    "827a0704144c9461",
+    "db494e9760a73b66"
+   ],
+   "new_id": "microsoft-nscale-texas-option-2026"
+  },
+  {
+   "op": "hide",
+   "id": "microsoft-nscale-texas-option-2026"
+  },
+  {
+   "op": "split",
+   "id": "site-san-diego-ca-2026",
+   "headline_ids": [
+    "51a5255469d425ea"
+   ],
+   "new_id": "pittsburg-ca-moratorium-2026"
+  },
+  {
+   "op": "hide",
+   "id": "pittsburg-ca-moratorium-2026"
   }
  ]
 }
