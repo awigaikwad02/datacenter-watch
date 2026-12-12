@@ -83,6 +83,7 @@ CLUSTER_WEAK = 0.3       # Jaccard that clusters with a shared city/county, or a
 # opposite case: a vote against a moratorium or ban is not a blocked project.
 CANCEL_PAT = (
     r"\b(drops|dropped|withdraw|withdraws|withdrew|withdrawn|scraps|scrapped|cancels|cancell?ed|abandons|abandoned|"
+    r"(?:ends|ended) (?:its |the |a )?(?:[\w-]+ ){0,2}?plans?|"
     r"(?:pulls|pulled) (?:out|back|the plug|plans?|its|application|proposal|request)|rejects|rejected|"
     r"denies|denied|blocks|blocked|halts|halted|pauses|paused|votes? down|voted down|votes? against|"
     r"voted against|court rules against|rules against|(?:puts?|putting|placed?) a pause|"
@@ -101,6 +102,13 @@ CANCEL_NOT = re.compile(
     r" (?:[\w$’'.,-]+ ){0,6}?(?:moratoriums?|bans?|freezes?|pauses?|restrictions?|ordinances?|regulations?|rules|guardrails|"
     r"limits|lawsuits?|suits?|challenges?|appeals?|petitions?|referendums?|opposition|tax(?:es)?|bills?|plan to|plan that|"
     r"meetings?|task force|study|studies|committee|hearings?|sessions?|votes?)\b|\b(?:blocks?|blocked) \w+ from\b|\b(?:rejects?|rejected) \$\d|"
+    # "rejects AG's request to delay SpaceX data center vote", "denies protestors' request for temporary
+    # restraining order", "denies key procedural motions": a refused delay or court step, not the project.
+    r"\b(?:rejects?|rejected|denies|denied)\b (?:[\w$’'.,-]+ ){0,6}?(?:requests?|motions?) (?:to|for) (?:a |an |further |temporary |the )?"
+    r"(?:delay|postpone|pause|halt|stop|block|intervene|review|environmental|restraining|injunction|hold)\w*\b|"
+    r"\b(?:procedural|intervenor|intervention) motions?\b|"
+    # "Lawsuit That Paused Development of Google Data Center in Pine Island Resolved": the pause is past.
+    r"\b(?:lawsuits?|suits?|orders?|injunctions?|litigation) that (?:paused|halted|blocked|stopped|delayed)\b|"
     r"\b(?:votes?|voted|rules?|ruled) against (?:requiring|forcing|making|letting|allowing)\b|"
     r"\b(?:shares|stocks?|prices?|demand|revenue|profits?|levels?|ratings?|costs?|rates?) (?:drops?|dropped)\b", re.I)
 CANCELLED = "Cancelled / Blocked"

@@ -256,6 +256,13 @@ CANCELS = [
     ("Maine groups join call for U.S. data center moratorium", False),
     ("Ohio Supreme Court blocks citizen-led data center referendum from appearing on ballot in Wilmington", False),
     ("Marana rejects referendums against Project Blue data center rezoning", False),
+    ("Cochise County rejects AG Mayes' request to delay SpaceX data center vote", False),
+    ("Cochise County Rejects Mayes’ Request To Delay SpaceX Data Center Approval Process", False),
+    ("Amazon ends plan for potential data center in Butler County", True),
+    ("Judge denies Hermantown data center protestors' request for temporary restraining order", False),
+    ("Provo City Council denies rezoning request for data center at East Bay", True),
+    ("Lawsuit That Paused Development of Google Data Center in Pine Island Resolved", False),
+    ("Court halts construction on Google data center in southeast Minnesota", True),
 ]
 
 
