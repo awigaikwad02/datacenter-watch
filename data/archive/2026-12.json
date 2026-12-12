@@ -39,8 +39,34 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 2636,
+ "count": 2641,
  "items": [
+  {
+   "id": "2f25e3ca3f98e111",
+   "title": "Hawley Proposes One-Year Pause on AI Data Center Builds",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZktqRThPc3d1QWZzZnRPcHRLUWh5eU9YTkl3WWx0MGZ6em9obXRRR2V6UmtnQnFlZk1nWmMzekM4bTBtZkNvUHFYeVJaYWw0SU1sYlhCNTNTNDNTWU13ZkdENkZpRlpWX0hPLVVBUGhFSXBQSGRuRGI0el9tbm1NZ1RJbDBDTjgzNVJINFQxQzA0bnExaE02TjFUNTd0dw?oc=5",
+   "source": "The Defiant",
+   "published": "2026-12-12T03:10:10+00:00",
+   "feed": "Google News: AI and hyperscale",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "AI Infrastructure",
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "cb4ccc920530cd8c",
+   "cluster_title": "Hawley Proposes Conditional One-Year Pause on AI Data Center Projects"
+  },
   {
    "id": "cf816d7b2acf7f96",
    "title": "Hamilton County leaders set to discuss limits on future data center development",
@@ -99,6 +125,67 @@
    "suppliers": [],
    "cluster_id": "98431c65a6344827",
    "cluster_title": "Data center moving forward in Cherokee County, but some residents have concerns"
+  },
+  {
+   "id": "f3453873b17708fe",
+   "title": "ERCOT: Not enough power for all Texas data centers",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81anF3Vkk2N2hFVWljVGtQbmR2OFJEcVNaaWFuTk5GaERGUnhfVUxoamJUSE4zNk5fbHhVWjZVNlBxaWxLQmRIWjFTRHlJZEJvUm9FMUo0WUtGOEpncWg3Y2pUNNIBaEFVX3lxTE9jaGszaHBwSUN4MmViTFN6bzY5aU82alRtbzM4V0hWOVB1U29fNGR4VDU5cXd1YUdSclZBMUJvLTFwUFdEaHE4Y290RHNWc3dwTkNxc0J0NUpjVk1DdUxLeG4yUVZnTWo3?oc=5",
+   "source": "FOX 7 Austin",
+   "published": "2026-12-12T01:01:54+00:00",
+   "feed": "Google News: U.S. grid operators",
+   "category": "Power / Utility",
+   "tags": [
+    "Power / Utility"
+   ],
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [
+    "ERCOT"
+   ],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "f3453873b17708fe",
+   "cluster_title": "ERCOT: Not enough power for all Texas data centers"
+  },
+  {
+   "id": "4c537318c6701e14",
+   "title": "Avista’s mystery data center customer’s plan was partly a ‘stab in the dark’",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRmxuTFg5ckN6ZDVVTGozV09fcURCMFc1a1piOVFzUGxhM1hPVlUyYTJOR3B0RFIyRjFjR0ptdksydlhBTU1kSEFsd0w4VGJLV1FObWhNUHh2YkpnZndyRklNNnYxRFVfcXFrT2xUaUxQQnZUTDlrS3FqUERYQVNDeUotY0YzNlM4TFdaRUNQdXd2NE0wWDNXb3psckxwU0I2?oc=5",
+   "source": "RANGE Media",
+   "published": "2026-12-12T00:38:20+00:00",
+   "feed": "Google News: Data center power",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "4c537318c6701e14",
+   "cluster_title": "Avista’s mystery data center customer’s plan was partly a ‘stab in the dark’"
   },
   {
    "id": "5f247f6a7527a2c9",
@@ -3311,6 +3398,30 @@
    "investment_usd_b": 3.0,
    "cluster_id": "e593877c031e5677",
    "cluster_title": "Amazon plans $3 billion data center campus in Sidney, Ohio"
+  },
+  {
+   "id": "bf1e83bb49b4fe40",
+   "title": "Fluidstack answers frequently asked questions about its Cameron County data center project",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV21Pc2htVDlKbmhxeWhjWVVUZHdsUkx6bkdCVXdxYUVpTWFLSHdSV2hkek5OQWVkTGxkMWJFZHBXd1kxM1N5WUtHd3VlcWlPLWJQci1zc2RPcW1Vc0pKMnNPcjNEVllFVWpQWDcyVEh5NWVEN1l6QUxQNVB5ZHVMVmpINzVTUjZlSkZnQVFCbmFWa25nNlJtNnlDcDF1WXhhbzN4d0xacUZseHNBSmJnbHNSUUtSWFRfa1YwVF9tSU5DS20ySGRkSzNJbjljOTQ?oc=5",
+   "source": "Rio Grande Guardian",
+   "published": "2026-12-11T14:31:55+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "General",
+   "tags": [],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [
+    "Fluidstack"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "bf1e83bb49b4fe40",
+   "cluster_title": "Fluidstack answers frequently asked questions about its Cameron County data center project"
   },
   {
    "id": "ed55d413bc8e33da",
@@ -29778,6 +29889,31 @@
    "suppliers": [],
    "cluster_id": "7c675d381a9e1238",
    "cluster_title": "Amazon, QTS nail down data center consent orders, agreements with Pennsylvania regulators"
+  },
+  {
+   "id": "4131f4ae52944482",
+   "title": "Data Center Liquid Cooling Market to Near $30B by 2030",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSzBkV0ZBVHlsUUJEMkJRYzdkT1o2RzM0Rk44dzg5d0lyQ1FwOWxaVmRjVlJVNGFtbm5mVHZjNXF2TWUxV2ZKdDJXa0llQTVTVGNLM0xjMFVhb0JpWFhiMlFtRDJJUjZvN0lOTVFmLWRsY3lLbUtEVDFLb3BpQnhKOGNlcThldld2?oc=5",
+   "source": "Dell'Oro Group",
+   "published": "2026-12-08T12:30:00+00:00",
+   "feed": "Google News: Data center",
+   "category": "Power / Utility",
+   "tags": [
+    "Power / Utility"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "investment_usd_b": 30.0,
+   "cluster_id": "4131f4ae52944482",
+   "cluster_title": "Data Center Liquid Cooling Market to Near $30B by 2030"
   },
   {
    "id": "34b6a54997447c5f",
