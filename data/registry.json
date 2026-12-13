@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-13T05:39:41+00:00",
- "count": 800,
- "visible": 646,
+ "updated": "2026-12-13T06:39:42+00:00",
+ "count": 801,
+ "visible": 647,
  "records": [
   {
    "id": "amazon-georgia",
@@ -19183,6 +19183,62 @@
    "builders": [],
    "suppliers": [],
    "name_hints": []
+  },
+  {
+   "id": "google-me-unnamed",
+   "name": "Google, Maine (site not yet named)",
+   "company": "Google",
+   "companies": [
+    "Google"
+   ],
+   "location": "Maine, US",
+   "state": "ME",
+   "county": null,
+   "city": null,
+   "lat": 45.4,
+   "lon": -69.2,
+   "precision": "state",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "umbrella": true,
+   "umbrella_company": "Google",
+   "news": [
+    {
+     "id": "0258971fc16a9fc9",
+     "title": "Proposed Jay data center would power AI company backed by Google and Blackstone",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa3JKMmxFQTRhSlpuRlVuSW9BNDBscUczVFlqS0QwZUF0ZHpmdUZwcXQyMm9xT25raU4ybHN6MllaQmp6eFEtYkZXTXhQY2l0SWtCa20zc2NKNW0tYWRBbElyNUR2WTEtb0VsTy1hVUJMQjJvRUlzUnJaaUFYLXphTGlKSXFvSkUwX2szSms1S0ZsU0Z3VWR6RWJFQVhyUkFMdnVJZm1lNTRPV3BpUmRhN1J6ek1CZw?oc=5",
+     "source": "Bangor Daily News",
+     "published": "2026-12-13T06:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "0258971fc16a9fc9"
+    }
+   ],
+   "first_seen": "2026-12-13T06:00:00+00:00",
+   "name_hints": [
+    "Jay Data Center"
+   ],
+   "utilities": [],
+   "investors": [
+    "Blackstone"
+   ],
+   "builders": [],
+   "suppliers": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-13T06:00:00+00:00",
+     "status": "Announced",
+     "headline_id": "0258971fc16a9fc9"
+    }
+   ],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": "2026-12-13T06:00:00+00:00",
+   "sources_count": 1,
+   "confidence": "low",
+   "hidden": false
   },
   {
    "id": "google-memphis-tn-2025",

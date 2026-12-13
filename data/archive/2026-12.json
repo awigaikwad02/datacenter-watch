@@ -39,8 +39,88 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 2710,
+ "count": 2713,
  "items": [
+  {
+   "id": "0258971fc16a9fc9",
+   "title": "Proposed Jay data center would power AI company backed by Google and Blackstone",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNa3JKMmxFQTRhSlpuRlVuSW9BNDBscUczVFlqS0QwZUF0ZHpmdUZwcXQyMm9xT25raU4ybHN6MllaQmp6eFEtYkZXTXhQY2l0SWtCa20zc2NKNW0tYWRBbElyNUR2WTEtb0VsTy1hVUJMQjJvRUlzUnJaaUFYLXphTGlKSXFvSkUwX2szSms1S0ZsU0Z3VWR6RWJFQVhyUkFMdnVJZm1lNTRPV3BpUmRhN1J6ek1CZw?oc=5",
+   "source": "Bangor Daily News",
+   "published": "2026-12-13T06:00:00+00:00",
+   "feed": "Google News: Data center announced",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Power / Utility",
+    "AI Infrastructure"
+   ],
+   "locations": [
+    {
+     "name": "Maine, US",
+     "lat": 45.4,
+     "lon": -69.2,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "ME"
+   ],
+   "state": "ME",
+   "county": null,
+   "location_precision": "source",
+   "companies": [
+    "Google"
+   ],
+   "utilities": [],
+   "investors": [
+    "Blackstone"
+   ],
+   "builders": [],
+   "suppliers": [],
+   "name_hint": "Jay Data Center",
+   "cluster_id": "0258971fc16a9fc9",
+   "cluster_title": "Proposed Jay data center would power AI company backed by Google and Blackstone"
+  },
+  {
+   "id": "6b10e63e2dac554a",
+   "title": "Two-Thirds of Planned Texas Data Centers Lack Customers, ERCOT Finds",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd21LQ1NPZFhsbUNiSEJUSnJnQVJ0S0JPM09WMDc4UkxnVnFYYmROMVpMeFJleXRPeUtYRGxIYUFwRnplcjl6c2F0RzhWbW1TZnZNSmJyOGl1bnhKanhneVdpVFBZMzMtMjFHRWtvTVN0azczMXNCc0xrbVdfT0NmeHVzY1ozUWtuNVFYT3FrOUdQUDdTcUZmM0publU?oc=5",
+   "source": "news.lavx.hu",
+   "published": "2026-12-13T04:11:22+00:00",
+   "feed": "Google News: U.S. grid operators",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Analysis / Opinion"
+   ],
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [
+    "ERCOT"
+   ],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "6b10e63e2dac554a",
+   "cluster_title": "Two-Thirds of Planned Texas Data Centers Lack Customers, ERCOT Finds"
+  },
   {
    "id": "77ed0ba935a47d5f",
    "title": "AI Data Center Builder Giga Energy Raises $465M to Deliver Turnkey Campuses in Nine Months",
@@ -18041,6 +18121,43 @@
    "name_hint": "West Virginia AI campus",
    "cluster_id": "fb5023e3771f3d13",
    "cluster_title": "Construction to temporarily pause at West Virginia data center campus amid financing delays"
+  },
+  {
+   "id": "75a39cce98134d19",
+   "title": "Samsung Electronics to acquire Wisconsin data center cooling tech company for $14.5B",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQa1F0NGxZRVBDbHZzaG5CVTI2OXQya1EtZkdkTVZzVlNhM1JfREliYUZZc2NNTHhDU0o2eFd1MkZSWnozeEhHOVlJeHV1SlRmMlZuQXNoTWk3bDhmc0lPMUluazVJd0VOVWtZZUc5Ym1iUFBHUW5relJueEFmb3dXN2pNd1hHT2NYZVloNTZfbnUxT05qV2tRMFRjcEJYVWtJS2FySndfRXlhVm44MDFMdjk2ZWpnNVdOZnQweVRVb0pNcHNpQ3o4OERkankweGRNZDJCUURmTjU4SWZLc081MnMtUEdQblNzM29wZ2JiMmVHaEJQOWE0UFRjUDdEZWxUMlZDcg?oc=5",
+   "source": "WXOW",
+   "published": "2026-12-10T01:30:00+00:00",
+   "feed": "Google News: Midwest",
+   "category": "Deals / Investment",
+   "tags": [
+    "Deals / Investment",
+    "Power / Utility"
+   ],
+   "locations": [
+    {
+     "name": "Wisconsin, US",
+     "lat": 44.6,
+     "lon": -89.9,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WI"
+   ],
+   "state": "WI",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "investment_usd_b": 14.5,
+   "cluster_id": "3f4ff568ad53e1c7",
+   "cluster_title": "Samsung Electronics to acquire Wisconsin data center cooling tech company for $14.5B"
   },
   {
    "id": "0e44f1d1258ac2c2",
