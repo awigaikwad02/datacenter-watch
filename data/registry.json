@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-13T03:38:01+00:00",
+ "updated": "2026-12-13T03:39:42+00:00",
  "count": 800,
  "visible": 646,
  "records": [
@@ -64147,7 +64147,7 @@
   },
   {
    "id": "site-walker-county-al-2026",
-   "name": "Walker County data center ($6B, proposed 2026)",
+   "name": "Project Flicker (Walker County)",
    "company": "",
    "companies": [],
    "location": "Walker County, Alabama, US",
@@ -64161,6 +64161,15 @@
    "verified": false,
    "notes": "",
    "news": [
+    {
+     "id": "1adbfd40ac75e825",
+     "title": "‘Project Flicker’: Walker County Commission approves development agreements for proposed $6 billion data center",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZVMzVUkzTzNCbGM2Wm1MeWFDa25ndkhROUVOajlNcEthS0JRZkdycHp2a1ZZa1JhZUFTU2hIb1RzWEhoWmo4VmdWZ3FjRXh0UWFQOVM5dHRZZkNMNDhaLTJLWTdPdGdVU3NXa3RiT1hGNEtVUUM1eUhBZmRUWVZoREZJNzRjT0RPUk5KdlBnNVlneUJTeDE0aUxxM0VSQkpKZHNGYTFudzV3YmgxZkt0MG5ZV1p3WTVtWERnVTVpcUhVby04M3Zpbk1SdEVGejRUOWc?oc=5",
+     "source": "WBRC",
+     "published": "2026-12-08T17:05:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "1adbfd40ac75e825"
+    },
     {
      "id": "d9da0a7213b6f117",
      "title": "Walker County Approves $6 Billion Data Center At Heritage Industrial Park",
@@ -64189,8 +64198,10 @@
      "cluster_id": "cadec52b8fa92b4d"
     }
    ],
-   "first_seen": "2026-12-09T17:00:23+00:00",
-   "name_hints": [],
+   "first_seen": "2026-12-08T17:05:00+00:00",
+   "name_hints": [
+    "Project Flicker"
+   ],
    "utilities": [],
    "investors": [],
    "builders": [],
@@ -64198,12 +64209,17 @@
    "status": "Announced",
    "status_history": [
     {
-     "date": "2026-12-09T17:00:23+00:00",
+     "date": "2026-12-08T17:05:00+00:00",
      "status": "Announced",
-     "headline_id": "d9da0a7213b6f117"
+     "headline_id": "1adbfd40ac75e825"
     }
    ],
    "events": [
+    {
+     "date": "2026-12-08T17:05:00+00:00",
+     "type": "Approval",
+     "headline_id": "1adbfd40ac75e825"
+    },
     {
      "date": "2026-12-09T17:00:23+00:00",
      "type": "Approval",
