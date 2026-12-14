@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-14T06:49:00+00:00",
+ "updated": "2026-12-14T07:48:59+00:00",
  "count": 801,
  "visible": 647,
  "records": [
@@ -7264,17 +7264,17 @@
   },
   {
    "id": "aws-cincinnati-oh-2026",
-   "name": "Amazon Trenton data center",
+   "name": "Amazon Sunbury data center",
    "company": "Amazon",
    "companies": [
     "Amazon"
    ],
-   "location": "Trenton, Ohio, US",
+   "location": "Sunbury, Ohio, US",
    "state": "OH",
    "county": null,
-   "city": "Trenton, Ohio, US",
-   "lat": 39.4809,
-   "lon": -84.4577,
+   "city": "Sunbury, Ohio, US",
+   "lat": 40.2426,
+   "lon": -82.8591,
    "precision": "city",
    "curated": false,
    "verified": false,
@@ -7704,6 +7704,12 @@
      "type": "Moved to Trenton",
      "headline_id": "478159911dcf2635",
      "from": "Sunbury, Ohio, US"
+    },
+    {
+     "date": "2026-12-14",
+     "type": "Moved to Sunbury",
+     "headline_id": "278c984acd35b46f",
+     "from": "Trenton, Ohio, US"
     }
    ],
    "capacity_mw": null,
@@ -7742,6 +7748,12 @@
      "type": "Moved to Trenton",
      "headline_id": "478159911dcf2635",
      "from": "Sunbury, Ohio, US"
+    },
+    {
+     "date": "2026-12-14",
+     "type": "Moved to Sunbury",
+     "headline_id": "278c984acd35b46f",
+     "from": "Trenton, Ohio, US"
     }
    ]
   },
