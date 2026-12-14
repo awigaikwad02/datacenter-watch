@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-14T21:54:24+00:00",
- "count": 802,
- "visible": 647,
+ "updated": "2026-12-14T22:54:24+00:00",
+ "count": 803,
+ "visible": 648,
  "records": [
   {
    "id": "amazon-georgia",
@@ -5412,6 +5412,64 @@
    "builders": [],
    "suppliers": [],
    "name_hints": []
+  },
+  {
+   "id": "anthropic-wv-unnamed",
+   "name": "Anthropic, West Virginia (site not yet named)",
+   "company": "Anthropic",
+   "companies": [
+    "Anthropic"
+   ],
+   "location": "West Virginia, US",
+   "state": "WV",
+   "county": null,
+   "city": null,
+   "lat": 38.6,
+   "lon": -80.6,
+   "precision": "state",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "umbrella": true,
+   "umbrella_company": "Anthropic",
+   "news": [
+    {
+     "id": "423f53978ff029e3",
+     "title": "What is Nscale? The London AI cloud company behind Anthropic's paused West Virginia data center",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNEpTemhWQmxHMzV0bDRlVXFkcU9VX0x5UmZiZ1dIT1pwYWlMVDY3REFLSE1hYmw5RzFoZ1pJb21XUGRFSE43UVJ4TGo2R0tpSzliWnJURDBTTWlpdzdrUFRzaGNYSDcwRW5XZFRLUHFtd2xfaUpRSWdBM09BQUtVQ2RpaGlKbmIzUEZDaUl1S1JVbmdjNnVlSzln?oc=5",
+     "source": "Nacionale",
+     "published": "2026-12-10T13:12:51+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "423f53978ff029e3"
+    }
+   ],
+   "first_seen": "2026-12-10T13:12:51+00:00",
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "name_hints": [],
+   "status": "Cancelled / Blocked",
+   "status_history": [
+    {
+     "date": "2026-12-10T13:12:51+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "423f53978ff029e3"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-10T13:12:51+00:00",
+     "type": "Cancelled",
+     "headline_id": "423f53978ff029e3"
+    }
+   ],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": "2026-12-10T13:12:51+00:00",
+   "sources_count": 1,
+   "confidence": "low",
+   "hidden": false
   },
   {
    "id": "apple-charlotte-nc-2025",
