@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-14T16:52:35+00:00",
+ "updated": "2026-12-14T17:52:32+00:00",
  "count": 801,
  "visible": 647,
  "records": [
@@ -31003,6 +31003,24 @@
      "published": "2026-12-14T12:40:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "cf7afd2aae14d8ff"
+    },
+    {
+     "id": "6e21819c0b7a111d",
+     "title": "OpenAI said to plan $8B Texas data center project",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRDhyZWg1UjJFTG92M1dWQUZBNGh1dGxFSVVfazhIWHRVMzQwNkhVUENLZHhYREUxY2VEWkN3ajJrOGM5REl3b3o5S3lMaUdFMXhHY2Q3eTJJMk9vWEJFTnJHVkdKdVd5aGN4VlI3Q1ZDUzQxRDVYRk1ialZtRzA5ZFQ0dWxnSjlSZElJN1hSR2hibGlfankydGpXUUxvZkNS?oc=5",
+     "source": "Breakingthenews.net",
+     "published": "2026-12-14T13:13:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "6e21819c0b7a111d"
+    },
+    {
+     "id": "c1f0fe127eff07fa",
+     "title": "What Is Project Primrose? OpenAI Plans Major New Texas Data Center",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdVhPZWl4dnFRMExOajkwTi1fYmJGRzBZR05hVElnNENLUnhQZFVtbkVPcExsX0F1b3RTNFByZ29RZXF1clBzcVU1TFlTWWtPeHdDV2ZwcUNWbGcxZ1ZLQW5WQW54MHZZR2VZUEo5eWswQkpEWWxQRWlwOURscEVhZjY4Wms3aEMtNmJUeV8zbUQ5RDg0SDJLdTdMQ0lXUjZu?oc=5",
+     "source": "Newsweek",
+     "published": "2026-12-14T16:54:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "6e21819c0b7a111d"
     }
    ],
    "first_seen": "2025-05-21T07:00:00+00:00",
@@ -31028,15 +31046,17 @@
     }
    ],
    "capacity_mw": 1400,
-   "investment_usd_b": null,
-   "last_news": "2026-12-14T12:40:00+00:00",
-   "sources_count": 6,
+   "investment_usd_b": 8.0,
+   "last_news": "2026-12-14T16:54:00+00:00",
+   "sources_count": 8,
    "confidence": "low",
    "hidden": false,
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "name_hints": []
+   "name_hints": [
+    "Project Primrose"
+   ]
   },
   {
    "id": "oppidan-chicago-il-2024",
