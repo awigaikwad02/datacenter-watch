@@ -58,8 +58,8 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-14T17:52:32+00:00",
- "count": 801,
+ "updated": "2026-12-14T18:52:34+00:00",
+ "count": 802,
  "visible": 647,
  "records": [
   {
@@ -30345,6 +30345,141 @@
    "name_hints": []
   },
   {
+   "id": "openai-eastland-county-tx-2026",
+   "name": "OpenAI Eastland County data center",
+   "company": "OpenAI",
+   "companies": [
+    "OpenAI"
+   ],
+   "location": "Eastland County, Texas, US",
+   "state": "TX",
+   "county": "Eastland County, Texas, US",
+   "city": null,
+   "lat": 32.327,
+   "lon": -98.832,
+   "precision": "county",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "bc9ddbce51bc816f",
+     "title": "Watch Crusoe Enters Second Phase of Building an OpenAI Texas Data Center",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3F2bEhON0toRW5zRXhCdzZZUXVlM1NQc3N5SEhpdUdPTkI4VTA4R2k1N0pxcTRLV3FFOHZ4eU1SSktScEpaTTRjb3RFZnU0UUZud2c0d3RlWHRXUTJaT2g2dnYzMHdXLWxiLWRkVWRsdFRVTTdXQzNkWDI0MlkwVmY0aWlMeHVObExxTTVXUmo4WE8tNEZv?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2025-05-21T07:00:00+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "bc9ddbce51bc816f"
+    },
+    {
+     "id": "501bd68788e8134a",
+     "title": "OpenAI CEO Sam Altman shares video of AI data center in Texas, plans 5 more",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSF9EQnRrb3lpTmdaZ3lERWJBLTR6dE12WkxJYVY2YzFFcXU4bl9IZk9tNUFwZlRwTkR3RVpkd2tibDU3WWp0OE1WTDBYMUFHbmhIajZCMlZxczdjVWN5V0VucFVOTFRBQVFrUzBweVdxelhLNXFaSlQ4ejdUMU1Udm9ScjlkcDN6VUpDRHp5OXhuWGhQVk5tYkpWNkJzZVNWYnQ2Q1pHd21MU2QyS0RkNG5ZWWctRUNfa281QmdRczFxaE5uNTdvRXY4a2pzc2tsLWxBeTAyOVlueFdTQmVwV3JuQmE0MTZZaW05bkp30gHzAUFVX3lxTE9GNlVMUmJDWHRxZTQ4Qk15eDdNdWI0OGd6d3hyVmRXUTFPMWhDUHd6YzQ4QTl2ek9TUTRDMTVfcjRMRHVra2VYdmZBSFEwSjBUYWF3aXFiQVZGU0NyU2ZjakM1SzFRVlY0RDBodk12bnN3VXpfUHFDang5eEVIckFOdUFMdXFQQ08xTHl3SVdJS1lvT2NTYmtJSk1vbGlpa29tdm1jOWZkVXNkQTZmN3VfQXJ0M3VNWlhFd05ZdmtZdjk4clhfemJIcjdfTGlHUWpaeG5FMXpIWlpHUzVObFNSZWZadVBwV3ljSGVia2RhdUJZOA?oc=5",
+     "source": "The Times of India",
+     "published": "2025-09-24T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "c48a2298db9e2449"
+    },
+    {
+     "id": "69f52cf0e3548f8b",
+     "title": "Vantage breaks ground on Texas gigawatt data center campus for OpenAI",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHY3SFE3bUc1MHo5d1Y1TnBWQnIwc3hnQ2MtOFg5RnpVbFlOSzVkR0NfbllBR2hkVXRQQ3hscWMzakpjSlBIMEVCYndPY21lOUR1LTYyX0dRaUJSa2lQOUE5ZjAtc3FKbHV2WFBVQUdlMWw1X1lMaEwxUjZQY3pIZjVSQTZkRi1pZFdzV1RWX3V4cVVlY0V0RndUU01peFd4R3E1M0ZFcmJJM0QxQ0RFSHBEUQ?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2025-12-15T08:00:00+00:00",
+     "stage_signal": "Under construction",
+     "cluster_id": "69f52cf0e3548f8b"
+    },
+    {
+     "id": "19ddb5ee955e2ee1",
+     "title": "Vantage Data Centers breaks ground on data center campus in Texas",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPektqOERQdzVTUFdJVzlHYXhLdGN4YVFvRk9sbVlUWEVNX2FrRDFJbFBqRjdtdmV1b3FmUmJWQ2cxaUJWME5fRHNDNGNMdGUtemlNeVVBN19NUlBMRDlmZFJQQnNzX2toSVN1OE1vVmltZ2FHc28zNVVMR1lUNUlHSzhZUlgzQlI4OEE?oc=5",
+     "source": "W.Media",
+     "published": "2025-12-16T08:00:00+00:00",
+     "stage_signal": "Under construction",
+     "cluster_id": "69f52cf0e3548f8b"
+    },
+    {
+     "id": "4401f9df103d2954",
+     "title": "Vantage Breaks Ground on 1.4GW Texas Data Center for OpenAI",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSkZSTUh3YS0zM0l6UTdSMzdOVW1QYUFEWUNqN0dyM3poYU9LSzdvbHZEYUxYc2NjSllZd1ZHOURGczFVZ0Q2WHJBbDZUYlpKODVyWlY3blZMdTNWZGVFLXFIeHRjXzRTWGNEQW9ySWhoSVJycVU1S3pBZmlYc09nTjRQN1RjMWVQWl9sbWV3aFo4aVdjQ2xUWklCdnpSMkU?oc=5",
+     "source": "Construction Owners",
+     "published": "2025-12-16T08:00:00+00:00",
+     "stage_signal": "Under construction",
+     "cluster_id": "69f52cf0e3548f8b"
+    },
+    {
+     "id": "93e5e16b038d667e",
+     "title": "OpenAI proposes two data centers near Carbon, drawing mixed reactions in Eastland County",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOUFOSnZKTUcyWmtyMmFjc1F4UTRUaEJMeklKYVBYWl94ZVViYy02V1FobHp0M3BVYWlkdzY5aXlWRXJxcmwwSFFvQk83dnNRMWZUVDJSZkNFQWQ5UWFNU1YyOVFubUN0a2F0ZzBfNnNjX04yVDFwR21KQjlqdmtDVDJMNGhmS1l6WmJMTUVfUUlrT0tlUjVkMmQ2OG5uOEpHNndjeGFBV3B0d19LVXJRdXRGRGFJQQ?oc=5",
+     "source": "KTXS",
+     "published": "2026-12-09T04:15:43+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "93e5e16b038d667e"
+    },
+    {
+     "id": "cf7afd2aae14d8ff",
+     "title": "Exclusive: OpenAI plans new Texas data centers on land owned by billionaire fracking family",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaGNCdGF6eF92MGdKUmZRQ2ltMlpoV2J6N2ZIdmJncHU4MlFjcGM3c3gtZUlxTnQ1WTc0NWVsTThudHRhNG40OW9VMXdvNFN6X09zcmNhOXFnRDJ4TW1oOElWbzlFWFRMTDZKaXc0TXpVWTlnci1KVDZCVHphdnZfWldDREJPQ3k0TExta3d0V1p0djhrc0xCRkZYbDh3NHJqNFdZdHJ2S1liYkpwU2lWVHY2X3RwX3h0UGRSVjRFcGo?oc=5",
+     "source": "Semafor",
+     "published": "2026-12-14T12:40:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "cf7afd2aae14d8ff"
+    },
+    {
+     "id": "6e21819c0b7a111d",
+     "title": "OpenAI said to plan $8B Texas data center project",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRDhyZWg1UjJFTG92M1dWQUZBNGh1dGxFSVVfazhIWHRVMzQwNkhVUENLZHhYREUxY2VEWkN3ajJrOGM5REl3b3o5S3lMaUdFMXhHY2Q3eTJJMk9vWEJFTnJHVkdKdVd5aGN4VlI3Q1ZDUzQxRDVYRk1ialZtRzA5ZFQ0dWxnSjlSZElJN1hSR2hibGlfankydGpXUUxvZkNS?oc=5",
+     "source": "Breakingthenews.net",
+     "published": "2026-12-14T13:13:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "6e21819c0b7a111d"
+    },
+    {
+     "id": "c1f0fe127eff07fa",
+     "title": "What Is Project Primrose? OpenAI Plans Major New Texas Data Center",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdVhPZWl4dnFRMExOajkwTi1fYmJGRzBZR05hVElnNENLUnhQZFVtbkVPcExsX0F1b3RTNFByZ29RZXF1clBzcVU1TFlTWWtPeHdDV2ZwcUNWbGcxZ1ZLQW5WQW54MHZZR2VZUEo5eWswQkpEWWxQRWlwOURscEVhZjY4Wms3aEMtNmJUeV8zbUQ5RDg0SDJLdTdMQ0lXUjZu?oc=5",
+     "source": "Newsweek",
+     "published": "2026-12-14T16:54:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "6e21819c0b7a111d"
+    }
+   ],
+   "first_seen": "2025-05-21T07:00:00+00:00",
+   "name_hints": [
+    "Project Primrose"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Under construction",
+   "status_history": [
+    {
+     "date": "2025-05-21T07:00:00+00:00",
+     "status": "Announced",
+     "headline_id": "bc9ddbce51bc816f"
+    },
+    {
+     "date": "2025-12-15T08:00:00+00:00",
+     "status": "Under construction",
+     "headline_id": "69f52cf0e3548f8b"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-05-21T07:00:00+00:00",
+     "type": "Expansion",
+     "headline_id": "bc9ddbce51bc816f"
+    }
+   ],
+   "capacity_mw": 1400,
+   "investment_usd_b": 8.0,
+   "last_news": "2026-12-14T16:54:00+00:00",
+   "sources_count": 9,
+   "confidence": "high",
+   "hidden": false
+  },
+  {
    "id": "openai-effingham-county-ga-2026",
    "name": "OpenAI Effingham County data center",
    "company": "OpenAI",
@@ -30949,114 +31084,25 @@
    "notes": "",
    "umbrella": true,
    "umbrella_company": "OpenAI",
-   "news": [
-    {
-     "id": "bc9ddbce51bc816f",
-     "title": "Watch Crusoe Enters Second Phase of Building an OpenAI Texas Data Center",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ3F2bEhON0toRW5zRXhCdzZZUXVlM1NQc3N5SEhpdUdPTkI4VTA4R2k1N0pxcTRLV3FFOHZ4eU1SSktScEpaTTRjb3RFZnU0UUZud2c0d3RlWHRXUTJaT2g2dnYzMHdXLWxiLWRkVWRsdFRVTTdXQzNkWDI0MlkwVmY0aWlMeHVObExxTTVXUmo4WE8tNEZv?oc=5",
-     "source": "Bloomberg.com",
-     "published": "2025-05-21T07:00:00+00:00",
-     "stage_signal": "Expansion",
-     "cluster_id": "bc9ddbce51bc816f"
-    },
-    {
-     "id": "501bd68788e8134a",
-     "title": "OpenAI CEO Sam Altman shares video of AI data center in Texas, plans 5 more",
-     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSF9EQnRrb3lpTmdaZ3lERWJBLTR6dE12WkxJYVY2YzFFcXU4bl9IZk9tNUFwZlRwTkR3RVpkd2tibDU3WWp0OE1WTDBYMUFHbmhIajZCMlZxczdjVWN5V0VucFVOTFRBQVFrUzBweVdxelhLNXFaSlQ4ejdUMU1Udm9ScjlkcDN6VUpDRHp5OXhuWGhQVk5tYkpWNkJzZVNWYnQ2Q1pHd21MU2QyS0RkNG5ZWWctRUNfa281QmdRczFxaE5uNTdvRXY4a2pzc2tsLWxBeTAyOVlueFdTQmVwV3JuQmE0MTZZaW05bkp30gHzAUFVX3lxTE9GNlVMUmJDWHRxZTQ4Qk15eDdNdWI0OGd6d3hyVmRXUTFPMWhDUHd6YzQ4QTl2ek9TUTRDMTVfcjRMRHVra2VYdmZBSFEwSjBUYWF3aXFiQVZGU0NyU2ZjakM1SzFRVlY0RDBodk12bnN3VXpfUHFDang5eEVIckFOdUFMdXFQQ08xTHl3SVdJS1lvT2NTYmtJSk1vbGlpa29tdm1jOWZkVXNkQTZmN3VfQXJ0M3VNWlhFd05ZdmtZdjk4clhfemJIcjdfTGlHUWpaeG5FMXpIWlpHUzVObFNSZWZadVBwV3ljSGVia2RhdUJZOA?oc=5",
-     "source": "The Times of India",
-     "published": "2025-09-24T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "c48a2298db9e2449"
-    },
-    {
-     "id": "69f52cf0e3548f8b",
-     "title": "Vantage breaks ground on Texas gigawatt data center campus for OpenAI",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMHY3SFE3bUc1MHo5d1Y1TnBWQnIwc3hnQ2MtOFg5RnpVbFlOSzVkR0NfbllBR2hkVXRQQ3hscWMzakpjSlBIMEVCYndPY21lOUR1LTYyX0dRaUJSa2lQOUE5ZjAtc3FKbHV2WFBVQUdlMWw1X1lMaEwxUjZQY3pIZjVSQTZkRi1pZFdzV1RWX3V4cVVlY0V0RndUU01peFd4R3E1M0ZFcmJJM0QxQ0RFSHBEUQ?oc=5",
-     "source": "Data Center Dynamics",
-     "published": "2025-12-15T08:00:00+00:00",
-     "stage_signal": "Under construction",
-     "cluster_id": "69f52cf0e3548f8b"
-    },
-    {
-     "id": "19ddb5ee955e2ee1",
-     "title": "Vantage Data Centers breaks ground on data center campus in Texas",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPektqOERQdzVTUFdJVzlHYXhLdGN4YVFvRk9sbVlUWEVNX2FrRDFJbFBqRjdtdmV1b3FmUmJWQ2cxaUJWME5fRHNDNGNMdGUtemlNeVVBN19NUlBMRDlmZFJQQnNzX2toSVN1OE1vVmltZ2FHc28zNVVMR1lUNUlHSzhZUlgzQlI4OEE?oc=5",
-     "source": "W.Media",
-     "published": "2025-12-16T08:00:00+00:00",
-     "stage_signal": "Under construction",
-     "cluster_id": "69f52cf0e3548f8b"
-    },
-    {
-     "id": "4401f9df103d2954",
-     "title": "Vantage Breaks Ground on 1.4GW Texas Data Center for OpenAI",
-     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSkZSTUh3YS0zM0l6UTdSMzdOVW1QYUFEWUNqN0dyM3poYU9LSzdvbHZEYUxYc2NjSllZd1ZHOURGczFVZ0Q2WHJBbDZUYlpKODVyWlY3blZMdTNWZGVFLXFIeHRjXzRTWGNEQW9ySWhoSVJycVU1S3pBZmlYc09nTjRQN1RjMWVQWl9sbWV3aFo4aVdjQ2xUWklCdnpSMkU?oc=5",
-     "source": "Construction Owners",
-     "published": "2025-12-16T08:00:00+00:00",
-     "stage_signal": "Under construction",
-     "cluster_id": "69f52cf0e3548f8b"
-    },
-    {
-     "id": "cf7afd2aae14d8ff",
-     "title": "Exclusive: OpenAI plans new Texas data centers on land owned by billionaire fracking family",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaGNCdGF6eF92MGdKUmZRQ2ltMlpoV2J6N2ZIdmJncHU4MlFjcGM3c3gtZUlxTnQ1WTc0NWVsTThudHRhNG40OW9VMXdvNFN6X09zcmNhOXFnRDJ4TW1oOElWbzlFWFRMTDZKaXc0TXpVWTlnci1KVDZCVHphdnZfWldDREJPQ3k0TExta3d0V1p0djhrc0xCRkZYbDh3NHJqNFdZdHJ2S1liYkpwU2lWVHY2X3RwX3h0UGRSVjRFcGo?oc=5",
-     "source": "Semafor",
-     "published": "2026-12-14T12:40:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "cf7afd2aae14d8ff"
-    },
-    {
-     "id": "6e21819c0b7a111d",
-     "title": "OpenAI said to plan $8B Texas data center project",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRDhyZWg1UjJFTG92M1dWQUZBNGh1dGxFSVVfazhIWHRVMzQwNkhVUENLZHhYREUxY2VEWkN3ajJrOGM5REl3b3o5S3lMaUdFMXhHY2Q3eTJJMk9vWEJFTnJHVkdKdVd5aGN4VlI3Q1ZDUzQxRDVYRk1ialZtRzA5ZFQ0dWxnSjlSZElJN1hSR2hibGlfankydGpXUUxvZkNS?oc=5",
-     "source": "Breakingthenews.net",
-     "published": "2026-12-14T13:13:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "6e21819c0b7a111d"
-    },
-    {
-     "id": "c1f0fe127eff07fa",
-     "title": "What Is Project Primrose? OpenAI Plans Major New Texas Data Center",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdVhPZWl4dnFRMExOajkwTi1fYmJGRzBZR05hVElnNENLUnhQZFVtbkVPcExsX0F1b3RTNFByZ29RZXF1clBzcVU1TFlTWWtPeHdDV2ZwcUNWbGcxZ1ZLQW5WQW54MHZZR2VZUEo5eWswQkpEWWxQRWlwOURscEVhZjY4Wms3aEMtNmJUeV8zbUQ5RDg0SDJLdTdMQ0lXUjZu?oc=5",
-     "source": "Newsweek",
-     "published": "2026-12-14T16:54:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "6e21819c0b7a111d"
-    }
-   ],
+   "news": [],
    "first_seen": "2025-05-21T07:00:00+00:00",
    "utilities": [],
-   "status": "Under construction",
-   "status_history": [
-    {
-     "date": "2025-05-21T07:00:00+00:00",
-     "status": "Announced",
-     "headline_id": "bc9ddbce51bc816f"
-    },
-    {
-     "date": "2025-12-15T08:00:00+00:00",
-     "status": "Under construction",
-     "headline_id": "69f52cf0e3548f8b"
-    }
-   ],
-   "events": [
-    {
-     "date": "2025-05-21T07:00:00+00:00",
-     "type": "Expansion",
-     "headline_id": "bc9ddbce51bc816f"
-    }
-   ],
-   "capacity_mw": 1400,
-   "investment_usd_b": 8.0,
-   "last_news": "2026-12-14T16:54:00+00:00",
-   "sources_count": 8,
+   "status": "Announced",
+   "status_history": [],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": null,
+   "sources_count": 0,
    "confidence": "low",
-   "hidden": false,
+   "hidden": true,
    "investors": [],
    "builders": [],
    "suppliers": [],
    "name_hints": [
     "Project Primrose"
-   ]
+   ],
+   "merged_into": "openai-eastland-county-tx-2026"
   },
   {
    "id": "oppidan-chicago-il-2024",
