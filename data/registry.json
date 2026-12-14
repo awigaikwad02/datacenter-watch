@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-14T20:54:24+00:00",
+ "updated": "2026-12-14T21:54:24+00:00",
  "count": 802,
  "visible": 647,
  "records": [
@@ -31419,23 +31419,37 @@
      "published": "2026-04-21T07:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "d5d26ec10f80693e"
+    },
+    {
+     "id": "c28385e7cd427aae",
+     "title": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdUhrQXdkSmNEV0doQWxYc3V5V0x5bHRxYmF6YnJPRThWM3BCaUlIS0Z2aVJJWlJGanM0c05CeW5VSUdOalFEcGNCOENCQ2E2eWs1dTRmSEt5anA5VUM5S1Z1T3Zqb3hyMjQ4Z001M0gwZkVnZEhuNERkbnNRODE0QVVrNXJlSXU5Vkl6T3hSa3JlN1hkWVpmYVF6Yk5zaDI4RmtqY0YtU1NpenBTdzJZ?oc=5",
+     "source": "WSJ",
+     "published": "2026-12-14T21:24:00+00:00",
+     "stage_signal": "Operational",
+     "cluster_id": "c28385e7cd427aae"
     }
    ],
    "first_seen": "2026-04-21T07:00:00+00:00",
    "utilities": [],
-   "status": "Announced",
+   "status": "Operational",
    "status_history": [
     {
      "date": "2026-04-21T07:00:00+00:00",
      "status": "Announced",
      "headline_id": "d5d26ec10f80693e"
+    },
+    {
+     "date": "2026-12-14T21:24:00+00:00",
+     "status": "Operational",
+     "headline_id": "c28385e7cd427aae"
     }
    ],
    "events": [],
    "capacity_mw": null,
    "investment_usd_b": 2.0,
-   "last_news": "2026-04-21T07:00:00+00:00",
-   "sources_count": 1,
+   "last_news": "2026-12-14T21:24:00+00:00",
+   "sources_count": 2,
    "confidence": "low",
    "hidden": false,
    "investors": [],
@@ -41673,6 +41687,15 @@
      "published": "2026-12-10T02:19:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "e75e572c5f2abc10"
+    },
+    {
+     "id": "546458a9e8265c8d",
+     "title": "Hundreds turn out for Cochise County Planning and Zoning Commission meeting on SpaceX data center",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZXlJb052cjFRcTFNR1lEcE81c2ZhV3JwODFfTWRubldBNkRHSTE5ZUEzdmk2OWcyMnlrMFlHTUNoenNScXVmVnZXZThSVFVSMjk5eUdMcVZIdmJxTzZ4Z0M3Wk9tQUMxeGNmckNkenZ2VWlva0hIZHBjNDEtUkM2X0ln?oc=5",
+     "source": "Arizona Daily Star",
+     "published": "2026-12-10T04:01:08+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "7e4ff6d7eae59fe0"
     },
     {
      "id": "0fbea57bf2a856f1",
