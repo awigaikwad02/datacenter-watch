@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-15T09:58:06+00:00",
+ "updated": "2026-12-15T10:58:08+00:00",
  "count": 804,
  "visible": 649,
  "records": [
@@ -138,6 +138,15 @@
      "published": "2025-04-07T07:00:00+00:00",
      "stage_signal": "Expansion",
      "cluster_id": "8d09fc31033c3e02"
+    },
+    {
+     "id": "c5bc3b8e8b553f9b",
+     "title": "Maiden officials to hold public hearing on proposed Apple data center expansion",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMlItY2doYlNBZXpSTGRCc0tlZ2NyVWZvaTBMdVpjbHYxRlZjVmRQcUxMdWRUSWVvM1VtMHZmWnZIU0JhaVhuWU9WTnhIMnc1OGxHZUxVSXRQRGUzRzBaYy1Bcnk1T19jS0VQWHFJRDJ5QklUbTNrbW84MFpFeVhaRXhfX3RKUWtJbjlXQy1TNlRneENRY3I4SW1jbjduTGJhaUg5M1RTMXNJLUNWR3NQajk0N2dpbDE4M20zWTV1UlRCa2wxNC1UUmVYUF9xVWk40gHkAUFVX3lxTFB2QzdHdEprbzRQcE4yc0o5aFo1ZkVoUHJDNHZ5YVVSSmZfd0xYcGpWdmVwQ1pubG1SanVnb0kxX3RXZGFMa3NoWUh2NmFTelkwUlJtLTlvUjI2ZzNHalNFZzROdGJEY3VweGFZSEpsV1R2Nm14bU9JVGJCM0ZLNWptQlp3Ulh6X2hOaVFSZFA1NGlKNnpreUpYdUppa1A0eVo4Nmg1YmxJdEJlYXJBNWM3M3JGQ1N2cmtITkxkQ3piLXoyUGFpZ0xlTVM5eGk0NVk4QTlGaUd2UTI0Wjd3b3l3ZUlteQ?oc=5",
+     "source": "WSOC TV",
+     "published": "2026-12-14T16:13:37+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "c5bc3b8e8b553f9b"
     }
    ],
    "first_seen": "2025-02-24T08:00:00+00:00",
@@ -181,12 +190,17 @@
      "date": "2025-04-07T07:00:00+00:00",
      "type": "Expansion",
      "headline_id": "8d09fc31033c3e02"
+    },
+    {
+     "date": "2026-12-14T16:13:37+00:00",
+     "type": "Expansion",
+     "headline_id": "c5bc3b8e8b553f9b"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": 0.175,
-   "last_news": "2025-04-07T07:00:00+00:00",
-   "sources_count": 3,
+   "last_news": "2026-12-14T16:13:37+00:00",
+   "sources_count": 4,
    "confidence": "high",
    "hidden": false,
    "imported": "2026-10-26",
@@ -5351,6 +5365,15 @@
      "published": "2026-07-06T07:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "3d0203f3486e1413"
+    },
+    {
+     "id": "fa1a1c11c3c3a625",
+     "title": "TeraWulf Plans $5.25B Bond for Anthropic Kentucky Data Center",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjhtWThRSTZIcDNKc1hWdFp4S2I4RUtoVjI5NU9nOElYdnZuSUxPWjF6R1dEbG5GX2hObHRpV2g4TTJDazBmT3d3VEtudzZudnYtaU5RZFdFMk9odlY4NEF5cU91ZkF2aVpkMGsyZEpOS2k0VGZtTFdFcWVVNUJCSTB0MmVTZi1nMXpsdVpB?oc=5",
+     "source": "TheEnergyMag",
+     "published": "2026-12-14T12:27:13+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "fa1a1c11c3c3a625"
     }
    ],
    "first_seen": "2026-07-06T07:00:00+00:00",
@@ -5365,9 +5388,9 @@
    ],
    "events": [],
    "capacity_mw": null,
-   "investment_usd_b": null,
-   "last_news": "2026-07-06T07:00:00+00:00",
-   "sources_count": 1,
+   "investment_usd_b": 5.25,
+   "last_news": "2026-12-14T12:27:13+00:00",
+   "sources_count": 2,
    "confidence": "low",
    "hidden": false,
    "investors": [],
