@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-15T18:01:55+00:00",
+ "updated": "2026-12-15T19:02:12+00:00",
  "count": 805,
- "visible": 649,
+ "visible": 647,
  "records": [
   {
    "id": "amazon-georgia",
@@ -8039,22 +8039,31 @@
   },
   {
    "id": "aws-hermiston-or-2026",
-   "name": "Amazon Hermiston data center",
+   "name": "Amazon Walla Walla data center",
    "company": "Amazon",
    "companies": [
     "Amazon"
    ],
-   "location": "Hermiston, Oregon, US",
-   "state": "OR",
+   "location": "Walla Walla, Washington, US",
+   "state": "WA",
    "county": null,
-   "city": "Hermiston, Oregon, US",
-   "lat": 45.84,
-   "lon": -119.29,
+   "city": "Walla Walla, Washington, US",
+   "lat": 46.0646,
+   "lon": -118.343,
    "precision": "city",
    "curated": false,
    "verified": false,
    "notes": "",
    "news": [
+    {
+     "id": "54bf5c281b75cf79",
+     "title": "$4.8bn data center campus proposed in Walla Walla, Washington",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM0tITjFSUjlBU2M5cXVjU29nd3FObVNpQXU2RUdiQUM3OFlfNjNyT0VHNE1KMENuM0s4cUV0c0xKMmhDV05fYkhyT1A0YXdEZU5NMlNDaWNpNEhxdTl3eDRIemlDaGdfQldTZXJXSFdJaDZzUnFPUXBncEpyZ09ZQW9pOXpLSTZxUnE4b09MaGZTdzZ6M2RiQk5mMWtRc0piamdpVw?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2024-10-22T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "54bf5c281b75cf79"
+    },
     {
      "id": "ce259fd69e9e3e64",
      "title": "Amazon plans to power Eastern Oregon data centers with nuclear reactors - Oregon Public Broadcasting - OPB",
@@ -8063,6 +8072,15 @@
      "published": "2024-10-23T07:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "ce259fd69e9e3e64"
+    },
+    {
+     "id": "b42c8fa202a7c7de",
+     "title": "Port of Walla Walla to move forward with proposed data centers",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM3Q2Q0hpYjFVcDJ6OWU3Zk53M0xHR2FuMVJ6N0Z1eXk2X2p2Mk9DMnlsM1g4ejBRdkZZUWRvMVpVbHBjeDN1SmVXc2Y0a19XTWJaTUJGOWpsWFNWQW5ydXhtMkNDSG54TnFsSzZQYmpEOWpuV3dVaUF4TmhnUHBfdjVDamZuYS1JRHZCNmhmYS10d2c1X3FLTQ?oc=5",
+     "source": "Elkhorn Media Group",
+     "published": "2024-10-25T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "b42c8fa202a7c7de"
     },
     {
      "id": "d7a0061fdef00ed1",
@@ -8083,6 +8101,24 @@
      "cluster_id": "9d30d5fbc245f255"
     },
     {
+     "id": "4c5172dd6bbf67d5",
+     "title": "VIDEO: Amazon plans to build large A.I. data center",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVDRIZ3Zvd242SzJsbnZYTUtsNWs2VnM0ODAxYjdvSmQ5SXd5Y1g1YnZTR2F0VDN3RkJiVkJtRnREVTU4bG9KUzV3SzE4YllXblVNYnNwSmNvbVJBUGk1c1NOZFVrbWtXbk5rMXRFejk0Y21uVUh4Wms2MERMVXluMmY4aktSUzh5bEtBbTBRR2RYVXEyMURnWkp2OGxueGNsSlN2ekpCUE1pM3ZUUFhOdV8xREYwY1k?oc=5",
+     "source": "KIRO 7 News Seattle",
+     "published": "2026-08-11T18:54:14+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "4c5172dd6bbf67d5"
+    },
+    {
+     "id": "10e800662c5d6e77",
+     "title": "Activists are trying to kill an Amazon data center plan in Walla Walla",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVVpZNFE0aWNwRmROeVJES3dRS1hpREd3a25XTGU3Tnc4QUNoYmdSU09Pdl94ZnNWbk1yTFJCcVRZNlZ5UFJlNEVIOVJOM1ZrampuVEVvU0k2aXJjNXM4dFMtRjdYSDB0X1pvNVlHcjhsUDdza2E3UHNNWW5jaWlyeUtJXzZrRVJLeXg3ZXdud01YdHV0QmlKMmpXUXhDS3lISnVNZ2I2SkhhdnRiMWUw?oc=5",
+     "source": "Seattle Red",
+     "published": "2026-10-08T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "10e800662c5d6e77"
+    },
+    {
      "id": "3fab5479444c53df",
      "title": "Protesters rally in Walla Walla to fight Amazon’s plan for $5 billion data center",
      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdzNJWGw4c05yS0xUTWNwNTg4MnZsY2YxTHlEekcyVDdxclZZeXhwaDB6dnB4ZUNJSTl1NWlrUHYtYmc4S254b2MzdWlaVnl2QkdZSW1jdzROVldoa0ZMem9hUzI0N2FUMWxsMUI5azh3aDdzbnhxY0JVcmNNWldxVFVRYmVhLTlCMUpyemNqWU4yR0N6S0wxc3RiVWFWQWRtZlZsQm9ZU0k3S19tMFdVSnVSc01ScDBpbGtFTnYwRHhUT3pnaWxOaWpDcFBxd3M?oc=5",
@@ -8101,6 +8137,15 @@
      "cluster_id": "85223e34a811f3d8"
     },
     {
+     "id": "4fc38b45d656eebd",
+     "title": "Walla Walla reacts to data center plans",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRDhyS2ZvQkRfZ0hjLWlyZnFEQnNtTk5xUGpDcmNYLWprR0FMYnFrV0dES28wLTJ1Q1BpRHY2ODlIb2hXQlhPWGFxSUgzcFFlODEtdGkwbUhoeDNQQUJZOHNFSGMzNVN4WjQxdVprTE12ZDRkTWR1cmhCQms3bjJfNDNfSTJPRm5OTm9ZTm5DSVdmVVVCSU1LSEFTdDBxZElEWWdhLS1XejljUVBFem9yMWIwNDF3OVlUYXAwZi1CTlZ1QklyV0pR?oc=5",
+     "source": "AppleValleyNewsNow.com",
+     "published": "2026-11-10T19:27:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "4fc38b45d656eebd"
+    },
+    {
      "id": "4473e3c679a64bca",
      "title": "Hermiston council approves its first agreement with Amazon for new data center",
      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQjRNTlZ6R3BjNmRtbm1yRER2SURSay01Q21aOXAtcXQyQkNVSlVOZElSTUVGZ2JjbTVoeWtvU2NydHRQcmZmZzRuYjZrSW5WeVlITHRPb0dZTTcwLUlJMTA1bkV3a0x5T1RHbE1GS1hIYUdfaTdSYzl2R0JLZ1JjdEoySVNMcTM4bTQ0cHE5bjJ4VGFQQkNuc0dTbE9qMEVvenFDRFkzVkFwMU9Qb0E?oc=5",
@@ -8110,7 +8155,7 @@
      "cluster_id": "4473e3c679a64bca"
     }
    ],
-   "first_seen": "2024-10-23T07:00:00+00:00",
+   "first_seen": "2024-10-22T07:00:00+00:00",
    "name_hints": [],
    "utilities": [],
    "investors": [],
@@ -8119,9 +8164,9 @@
    "status": "Cancelled / Blocked",
    "status_history": [
     {
-     "date": "2024-10-23T07:00:00+00:00",
+     "date": "2024-10-22T07:00:00+00:00",
      "status": "Announced",
-     "headline_id": "ce259fd69e9e3e64"
+     "headline_id": "54bf5c281b75cf79"
     },
     {
      "date": "2026-10-19T12:02:00+00:00",
@@ -8144,14 +8189,28 @@
      "date": "2026-12-15T14:31:29+00:00",
      "type": "Approval",
      "headline_id": "4473e3c679a64bca"
+    },
+    {
+     "date": "2026-12-15",
+     "type": "Moved to Walla Walla",
+     "headline_id": "3fab5479444c53df",
+     "from": "Hermiston, Oregon, US"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": 5.0,
    "last_news": "2026-12-15T14:31:29+00:00",
-   "sources_count": 4,
+   "sources_count": 8,
    "confidence": "high",
-   "hidden": false
+   "hidden": false,
+   "location_events": [
+    {
+     "date": "2026-12-15",
+     "type": "Moved to Walla Walla",
+     "headline_id": "3fab5479444c53df",
+     "from": "Hermiston, Oregon, US"
+    }
+   ]
   },
   {
    "id": "aws-in-unnamed",
@@ -9296,36 +9355,11 @@
    "curated": false,
    "verified": false,
    "notes": "",
-   "news": [
-    {
-     "id": "4c5172dd6bbf67d5",
-     "title": "VIDEO: Amazon plans to build large A.I. data center",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVDRIZ3Zvd242SzJsbnZYTUtsNWs2VnM0ODAxYjdvSmQ5SXd5Y1g1YnZTR2F0VDN3RkJiVkJtRnREVTU4bG9KUzV3SzE4YllXblVNYnNwSmNvbVJBUGk1c1NOZFVrbWtXbk5rMXRFejk0Y21uVUh4Wms2MERMVXluMmY4aktSUzh5bEtBbTBRR2RYVXEyMURnWkp2OGxueGNsSlN2ekpCUE1pM3ZUUFhOdV8xREYwY1k?oc=5",
-     "source": "KIRO 7 News Seattle",
-     "published": "2026-08-11T18:54:14+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "4c5172dd6bbf67d5"
-    },
-    {
-     "id": "10e800662c5d6e77",
-     "title": "Activists are trying to kill an Amazon data center plan in Walla Walla",
-     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVVpZNFE0aWNwRmROeVJES3dRS1hpREd3a25XTGU3Tnc4QUNoYmdSU09Pdl94ZnNWbk1yTFJCcVRZNlZ5UFJlNEVIOVJOM1ZrampuVEVvU0k2aXJjNXM4dFMtRjdYSDB0X1pvNVlHcjhsUDdza2E3UHNNWW5jaWlyeUtJXzZrRVJLeXg3ZXdud01YdHV0QmlKMmpXUXhDS3lISnVNZ2I2SkhhdnRiMWUw?oc=5",
-     "source": "Seattle Red",
-     "published": "2026-10-08T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "10e800662c5d6e77"
-    }
-   ],
+   "news": [],
    "first_seen": "2026-08-11T18:54:14+00:00",
    "utilities": [],
    "status": "Announced",
-   "status_history": [
-    {
-     "date": "2026-08-11T18:54:14+00:00",
-     "status": "Announced",
-     "headline_id": "4c5172dd6bbf67d5"
-    }
-   ],
+   "status_history": [],
    "events": [
     {
      "date": "2026-11-01",
@@ -9336,10 +9370,10 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-10-08T07:00:00+00:00",
-   "sources_count": 2,
-   "confidence": "high",
-   "hidden": false,
+   "last_news": null,
+   "sources_count": 0,
+   "confidence": "medium",
+   "hidden": true,
    "investors": [],
    "builders": [],
    "suppliers": [],
@@ -9351,7 +9385,8 @@
      "headline_id": "10e800662c5d6e77",
      "from": "Seattle, Washington, US"
     }
-   ]
+   ],
+   "merged_into": "aws-hermiston-or-2026"
   },
   {
    "id": "aws-sidney-oh-2026",
@@ -27774,6 +27809,15 @@
      "published": "2026-02-26T08:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "be6fa519268e708e"
+    },
+    {
+     "id": "ec7c24b3fd66affe",
+     "title": "Microsoft seeks to build 2 million-square-foot data center hub in North Carolina",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX0hTQjM1T0NfTkdpeTNmeWtwLU9GNDc1dlZnYm5jWU56QU0yTHBHNXJEanF4RUYyMXNXUEtacnU3c0Y2VzFZaVVBYWw2ZHhmQnFKS2VlcXZjRTk0VVNiWXd6Ny16WnNOTnhmRE9Ybm5VbHB2R29iNXpZSDNSUm5EdEdHSWNRUGJJanZpOFZDSmJxVFhfa0xnYk9iNnQ5UGtXcG1vR2FSMWU4Y0E?oc=5",
+     "source": "The Business Journals",
+     "published": "2026-12-15T16:27:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "ec7c24b3fd66affe"
     }
    ],
    "first_seen": "2026-02-26T08:00:00+00:00",
@@ -27789,8 +27833,8 @@
    "events": [],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-02-26T08:00:00+00:00",
-   "sources_count": 1,
+   "last_news": "2026-12-15T16:27:00+00:00",
+   "sources_count": 2,
    "confidence": "low",
    "hidden": false,
    "investors": [],
@@ -45340,6 +45384,15 @@
      "published": "2026-04-25T07:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "87867b3b19f1c1f6"
+    },
+    {
+     "id": "881670814656b5b5",
+     "title": "Michigan Approves Saline Township Data Center Tax Break Despite Residents’ Objections",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTVp0UU5YUjlCX19KWnY2Z1FhRjg5Z1J6SUhOOXZnM2loRmlSQjl1Sm1UdEpSQ2tGU3BRVVBzV1gwUjdHRmJMX2V6a3dkLTlaWU1sRFRPVUhLT00zQnB1MEZ6VHgwbkxYbXluTjlQWG1mbU0yVnctRGh3LVlUVGpPaGk2c0w2U1p1a1ZZX19mckljOWhFa00wd2dlTTdUNE9MRVZRNlpKU3FCbkFJaTNBSVVoYw?oc=5",
+     "source": "The Sun Times News",
+     "published": "2026-12-15T17:16:52+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "881670814656b5b5"
     }
    ],
    "first_seen": "2025-09-11T07:00:00+00:00",
@@ -45361,6 +45414,11 @@
      "headline_id": "79fa29cf4a31100d"
     },
     {
+     "date": "2026-12-15T17:16:52+00:00",
+     "type": "Approval",
+     "headline_id": "881670814656b5b5"
+    },
+    {
      "date": "2026-11-01",
      "type": "Moved to Saline Township",
      "headline_id": "9d48d7e35679ec6b",
@@ -45369,8 +45427,8 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": 7.0,
-   "last_news": "2026-04-25T07:00:00+00:00",
-   "sources_count": 5,
+   "last_news": "2026-12-15T17:16:52+00:00",
+   "sources_count": 6,
    "confidence": "medium",
    "hidden": false,
    "investors": [
@@ -52507,7 +52565,7 @@
   },
   {
    "id": "site-lea-county-nm-2025",
-   "name": "Lea County data center (7,000 MW, proposed 2025)",
+   "name": "Project Rancho (Lea County)",
    "company": "",
    "companies": [],
    "location": "Lea County, New Mexico, US",
@@ -52529,6 +52587,15 @@
      "published": "2025-11-07T08:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "9dc91472ed825b2a"
+    },
+    {
+     "id": "9775dd00aa48b347",
+     "title": "Project Rancho data center approved for Lea County faces scrutiny",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLU1iVWh6R3N2cGZ2eXZZNWxCOTVSalhGSjNnYjFWeVpTUnZDN3cxWGtncE1Kc0FsUHhwaGs2bHJXTV9DOTk2MHExMjNRRW5tUURSOF9tbDgtb250OERFb1VxV09hUk5JamJQaFdOQ3cwdGRnemhtS0lmeXRnZzNaOFFGa2c4TFRkVlF2NE4xUHk3a1JWeWJKT1FpU21wSGUtQ2EyQ2EwS0FZQ3M?oc=5",
+     "source": "The Daily Lobo",
+     "published": "2026-12-15T18:47:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "9775dd00aa48b347"
     }
    ],
    "first_seen": "2025-11-07T08:00:00+00:00",
@@ -52541,17 +52608,25 @@
      "headline_id": "9dc91472ed825b2a"
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-15T18:47:00+00:00",
+     "type": "Approval",
+     "headline_id": "9775dd00aa48b347"
+    }
+   ],
    "capacity_mw": 7000,
    "investment_usd_b": null,
-   "last_news": "2025-11-07T08:00:00+00:00",
-   "sources_count": 1,
+   "last_news": "2026-12-15T18:47:00+00:00",
+   "sources_count": 2,
    "confidence": "medium",
    "hidden": false,
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "name_hints": []
+   "name_hints": [
+    "Project Rancho"
+   ]
   },
   {
    "id": "site-lebanon-county-pa-2026",
@@ -62289,6 +62364,15 @@
      "published": "2026-12-07T20:05:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "a30f1ee4c4727676"
+    },
+    {
+     "id": "6c9957988cb5625a",
+     "title": "Six data centers now planned for Spartanburg County",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUHlmcE5FWU9RT3Y5SmRlRGdOYlFxLWE5ME5VU1d1bU1jT2owZFpBUUsxUTkybkd0ZjZ6WG1uakJXN2VGSVpDNy1qWmdqSHdOeG5SNkRDckVNNUlsRHNuNk5ucXpoT0NsMXpYa0xnN2R3QWhLVWdVSTJ5ellueEtSMEJnWS1ZYXQ1YzFSaDNEXzNYNnp5d2RlX3NVMlVzRGlsXzFyRjQ1aFhQZVNZeE9HUQ?oc=5",
+     "source": "South Carolina Public Radio",
+     "published": "2026-12-15T15:12:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "6c9957988cb5625a"
     }
    ],
    "first_seen": "2026-01-13T08:00:00+00:00",
@@ -62330,8 +62414,8 @@
    ],
    "capacity_mw": 5,
    "investment_usd_b": 3.0,
-   "last_news": "2026-12-07T20:05:00+00:00",
-   "sources_count": 6,
+   "last_news": "2026-12-15T15:12:00+00:00",
+   "sources_count": 7,
    "confidence": "medium",
    "hidden": false,
    "investors": [],
@@ -64757,7 +64841,7 @@
   },
   {
    "id": "site-walla-walla-wa-2024",
-   "name": "Walla Walla data center ($4.8B, proposed 2024)",
+   "name": "Walla Walla data center (proposed 2024)",
    "company": "",
    "companies": [],
    "location": "Walla Walla, Washington, US",
@@ -64770,35 +64854,7 @@
    "curated": false,
    "verified": false,
    "notes": "",
-   "news": [
-    {
-     "id": "54bf5c281b75cf79",
-     "title": "$4.8bn data center campus proposed in Walla Walla, Washington",
-     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM0tITjFSUjlBU2M5cXVjU29nd3FObVNpQXU2RUdiQUM3OFlfNjNyT0VHNE1KMENuM0s4cUV0c0xKMmhDV05fYkhyT1A0YXdEZU5NMlNDaWNpNEhxdTl3eDRIemlDaGdfQldTZXJXSFdJaDZzUnFPUXBncEpyZ09ZQW9pOXpLSTZxUnE4b09MaGZTdzZ6M2RiQk5mMWtRc0piamdpVw?oc=5",
-     "source": "Data Center Dynamics",
-     "published": "2024-10-22T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "54bf5c281b75cf79"
-    },
-    {
-     "id": "b42c8fa202a7c7de",
-     "title": "Port of Walla Walla to move forward with proposed data centers",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOM3Q2Q0hpYjFVcDJ6OWU3Zk53M0xHR2FuMVJ6N0Z1eXk2X2p2Mk9DMnlsM1g4ejBRdkZZUWRvMVpVbHBjeDN1SmVXc2Y0a19XTWJaTUJGOWpsWFNWQW5ydXhtMkNDSG54TnFsSzZQYmpEOWpuV3dVaUF4TmhnUHBfdjVDamZuYS1JRHZCNmhmYS10d2c1X3FLTQ?oc=5",
-     "source": "Elkhorn Media Group",
-     "published": "2024-10-25T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "b42c8fa202a7c7de"
-    },
-    {
-     "id": "4fc38b45d656eebd",
-     "title": "Walla Walla reacts to data center plans",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRDhyS2ZvQkRfZ0hjLWlyZnFEQnNtTk5xUGpDcmNYLWprR0FMYnFrV0dES28wLTJ1Q1BpRHY2ODlIb2hXQlhPWGFxSUgzcFFlODEtdGkwbUhoeDNQQUJZOHNFSGMzNVN4WjQxdVprTE12ZDRkTWR1cmhCQms3bjJfNDNfSTJPRm5OTm9ZTm5DSVdmVVVCSU1LSEFTdDBxZElEWWdhLS1XejljUVBFem9yMWIwNDF3OVlUYXAwZi1CTlZ1QklyV0pR?oc=5",
-     "source": "AppleValleyNewsNow.com",
-     "published": "2026-11-10T19:27:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "4fc38b45d656eebd"
-    }
-   ],
+   "news": [],
    "first_seen": "2024-10-22T07:00:00+00:00",
    "name_hints": [],
    "utilities": [],
@@ -64806,20 +64862,15 @@
    "builders": [],
    "suppliers": [],
    "status": "Announced",
-   "status_history": [
-    {
-     "date": "2024-10-22T07:00:00+00:00",
-     "status": "Announced",
-     "headline_id": "54bf5c281b75cf79"
-    }
-   ],
+   "status_history": [],
    "events": [],
    "capacity_mw": null,
-   "investment_usd_b": 4.8,
-   "last_news": "2026-11-10T19:27:00+00:00",
-   "sources_count": 3,
-   "confidence": "medium",
-   "hidden": false
+   "investment_usd_b": null,
+   "last_news": null,
+   "sources_count": 0,
+   "confidence": "low",
+   "hidden": true,
+   "merged_into": "aws-hermiston-or-2026"
   },
   {
    "id": "site-washtenaw-county-mi-2025",
