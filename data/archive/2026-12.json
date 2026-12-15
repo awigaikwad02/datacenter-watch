@@ -39,8 +39,82 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 2920,
+ "count": 2929,
  "items": [
+  {
+   "id": "e4c9fd233204e4da",
+   "title": "Missouri bill would halt data center construction statewide until 2030",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNazg0bUpUTmd6UzZ3UlJGM3NJbXhYYXJEUkZaTjFrNjVCa2FfS1ZpOHNDTmI1ZENoZ3RiUUdaR2ZncGZLWHY5UDBrXzV1MmFrbGNTUGF4MFRYSWkwMmVxVnhwVjItanlNUDNqZHFVTFdKLWFWdkpHanV0TlVrM3h4MXZKWnFrUWhXenVNR0loVlk4X015UXJtQkJjWjFNRGIxekY3UA?oc=5",
+   "source": "KMBC",
+   "published": "2026-12-15T02:25:00+00:00",
+   "feed": "Google News: Data center construction",
+   "category": "Construction",
+   "tags": [
+    "Construction",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Missouri, US",
+     "lat": 38.4,
+     "lon": -92.5,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "MO"
+   ],
+   "state": "MO",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "e4c9fd233204e4da",
+   "cluster_title": "Missouri bill would halt data center construction statewide until 2030"
+  },
+  {
+   "id": "0311b800f3068112",
+   "title": "Amazon to host open house for latest data center projects in Hermiston",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOb0R0OTNMeEZ1dk5jVUs5MWo2RTYzLWNBamFHdU5ISkNyaWFHZHg3Vnc1dTd0VWI2VUhQbVY1S0t3amUtb3A3U08zWUJuRG9ISXQxUWNmQ3Q3WklUNTRKbEFJYndtQmg1b3NMNExzQ2RuTmNGcnVzb1VsRTNFOU9vUXk1bDJlQWJOdlJTakxjc1RKNFN0cy1iNU01WTE3cFAyNzFQRTFJX2pBTXJoZTBNRkdfNnFtZzd5WG9WRU10czlaZ3BMWUdBaWR1ZjV6cEhVaFlyanpmNGhOaEhjY0pydVBwY25XanBaaDlXNzhnR3JkZw?oc=5",
+   "source": "AppleValleyNewsNow.com",
+   "published": "2026-12-15T02:16:00+00:00",
+   "feed": "Google News: Data center construction",
+   "category": "Community",
+   "tags": [
+    "Community",
+    "AI Infrastructure"
+   ],
+   "locations": [
+    {
+     "name": "Hermiston, Oregon, US",
+     "lat": 45.84,
+     "lon": -119.29,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "OR"
+   ],
+   "state": "OR",
+   "county": null,
+   "location_precision": "city",
+   "companies": [
+    "Amazon"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "0311b800f3068112",
+   "cluster_title": "Amazon to host open house for latest data center projects in Hermiston"
+  },
   {
    "id": "1f30b0763577c06b",
    "title": "Wisconsin data center developers wage ad campaign",
@@ -216,6 +290,42 @@
    "suppliers": [],
    "cluster_id": "50612b365c026b77",
    "cluster_title": "Is there power for SpaceX’s Cochise County data center? An expert weighs in"
+  },
+  {
+   "id": "e18e49e7536262f1",
+   "title": "Shelby County Commission gets close to passing data center moratorium",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeGxPVmw3ZlBiWjlKR1FBUjFnQUIyQm1BSnFOZXI4MnV2a3lwMG5CX1Y5VENDejQzUXdsWkVwUmROY2toN3MwTzNGR2FLWkxhbDZiUXBjek5hT2xqVU9CYnpLXzFkV19aUExSNGpzYWZub2FUNnM0Z01mS0dQX3pqRXZZcEVzV3Y3elhLZm9nS3BqczlJVktqeFFmUmJDZkhZR3oyQzFQbDlYaHN5NHdsUG9Gd3EwRVdjS215NGsyVUo?oc=5",
+   "source": "The Commercial Appeal",
+   "published": "2026-12-15T00:36:00+00:00",
+   "feed": "Google News: Data center policy",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Shelby County, Tennessee, US",
+     "lat": 35.185,
+     "lon": -89.896,
+     "level": 3,
+     "precision": "county",
+     "country": "US",
+     "metro": "Memphis"
+    }
+   ],
+   "states": [
+    "TN"
+   ],
+   "state": "TN",
+   "county": "Shelby County, Tennessee, US",
+   "location_precision": "county",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "e18e49e7536262f1",
+   "cluster_title": "Shelby County Commission gets close to passing data center moratorium"
   },
   {
    "id": "237cc4dca393f96c",
@@ -908,6 +1018,41 @@
    "suppliers": [],
    "cluster_id": "42e844c5ccb04995",
    "cluster_title": "Shawnee County Planning Commission to host public meeting on proposed data center"
+  },
+  {
+   "id": "2a5021f7c5bf0fcf",
+   "title": "Cumberland County leaders extend data center moratorium to June 2027",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRXU2Q21wbWNIVUkxMFZzSFpvX2xRUTlsbjVUanA2cGRmVGdBZWpCTlZkWVRuY1J4RERrdGxyZGxxTTMwdXJaQkpLVHh4aVZMcU5jM3hDTmFacGVZXzZ2ZXljZ3F5d3J6cVVYVlZIZjMtNnQ1T2FDMDd4dXp5MUhWUXBoRWRoQnY5bEFwcVVsYUJXRlk?oc=5",
+   "source": "WRAL",
+   "published": "2026-12-14T21:35:46+00:00",
+   "feed": "Google News: Data center policy",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Cumberland County, North Carolina, US",
+     "lat": 35.049,
+     "lon": -78.827,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "NC"
+   ],
+   "state": "NC",
+   "county": "Cumberland County, North Carolina, US",
+   "location_precision": "county",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "2a5021f7c5bf0fcf",
+   "cluster_title": "Cumberland County leaders extend data center moratorium to June 2027"
   },
   {
    "id": "9e1f0bd93530a9c6",
@@ -1948,6 +2093,39 @@
    "cluster_title": "Leaders take data center questions on the road"
   },
   {
+   "id": "8b67b9d76cd8f221",
+   "title": "Life next to an Ohio data center | WCMH In-Depth",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWWlVRGI2UkJ1M1I4cUR0YWFiNFRuVFFSTjRfRk9nUTcxdzUxQmFkbVRYTEloam8xVWRvYzNhbl9wS29yeV9uZ2labENWVUFjQ3h6NFZlcjJlSWhDX1p4NzZqRnpzel9FSTVxU0RNY1p5VjhHWjVQRXNZWGZERVhrWEl0SUdjcTN0NnNEMA?oc=5",
+   "source": "NBC4 WCMH-TV",
+   "published": "2026-12-14T16:28:00+00:00",
+   "feed": "Google News: Midwest",
+   "category": "General",
+   "tags": [],
+   "locations": [
+    {
+     "name": "Ohio, US",
+     "lat": 40.3,
+     "lon": -82.8,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "OH"
+   ],
+   "state": "OH",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "8b67b9d76cd8f221",
+   "cluster_title": "Life next to an Ohio data center | WCMH In-Depth"
+  },
+  {
    "id": "1a96dfad7de5153e",
    "title": "CoreWeave Proposes 192.5-MW AI Data Center Campus in Indiantown, Florida",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRXJvdHNpTXg5cm9UcENNRWgwZW93NU51WlM1dUZIOHNiMHJpUUNTWkFjMDBtYnROdEI3YnRWVjgzOVBtdXdqeXpxbWpXMGJDYTdUVExaOHlLZzZZbk9YNlZHSjlNQXB2SWNXTVJ4RjlTcGNKY1RZbXBzUUkxdXhWNWhXLW54VkM1Nkc1S0ItekxmZy00anVXanVLY3RiUXdGdGxxd1J6dlHSAbgBQVVfeXFMTXI3cTN0aUNCY1FfOExqODFTWHk0a2gzTWQxLWc5RU5uRDZvMWhJV0k1ZjhnYzZWZ0M0S0NZdWU0dUYwWk8xLWJsQTRibTNfbVBfeUEyMTA5Y1JvR3dCTUkxaDhCeFd2bzFxMjR5RFV3OER4UXhCNkxDUmNkWkNvWnpCWnVhNXpqeV90ZWwwZTM3S2NuUnlKbWdpZDRFeFlaQmw2TVhkZEdsMnpvd2x2M09yMXFJTE1zOQ?oc=5",
@@ -2915,6 +3093,42 @@
    "suppliers": [],
    "cluster_id": "5fcbf674992112ec",
    "cluster_title": "AI Data Center Transformer Prototype Takes Shape at Shanghai Electric"
+  },
+  {
+   "id": "ec718087bee9d7df",
+   "title": "Commissioners to consider temporary pause on data centers in unincorporated Shelby County",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcVBtRE9GV0ZEMFRqbGZiSHlkMWxzZDc3Vkx6ekRpaU1pUjZTUHBLa2djUkNxN19sZGxoRVBRdnNxS1otaEVCbmZGYW1FdjlCdnZtOGIwX2ZDN1FRcnJuWXdEc3RlU1VIUGMwWmx2MGluSmZEQWx5aGhDa3ItVUJERDVXcVpYTXFjS1BCMy13TjA1b2kxSWs5dU1LRlV2cnNmRXVoeXFIZnlKdS1hcHRubjFoVTM0ai1OYlHSAb8BQVVfeXFMUGNlYm9zOEp0THBpZTJGMFZaeFI5TndpMEhHYXVYMGlqQi1GYUZTMDdrdVJvNXpBNWxjMnpnOG1uZU9YZ21yTV9NLXQ3MXg0elJDb0VjVmljV1gtSU11R0JZMUR0YXFsd0dVNktwTTJfal95X1c0QUg3OUFvNUJzbUo4OHJlYnpoWUNIR0w3bWZ2Mlo1LU5DSE5QWmNxbVVvRmVDdlE3OEFPbVJ1aDVySWtJVGNzWUlmc09WQXRiV3M?oc=5",
+   "source": "WREG.com",
+   "published": "2026-12-14T11:57:39+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Shelby County, Tennessee, US",
+     "lat": 35.185,
+     "lon": -89.896,
+     "level": 3,
+     "precision": "county",
+     "country": "US",
+     "metro": "Memphis"
+    }
+   ],
+   "states": [
+    "TN"
+   ],
+   "state": "TN",
+   "county": "Shelby County, Tennessee, US",
+   "location_precision": "county",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "ec718087bee9d7df",
+   "cluster_title": "Commissioners to consider temporary pause on data centers in unincorporated Shelby County"
   },
   {
    "id": "9edb3779419ccda4",
@@ -7348,6 +7562,40 @@
    ],
    "cluster_id": "84af4bd53b288026",
    "cluster_title": "Dell shares drop 7% over Nscale exposure as AI data center build pauses"
+  },
+  {
+   "id": "a77e4ac6ea3bc596",
+   "title": "Special meeting called Dec. 15 for discussion of Osawatomie data center",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRWZEc25WWElURHE2dGVXS2ZKNkIwY2ZJX1pPS25rdlMyZlhyaTdjdncwMFJGcU1xQ0RkVGdtT3RaSm9WWmtRSzdhMlpGVzdSOWxSU3hubDFJNjgxTWFTRlJOeHN5Z0FXeHRKLU5ZTy03M1lzaGdNRUJtY25xczdta2xHTVdCZEZWWDdTTnlCdzczbUVEWUg5TkdPcmdBSlhfR1lfTkdZZVJKMjkxNGs5bGJyVlhvYnpFRC02TnNVd1pYczZ0WUE?oc=5",
+   "source": "KSHB 41 Kansas City",
+   "published": "2026-12-11T21:30:48+00:00",
+   "feed": "Google News: Midwest",
+   "category": "General",
+   "tags": [],
+   "locations": [
+    {
+     "name": "Osawatomie, Kansas, US",
+     "lat": 38.4972,
+     "lon": -94.9505,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "Kansas City"
+    }
+   ],
+   "states": [
+    "KS"
+   ],
+   "state": "KS",
+   "county": null,
+   "location_precision": "city",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "a77e4ac6ea3bc596",
+   "cluster_title": "Special meeting called Dec. 15 for discussion of Osawatomie data center"
   },
   {
    "id": "ed8456fd022fcd5e",
@@ -23547,6 +23795,52 @@
    "suppliers": [],
    "cluster_id": "1b5dd23bdc7474a9",
    "cluster_title": "Humboldt Planning Commission discusses potential data center zoning rules"
+  },
+  {
+   "id": "10e74698f6b221de",
+   "title": "Indiana County advances preliminary plans for massive AWS campus at Homer City site",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTy1MSU05NDM3LTlXUXFDcWtKU1NUOFdRTTh0SVJrbkRrNTc5dkFHdWRsemdKY24wc1lVQ3ltallqdWt6NGpBa1hWQ1BocXJxWHZrREdoWW14X1A3YWtRQWdlVnNxVFFYZ1dUbFl2MlJEWHhfNjdvWEtyTjVvaWlFU0M1Q3R3YmZlUENINFBVTlpwc2lTR1FxNEFBb0JxUG5ySU1MbmdDbkg1Mk5KVlE2RWdaVkpSQQ?oc=5",
+   "source": "WJAC",
+   "published": "2026-12-10T04:31:52+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "AI Infrastructure"
+   ],
+   "locations": [
+    {
+     "name": "Homer City, Pennsylvania, US",
+     "lat": 40.5434,
+     "lon": -79.1623,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    },
+    {
+     "name": "Indiana County, Pennsylvania, US",
+     "lat": 40.653,
+     "lon": -79.086,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "PA"
+   ],
+   "state": "PA",
+   "county": "Indiana County, Pennsylvania, US",
+   "location_precision": "city",
+   "companies": [
+    "Amazon"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "10e74698f6b221de",
+   "cluster_title": "Indiana County advances preliminary plans for massive AWS campus at Homer City site"
   },
   {
    "id": "2f4e8937b479f39b",
@@ -39756,6 +40050,30 @@
    "suppliers": [],
    "cluster_id": "b2136697ec9b2b62",
    "cluster_title": "Petersburg Assembly advances proposed data center moratorium to a final vote"
+  },
+  {
+   "id": "37f42c07f4c1cd88",
+   "title": "Why every data center retrofit should start with an assessment",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOendoRFFINnE0VVBTWDVVN1RGcHFONkk3RThoVlZJTHp6NzQ1R0N0ZjFSSlU5N2ZlbjRpYW53TzhnT3BBQTZPNXM1VEktZXE2Tll0SzhzbzZ3RlQ1WmJhWnhNR0ZGWFpPQXRTa1lvUGl1NHYzX2xvdnBvQ0trSTFhTGdNMlRQc29WTDVkT01GVDN6UTBQSDhLNDU2bmdqdw?oc=5",
+   "source": "JLL",
+   "published": "2026-12-08T08:00:00+00:00",
+   "feed": "Google News: Data center power",
+   "category": "Analysis / Opinion",
+   "tags": [
+    "Analysis / Opinion"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "37f42c07f4c1cd88",
+   "cluster_title": "Why every data center retrofit should start with an assessment"
   },
   {
    "id": "4cfe0702204c9c32",
