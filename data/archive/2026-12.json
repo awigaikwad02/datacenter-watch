@@ -39,7 +39,7 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 3005,
+ "count": 3009,
  "items": [
   {
    "id": "06800d05a7841d06",
@@ -99,6 +99,39 @@
    "suppliers": [],
    "cluster_id": "b5094a266ad5d2e2",
    "cluster_title": "The Data Center 220 Feet Underground In A Pennsylvania Limestone Mine"
+  },
+  {
+   "id": "215917143f9aff5d",
+   "title": "Texas county could lose leverage over data center project as developer seeks to end tax deal",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZEoxUVRMRDBkOWFKSEl4TkRmb0d6Z0ZuN0J4RFVmNFFxbVo3U1ZJMVRIOGthNUZUR2dnbThtXzE5ZnZkSXRzSHQzbjdHa21vM2NWNW94MjFESjJvOExKbHZnLS1vS0tlLTk1LURBXzJHSXlXY2c4YmFZcllrQmxLaFctR1I5NG91UThTM0ZXQlQ?oc=5",
+   "source": "The Cool Down",
+   "published": "2026-12-15T10:24:00+00:00",
+   "feed": "Google News: South and Texas",
+   "category": "General",
+   "tags": [],
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "215917143f9aff5d",
+   "cluster_title": "Texas county could lose leverage over data center project as developer seeks to end tax deal"
   },
   {
    "id": "f3c6f1e61139972f",
@@ -1688,6 +1721,33 @@
    "suppliers": [],
    "cluster_id": "d39a565b396ad8a9",
    "cluster_title": "News | Oracle revenue jumps with aid of AI data center buildout"
+  },
+  {
+   "id": "ff1c7405de015531",
+   "title": "OpenAI Plans to Build at Least Two New Data Centers to Support Large-Scale AI Computing Infrastructure",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tbW1GTXNONUVIMm10SGJheEhTRWc3Y0Nyb1EtX3RUckxJdlNHRVU5VFc1SElTUEFzbDh0S2Q0S01tMDk0a0draEIzTVFFNi0ydTQ4?oc=5",
+   "source": "36Kr",
+   "published": "2026-12-15T00:44:05+00:00",
+   "feed": "Google News: Data center announced",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "AI Infrastructure"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [
+    "OpenAI"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "ff1c7405de015531",
+   "cluster_title": "OpenAI Plans to Build at Least Two New Data Centers to Support Large-Scale AI Computing Infrastructure"
   },
   {
    "id": "50612b365c026b77",
@@ -5209,6 +5269,48 @@
    "cluster_title": "Opinion | The fight over this enormous data center is missing the point"
   },
   {
+   "id": "ea603ee18e9f0a8b",
+   "title": "$43.1bn Stargate Michigan Data Center: The Barn Construction Advances as Dozens of Cranes Fill Site",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVGd4bWM5TUJoTjZkanc1VXVRQ3ZUc2hwbk5nVmIzcG5ZM0JCMnVRWER0OUl3T0FFaTFUYWkzY3NxYnhEZ3VQdlBrQzNuMkxyQnFBUlNJcDA5aUFBbFRWeXVJSVgydzhmVVVYNUhnQXpQYm1keElvdjJqYTloT2Z0LUFnYmZCZlB2ckhnRmdwMnFWd085cjZUWGx5QXJvUExLYXJGYTkzTVU4UnFpUkZuaGJIZU5FTTNzSVNBdkZvTnRrbzgtVE4zd1I1VWl0SXBz?oc=5",
+   "source": "Construction Review",
+   "published": "2026-12-14T11:17:50+00:00",
+   "feed": "Google News: Data center construction",
+   "category": "Construction",
+   "tags": [
+    "Construction",
+    "AI Infrastructure"
+   ],
+   "locations": [
+    {
+     "name": "Michigan, US",
+     "lat": 44.3,
+     "lon": -85.4,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "MI"
+   ],
+   "state": "MI",
+   "county": null,
+   "location_precision": "state",
+   "companies": [
+    "Oracle",
+    "OpenAI"
+   ],
+   "utilities": [],
+   "investors": [
+    "SoftBank"
+   ],
+   "builders": [],
+   "suppliers": [],
+   "investment_usd_b": 43.1,
+   "cluster_id": "ea603ee18e9f0a8b",
+   "cluster_title": "$43.1bn Stargate Michigan Data Center: The Barn Construction Advances as Dozens of Cranes Fill Site"
+  },
+  {
    "id": "356e70f06f73c668",
    "title": "Data center company fights Salt Lake City moratorium, calling it ‘illegal’",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQV2hCRHJVLW9BdDg4aHItTFhCNDlhVVFna3RwUjV6cy1CbmVWcWZLb3pZMmdiS0pQc3ZmNGVrNzNna1R3Skpad08wek1pTVpfdnE2YnZNTlVHZTF4dzhoX21tUXJLeFIzc3R1WXE4OFdkUVp2WEM4SVFuTTFlR1hza3ZXTmxmS0dGVS12QVFhY0RUZlN1Z19LUEpCSkQzbjZBTGln?oc=5",
@@ -6175,6 +6277,31 @@
    "suppliers": [],
    "cluster_id": "8f5ba4a62b322aa4",
    "cluster_title": "Watch Affinius Capital CEO on AI Data Center Buildout"
+  },
+  {
+   "id": "ba85429b0bbe3713",
+   "title": "Unions warn Dems weighing 2028 campaigns: Don't ban data centers",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83ZUlFX0wwOWZteU5wNy1rUnZQSDNucURMdnhkdXFYQlpvT005YkZlRkxlWUlsN3JpSzYyZjIxTkxlbTVnX3RDTjY4b2xlcjVINGhTU0tfd0ZudUlUX0hWTVd1U28tcW04TjFjbzlKbw?oc=5",
+   "source": "Axios",
+   "published": "2026-12-13T22:41:32+00:00",
+   "feed": "Google News: Data center construction",
+   "category": "Politics",
+   "tags": [
+    "Politics",
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "ba85429b0bbe3713",
+   "cluster_title": "Unions warn Dems weighing 2028 campaigns: Don't ban data centers"
   },
   {
    "id": "7f8ce432192d5d9c",
