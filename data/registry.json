@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-15T13:00:00+00:00",
+ "updated": "2026-12-15T13:59:59+00:00",
  "count": 804,
  "visible": 649,
  "records": [
@@ -66777,19 +66777,30 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "status": "Announced",
+   "status": "Cancelled / Blocked",
    "status_history": [
     {
      "date": "2026-09-03T07:00:00+00:00",
      "status": "Announced",
      "headline_id": "2ed1e6c17651b832"
+    },
+    {
+     "date": "2026-12-14T16:55:46+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "1ab1d25aa5057af4"
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-14T16:55:46+00:00",
+     "type": "Cancelled",
+     "headline_id": "1ab1d25aa5057af4"
+    }
+   ],
    "capacity_mw": null,
    "investment_usd_b": 12.0,
-   "last_news": "2026-09-03T07:00:00+00:00",
-   "sources_count": 3,
+   "last_news": "2026-12-14T16:55:46+00:00",
+   "sources_count": 4,
    "confidence": "medium",
    "news": [
     {
@@ -66818,6 +66829,15 @@
      "published": "2026-09-03T07:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "53a0dbd5f1e4ff1a"
+    },
+    {
+     "id": "1ab1d25aa5057af4",
+     "title": "Company halts work at Mason County data center",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNTB6QzB6bGNFUEhFRERFQzZ1aHJHd1dwTjZyMzdfZG9aZWo1cXhoLVRCN0hrNmVXOHNmVXJ2QXdjRnoyMzNRS21KNHVUdWx0QnVBa0dvbnU1WE5NT1l1bjJhanpEcmtuTmRvdkFHblpjUFN4OGZlOENxSFBmbC1SRkJaaTlsTzdQ?oc=5",
+     "source": "West Virginia Press Association",
+     "published": "2026-12-14T16:55:46+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "1ab1d25aa5057af4"
     }
    ],
    "curated": false,
