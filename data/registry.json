@@ -58,8 +58,8 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-15T17:01:57+00:00",
- "count": 804,
+ "updated": "2026-12-15T18:01:55+00:00",
+ "count": 805,
  "visible": 649,
  "records": [
   {
@@ -8038,6 +8038,122 @@
    "name_hints": []
   },
   {
+   "id": "aws-hermiston-or-2026",
+   "name": "Amazon Hermiston data center",
+   "company": "Amazon",
+   "companies": [
+    "Amazon"
+   ],
+   "location": "Hermiston, Oregon, US",
+   "state": "OR",
+   "county": null,
+   "city": "Hermiston, Oregon, US",
+   "lat": 45.84,
+   "lon": -119.29,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "news": [
+    {
+     "id": "ce259fd69e9e3e64",
+     "title": "Amazon plans to power Eastern Oregon data centers with nuclear reactors - Oregon Public Broadcasting - OPB",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX0p1ZW5uUUlvYVNCeHdUNkVuSUVCYmF0dnFrWlhCbjlaS0hfcmtLS0tUOFlST09FME9KaFJPWlphMTcwR0x4LXFaUG54bUVmcTNVR3duajBLY0xwTDdQMzR1OEdZNzNiS0FCOWJ4RlE0aHd5ZzUxbHlQRWowalk1b1R4dXI4NmRGWHgtaWd4dVc5V1lxNWQxN3hHZ3JVZw?oc=5",
+     "source": "Oregon Public Broadcasting - OPB",
+     "published": "2024-10-23T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "ce259fd69e9e3e64"
+    },
+    {
+     "id": "d7a0061fdef00ed1",
+     "title": "Amazon plans major data center expansion in tiny Oregon town",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTTFOd0pnZkp5VlpNZjBOc1RBNEMwZmEwQk9zcW9sUW1SYXFEcnV6WlZsRWNucEY5SWo4aW5xYWlxbzUzVzNyeHVyRkYzdG9tb3I5YVo2U3liamg5elFJdzRFemxtbWcwWk9YSFpBTnJFUEh1SEllQi1NUUt4SEs4cWRKZzQzNDF5OVdOZHAzbEx4TWtuaC1wVFBIcHJsUlFIMkxRWmxIZmNaUDljZDVZZElwTHFKZw?oc=5",
+     "source": "OregonLive.com",
+     "published": "2025-02-16T08:00:00+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "d7a0061fdef00ed1"
+    },
+    {
+     "id": "9d30d5fbc245f255",
+     "title": "Plans call for Oregon’s first ‘exascale’ data center on Amazon site",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSW92ai1KUlNxZ3AtenhEVjVOMjc5UGNWZUVSV2pOQlduZC1EaWNPbUZEZ19uS3M5dUJkcFlWeGN0SzhmWVpZTk8tWGJWdEtjeVMyenJIQjZIajQ5cnNTUHVWYVpHLS1XMzRmOXVuak1VQUZZeHNzR3AwQXVxVG83RndxUmhSN2dnVGk5Q081XzF2MTJDNU9NNm93Uk1xNjlBSEhGanZETmpoZ0ttTEh4eUw4QkE0dnlDZmlV?oc=5",
+     "source": "OregonLive.com",
+     "published": "2026-03-30T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "9d30d5fbc245f255"
+    },
+    {
+     "id": "3fab5479444c53df",
+     "title": "Protesters rally in Walla Walla to fight Amazon’s plan for $5 billion data center",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdzNJWGw4c05yS0xUTWNwNTg4MnZsY2YxTHlEekcyVDdxclZZeXhwaDB6dnB4ZUNJSTl1NWlrUHYtYmc4S254b2MzdWlaVnl2QkdZSW1jdzROVldoa0ZMem9hUzI0N2FUMWxsMUI5azh3aDdzbnhxY0JVcmNNWldxVFVRYmVhLTlCMUpyemNqWU4yR0N6S0wxc3RiVWFWQWRtZlZsQm9ZU0k3S19tMFdVSnVSc01ScDBpbGtFTnYwRHhUT3pnaWxOaWpDcFBxd3M?oc=5",
+     "source": "OregonLive.com",
+     "published": "2026-10-08T21:11:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "3fab5479444c53df"
+    },
+    {
+     "id": "85223e34a811f3d8",
+     "title": "Oregon halts most new data center permits until July, and Amazon warns billions of dollars are at risk",
+     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOEFpWGFQVERtOEM3c0dQVDMzZmNiT3U4VVBtSzJySmpJQ2pwQkZubHZXU2V5QjJkLTRqVUg3YlVzR2xlT0EycXVSak90ZzNpM0VtRVZYbEJhcDgzeENFWHB2bkwyT0NGcGVhQUtOS0ZqcUFZdnFyRlE2OUV3djZHRg?oc=5",
+     "source": "The Cool Down",
+     "published": "2026-10-19T12:02:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "85223e34a811f3d8"
+    },
+    {
+     "id": "4473e3c679a64bca",
+     "title": "Hermiston council approves its first agreement with Amazon for new data center",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQjRNTlZ6R3BjNmRtbm1yRER2SURSay01Q21aOXAtcXQyQkNVSlVOZElSTUVGZ2JjbTVoeWtvU2NydHRQcmZmZzRuYjZrSW5WeVlITHRPb0dZTTcwLUlJMTA1bkV3a0x5T1RHbE1GS1hIYUdfaTdSYzl2R0JLZ1JjdEoySVNMcTM4bTQ0cHE5bjJ4VGFQQkNuc0dTbE9qMEVvenFDRFkzVkFwMU9Qb0E?oc=5",
+     "source": "Elkhorn Media Group",
+     "published": "2026-12-15T14:31:29+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "4473e3c679a64bca"
+    }
+   ],
+   "first_seen": "2024-10-23T07:00:00+00:00",
+   "name_hints": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Cancelled / Blocked",
+   "status_history": [
+    {
+     "date": "2024-10-23T07:00:00+00:00",
+     "status": "Announced",
+     "headline_id": "ce259fd69e9e3e64"
+    },
+    {
+     "date": "2026-10-19T12:02:00+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "85223e34a811f3d8"
+    }
+   ],
+   "events": [
+    {
+     "date": "2025-02-16T08:00:00+00:00",
+     "type": "Expansion",
+     "headline_id": "d7a0061fdef00ed1"
+    },
+    {
+     "date": "2026-10-19T12:02:00+00:00",
+     "type": "Cancelled",
+     "headline_id": "85223e34a811f3d8"
+    },
+    {
+     "date": "2026-12-15T14:31:29+00:00",
+     "type": "Approval",
+     "headline_id": "4473e3c679a64bca"
+    }
+   ],
+   "capacity_mw": null,
+   "investment_usd_b": 5.0,
+   "last_news": "2026-12-15T14:31:29+00:00",
+   "sources_count": 4,
+   "confidence": "high",
+   "hidden": false
+  },
+  {
    "id": "aws-in-unnamed",
    "name": "Amazon, Indiana (site not yet named)",
    "company": "Amazon",
@@ -9047,90 +9163,23 @@
    "notes": "",
    "umbrella": true,
    "umbrella_company": "Amazon",
-   "news": [
-    {
-     "id": "ce259fd69e9e3e64",
-     "title": "Amazon plans to power Eastern Oregon data centers with nuclear reactors - Oregon Public Broadcasting - OPB",
-     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX0p1ZW5uUUlvYVNCeHdUNkVuSUVCYmF0dnFrWlhCbjlaS0hfcmtLS0tUOFlST09FME9KaFJPWlphMTcwR0x4LXFaUG54bUVmcTNVR3duajBLY0xwTDdQMzR1OEdZNzNiS0FCOWJ4RlE0aHd5ZzUxbHlQRWowalk1b1R4dXI4NmRGWHgtaWd4dVc5V1lxNWQxN3hHZ3JVZw?oc=5",
-     "source": "Oregon Public Broadcasting - OPB",
-     "published": "2024-10-23T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "ce259fd69e9e3e64"
-    },
-    {
-     "id": "d7a0061fdef00ed1",
-     "title": "Amazon plans major data center expansion in tiny Oregon town",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTTFOd0pnZkp5VlpNZjBOc1RBNEMwZmEwQk9zcW9sUW1SYXFEcnV6WlZsRWNucEY5SWo4aW5xYWlxbzUzVzNyeHVyRkYzdG9tb3I5YVo2U3liamg5elFJdzRFemxtbWcwWk9YSFpBTnJFUEh1SEllQi1NUUt4SEs4cWRKZzQzNDF5OVdOZHAzbEx4TWtuaC1wVFBIcHJsUlFIMkxRWmxIZmNaUDljZDVZZElwTHFKZw?oc=5",
-     "source": "OregonLive.com",
-     "published": "2025-02-16T08:00:00+00:00",
-     "stage_signal": "Expansion",
-     "cluster_id": "d7a0061fdef00ed1"
-    },
-    {
-     "id": "9d30d5fbc245f255",
-     "title": "Plans call for Oregon’s first ‘exascale’ data center on Amazon site",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSW92ai1KUlNxZ3AtenhEVjVOMjc5UGNWZUVSV2pOQlduZC1EaWNPbUZEZ19uS3M5dUJkcFlWeGN0SzhmWVpZTk8tWGJWdEtjeVMyenJIQjZIajQ5cnNTUHVWYVpHLS1XMzRmOXVuak1VQUZZeHNzR3AwQXVxVG83RndxUmhSN2dnVGk5Q081XzF2MTJDNU9NNm93Uk1xNjlBSEhGanZETmpoZ0ttTEh4eUw4QkE0dnlDZmlV?oc=5",
-     "source": "OregonLive.com",
-     "published": "2026-03-30T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "9d30d5fbc245f255"
-    },
-    {
-     "id": "3fab5479444c53df",
-     "title": "Protesters rally in Walla Walla to fight Amazon’s plan for $5 billion data center",
-     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdzNJWGw4c05yS0xUTWNwNTg4MnZsY2YxTHlEekcyVDdxclZZeXhwaDB6dnB4ZUNJSTl1NWlrUHYtYmc4S254b2MzdWlaVnl2QkdZSW1jdzROVldoa0ZMem9hUzI0N2FUMWxsMUI5azh3aDdzbnhxY0JVcmNNWldxVFVRYmVhLTlCMUpyemNqWU4yR0N6S0wxc3RiVWFWQWRtZlZsQm9ZU0k3S19tMFdVSnVSc01ScDBpbGtFTnYwRHhUT3pnaWxOaWpDcFBxd3M?oc=5",
-     "source": "OregonLive.com",
-     "published": "2026-10-08T21:11:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "3fab5479444c53df"
-    },
-    {
-     "id": "85223e34a811f3d8",
-     "title": "Oregon halts most new data center permits until July, and Amazon warns billions of dollars are at risk",
-     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOEFpWGFQVERtOEM3c0dQVDMzZmNiT3U4VVBtSzJySmpJQ2pwQkZubHZXU2V5QjJkLTRqVUg3YlVzR2xlT0EycXVSak90ZzNpM0VtRVZYbEJhcDgzeENFWHB2bkwyT0NGcGVhQUtOS0ZqcUFZdnFyRlE2OUV3djZHRg?oc=5",
-     "source": "The Cool Down",
-     "published": "2026-10-19T12:02:00+00:00",
-     "stage_signal": "Cancelled / Blocked",
-     "cluster_id": "85223e34a811f3d8"
-    }
-   ],
+   "news": [],
    "first_seen": "2024-10-23T07:00:00+00:00",
    "utilities": [],
-   "status": "Cancelled / Blocked",
-   "status_history": [
-    {
-     "date": "2024-10-23T07:00:00+00:00",
-     "status": "Announced",
-     "headline_id": "ce259fd69e9e3e64"
-    },
-    {
-     "date": "2026-10-19T12:02:00+00:00",
-     "status": "Cancelled / Blocked",
-     "headline_id": "85223e34a811f3d8"
-    }
-   ],
-   "events": [
-    {
-     "date": "2025-02-16T08:00:00+00:00",
-     "type": "Expansion",
-     "headline_id": "d7a0061fdef00ed1"
-    },
-    {
-     "date": "2026-10-19T12:02:00+00:00",
-     "type": "Cancelled",
-     "headline_id": "85223e34a811f3d8"
-    }
-   ],
+   "status": "Announced",
+   "status_history": [],
+   "events": [],
    "capacity_mw": null,
-   "investment_usd_b": 5.0,
-   "last_news": "2026-10-19T12:02:00+00:00",
-   "sources_count": 3,
+   "investment_usd_b": null,
+   "last_news": null,
+   "sources_count": 0,
    "confidence": "low",
-   "hidden": false,
+   "hidden": true,
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "name_hints": []
+   "name_hints": [],
+   "merged_into": "aws-hermiston-or-2026"
   },
   {
    "id": "aws-pa-unnamed",
