@@ -11,27 +11,27 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "checked_at": "2026-12-16T08:41:06+00:00",
+ "checked_at": "2026-12-16T21:12:17+00:00",
  "overall": "pass",
  "context": "full",
  "checks": [
   {
    "name": "Last data commit within 3h",
    "status": "pass",
-   "value": "33m ago",
-   "detail": "2026-12-16T08:07:53Z"
+   "value": "1h 0m ago",
+   "detail": "2026-12-16T20:11:42Z"
   },
   {
    "name": "Workflow runs (last 10)",
    "status": "pass",
-   "value": "8/8 succeeded, 0 superseded, avg 31s",
+   "value": "7/7 succeeded, 0 superseded, avg 40s",
    "detail": ""
   },
   {
    "name": "Feeds all returned data (status.json)",
    "status": "pass",
    "value": "12/12",
-   "detail": "run at 2026-12-16T08:06:34+00:00, 8 new"
+   "detail": "run at 2026-12-16T20:10:01+00:00, 11 new"
   },
   {
    "name": "Fetcher runs on sample feed",
@@ -54,19 +54,19 @@
   {
    "name": "news.json under 3 MB",
    "status": "pass",
-   "value": "2408 KB",
+   "value": "2395 KB",
    "detail": ""
   },
   {
    "name": "news.json updated within 3h",
    "status": "pass",
-   "value": "34m ago",
-   "detail": "2026-12-16T08:06:34+00:00"
+   "value": "1h 2m ago",
+   "detail": "2026-12-16T20:10:01+00:00"
   },
   {
    "name": "News items well formed",
    "status": "pass",
-   "value": "4136 items, 0 problems",
+   "value": "4112 items, 0 problems",
    "detail": ""
   },
   {
@@ -84,37 +84,37 @@
   {
    "name": "No category above 30%",
    "status": "pass",
-   "value": "top: New Announcement 21.4%",
-   "detail": "New Announcement 884, Policy / Permits 693, Power / Utility 442, Community 333, General 306, Deals / Investment 301, AI Infrastructure 218, Environment 198, Cancelled / Blocked 175, Construction 163, Analysis / Opinion 150, Economy / Jobs 69, Expansion 58, Politics 55, Markets / Earnings 53, Land Acquisition 22, Operations 16"
+   "value": "top: New Announcement 21.2%",
+   "detail": "New Announcement 871, Policy / Permits 701, Power / Utility 433, Community 330, General 300, Deals / Investment 299, AI Infrastructure 216, Environment 199, Cancelled / Blocked 175, Construction 161, Analysis / Opinion 151, Economy / Jobs 71, Expansion 59, Politics 55, Markets / Earnings 54, Land Acquisition 23, Operations 14"
   },
   {
    "name": "General under 10% of headlines",
    "status": "pass",
-   "value": "7.4%",
+   "value": "7.3%",
    "detail": ""
   },
   {
    "name": "Policy / Permits under 20% of headlines",
    "status": "pass",
-   "value": "16.8%",
+   "value": "17.0%",
    "detail": ""
   },
   {
    "name": "At least 55% of headlines located",
    "status": "pass",
-   "value": "2451/4136 (59.3%)",
-   "detail": "with a company: 511"
+   "value": "2462/4112 (59.9%)",
+   "detail": "with a company: 507"
   },
   {
    "name": "No non-U.S. locations in headlines",
    "status": "pass",
-   "value": "0 of 4131 items",
+   "value": "0 of 4107 items",
    "detail": ""
   },
   {
    "name": "Archive ids unique across all months",
    "status": "pass",
-   "value": "30318 ids, 0 in two months",
+   "value": "30427 ids, 0 in two months",
    "detail": ""
   },
   {
@@ -126,19 +126,19 @@
   {
    "name": "Archive consistent with news.json",
    "status": "pass",
-   "value": "29 month(s), 30318 headlines, earliest 2019-11-18",
+   "value": "29 month(s), 30427 headlines, earliest 2019-11-18",
    "detail": ""
   },
   {
    "name": "Registry ids unique",
    "status": "pass",
-   "value": "806 records, 647 visible",
+   "value": "807 records, 648 visible",
    "detail": ""
   },
   {
    "name": "No registry record lost since the last commit",
    "status": "pass",
-   "value": "806 -> 806",
+   "value": "807 -> 807",
    "detail": ""
   },
   {
@@ -162,7 +162,7 @@
   {
    "name": "Registry news all in the archive",
    "status": "pass",
-   "value": "3250 attached headlines, 0 missing",
+   "value": "3257 attached headlines, 0 missing",
    "detail": ""
   },
   {
@@ -210,13 +210,13 @@
   {
    "name": "Sitemap matches pages",
    "status": "pass",
-   "value": "653 entries (6 site pages + 647 project pages)",
+   "value": "654 entries (6 site pages + 648 project pages)",
    "detail": ""
   },
   {
    "name": "Project pages under 5 MB",
    "status": "pass",
-   "value": "793 pages, 4536 KB",
+   "value": "794 pages, 4545 KB",
    "detail": ""
   },
   {
@@ -276,7 +276,7 @@
   {
    "name": "No secrets in the repo",
    "status": "pass",
-   "value": "0 matches in 907 files",
+   "value": "0 matches in 908 files",
    "detail": ""
   },
   {
@@ -306,7 +306,7 @@
   {
    "name": "Tests pass (pytest)",
    "status": "pass",
-   "value": "284 passed in 2.34s",
+   "value": "284 passed in 2.08s",
    "detail": ""
   },
   {
@@ -378,8 +378,8 @@
   {
    "name": "Browser: Freshness badge shows news.json time",
    "status": "pass",
-   "value": "Updated 36m ago",
-   "detail": "expected Updated 36m ago or Updated 35m ago, title \"Data last updated Dec 16, 2026\""
+   "value": "Updated 1h ago",
+   "detail": "expected Updated 1h ago or Updated 1h ago, title \"Data last updated Dec 16, 2026\""
   },
   {
    "name": "Browser: /radar @1280px loads cleanly",
@@ -480,7 +480,7 @@
   {
    "name": "Browser: Sitemap entries return 200",
    "status": "pass",
-   "value": "653 entries",
+   "value": "654 entries",
    "detail": ""
   },
   {
@@ -490,5 +490,5 @@
    "detail": ""
   }
  ],
- "browser_checked_at": "2026-12-16T08:43:11+00:00"
+ "browser_checked_at": "2026-12-16T21:14:15+00:00"
 }
