@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-16T16:08:49+00:00",
+ "updated": "2026-12-16T17:08:49+00:00",
  "count": 807,
  "visible": 648,
  "records": [
@@ -4095,6 +4095,15 @@
      "published": "2026-12-15T13:07:21+00:00",
      "stage_signal": "Operational",
      "cluster_id": "8dc27ebb9ceca3f2"
+    },
+    {
+     "id": "811d9c02ba83a34f",
+     "title": "Oracle announces completion of gigawatt-scale AI data center campus in Abilene",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOV0RiNkw0Y1VXbzR5MHZ5NXUwdXh0c09RNTktdzNwSjNhZG03NUJOWndZOWl3ZW9YY3FPZjRzejRObHZfMXU5TXdlRFVxbVZuRjkzcDVocmhQQmtYVlZ0SUtNdHcwaVlNUHpFRzVHWFBZOXBlemo4czNsVXJBa1MwNFl3bDk3anJBLXUtYWtvMWlSRVppc2dhaC15bjZKQ0R1RUF6TG8wc2Z4UQ?oc=5",
+     "source": "KTXS",
+     "published": "2026-12-16T15:50:52+00:00",
+     "stage_signal": "Operational",
+     "cluster_id": "811d9c02ba83a34f"
     }
    ],
    "first_seen": "2025-01-01",
@@ -4195,8 +4204,8 @@
    ],
    "capacity_mw": 1200,
    "investment_usd_b": 15.0,
-   "last_news": "2026-12-15T13:07:21+00:00",
-   "sources_count": 23,
+   "last_news": "2026-12-16T15:50:52+00:00",
+   "sources_count": 24,
    "confidence": "high",
    "hidden": false,
    "imported": "2026-10-26",
@@ -22502,6 +22511,15 @@
      "published": "2026-07-06T07:00:00+00:00",
      "stage_signal": "Under construction",
      "cluster_id": "2003383eda42a473"
+    },
+    {
+     "id": "5a46adba01c8b6d9",
+     "title": "Hut 8 delays plans for data center campus expansion in West Feliciana Parish",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ0NZbDlUWjVzZFhsY0NFcHM2YTlKNFBSX004S09KMzA5cHdXcDZDc0w4X3h1aERWTUNLaWFYdF9ab0dkLVl5QWxFOFoyM3dtUzd4UVJCSk4zZ01ROGwxU1FmNURPdWVrRFJXN19rcjlTTE92ckRrTjJGTUl0ZGhLb1Vya01kQmtJUUpqS3ZJWUl5U3RIZG5oNmdWYWw0dndnX1Vza3pTTm45dzlpQ3BvWDNPQ3o2QUQ4aTN2SHQ3QXlCWmpC?oc=5",
+     "source": "10/12 Industry Report",
+     "published": "2026-12-16T16:55:41+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "5a46adba01c8b6d9"
     }
    ],
    "first_seen": "2024-12-17T08:00:00+00:00",
@@ -22528,11 +22546,16 @@
      "date": "2025-01-08T08:00:00+00:00",
      "type": "Approval",
      "headline_id": "487488018a23ab10"
+    },
+    {
+     "date": "2026-12-16T16:55:41+00:00",
+     "type": "Expansion",
+     "headline_id": "5a46adba01c8b6d9"
     }
    ],
    "capacity_mw": 300,
    "investment_usd_b": 12.0,
-   "last_news": "2026-07-06T07:00:00+00:00",
+   "last_news": "2026-12-16T16:55:41+00:00",
    "sources_count": 3,
    "confidence": "high",
    "hidden": false
@@ -29164,6 +29187,15 @@
      "published": "2026-11-02T17:02:35+00:00",
      "stage_signal": "Announced",
      "cluster_id": "2b388884db135406"
+    },
+    {
+     "id": "64155e1d33410d0e",
+     "title": "Texas Approves Chevron Power Plant for Microsoft Data Center",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5",
+     "source": "Bloomberg.com",
+     "published": "2026-12-16T16:05:49+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "64155e1d33410d0e"
     }
    ],
    "first_seen": "2024-12-18T08:00:00+00:00",
@@ -29193,12 +29225,17 @@
      "date": "2026-07-02T07:00:00+00:00",
      "type": "Expansion",
      "headline_id": "387cce2fa415fdc9"
+    },
+    {
+     "date": "2026-12-16T16:05:49+00:00",
+     "type": "Approval",
+     "headline_id": "64155e1d33410d0e"
     }
    ],
    "capacity_mw": 2000,
    "investment_usd_b": null,
-   "last_news": "2026-11-02T17:02:35+00:00",
-   "sources_count": 7,
+   "last_news": "2026-12-16T16:05:49+00:00",
+   "sources_count": 8,
    "confidence": "low",
    "hidden": false,
    "investors": [],
