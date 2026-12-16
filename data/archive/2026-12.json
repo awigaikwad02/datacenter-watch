@@ -39,8 +39,45 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 3323,
+ "count": 3326,
  "items": [
+  {
+   "id": "a9c47a3a8d384c58",
+   "title": "Why a data center legal battle could cost Chatham County millions",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQV9MakJNVjNKOXoxYnlMWmx3SmF1eXJKMUo3MWZITmhMSnRTcnlJME5XWlM3Ty1PM3FIUVpvWWg3TmpjdHRpM2pIRzhzV25XamVvWjVlSkFDemlsRkl1QThtWGJGRnZvUVpNVk95QlNDd0Y3WGtCeUh4czYxSmJZNGQ2SVJoV2ZnYURYRzUyYWYzckhGNHlJR1hITzl1RUdnYXpqMEZjMzQyRk45M1BrZDd6QVdQMm1vQXRwNXU4SQ?oc=5",
+   "source": "WRAL",
+   "published": "2026-12-16T22:11:23+00:00",
+   "feed": "Google News: Data center construction",
+   "category": "Community",
+   "tags": [
+    "Community",
+    "Policy / Permits",
+    "Analysis / Opinion"
+   ],
+   "locations": [
+    {
+     "name": "Chatham County, North Carolina, US",
+     "lat": 35.703,
+     "lon": -79.256,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "NC"
+   ],
+   "state": "NC",
+   "county": "Chatham County, North Carolina, US",
+   "location_precision": "county",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "a9c47a3a8d384c58",
+   "cluster_title": "Why a data center legal battle could cost Chatham County millions"
+  },
   {
    "id": "269cf8b81952ae02",
    "title": "Texas residents want TCEQ to pause data center, gas plant permits",
@@ -288,6 +325,41 @@
    "suppliers": [],
    "cluster_id": "f861e9f8863b2ca9",
    "cluster_title": "Arkansas bill would require public notice of incoming data centers"
+  },
+  {
+   "id": "08931a13e428f356",
+   "title": "New Orleans data centers expected to see more restrictions",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFBUeU10cGRYUzZYZ0x1QWI4S0JXLWlqS1Q2UmdwVmtfRHl4YkpCWFBBcFRmUGVOeFBrOVQ1dFJzQUdEMXZUZzB5WjFlSTU3OU5wVmZiVktQekRUeEY1OTBiYWZHV0dvSXk4Z3hrTkNianBfbkdTM0tab2x1Y0VOSS1QNk5wczYyUURTMEI3dk5tOU5rYzdBVW9NUTZlMldBNjRqZzBfLXNfWlE?oc=5",
+   "source": "Verite News New Orleans",
+   "published": "2026-12-16T21:20:05+00:00",
+   "feed": "Google News: Data center policy",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "New Orleans, Louisiana, US",
+     "lat": 29.9547,
+     "lon": -90.0751,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "LA"
+   ],
+   "state": "LA",
+   "county": null,
+   "location_precision": "city",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "08931a13e428f356",
+   "cluster_title": "New Orleans data centers expected to see more restrictions"
   },
   {
    "id": "47d6193dee395109",
@@ -1807,6 +1879,44 @@
    "suppliers": [],
    "cluster_id": "740dca9b34b6127d",
    "cluster_title": "Gov. Hochul: Don’t Gut the Data Center Moratorium"
+  },
+  {
+   "id": "ee0ff1b33cbabbc0",
+   "title": "Traffic Congestion, Crashes Surge Around Meta’s North Louisiana Data Center",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUkZRSGo2UktNYUFHZEllWk9WSTRWNXRuY2VFOHg3YUdic2NYd3IzR0NmMG1HMmVWZ2JwczNYQXRkOVNpWkNvVWFYSDFfMHhQa2tCMTBvWEtydEl5SThMRWxOazdYOThsekNEUzBHal84QVVuZDNsakctMnhNM053NTQtek5IMm8tYmZkamxyMXE4RFNQMWNxS3Y3VnEyNHFBZHlHYkxLcC1pSktkOERTS3RZZWZhVzRtdm1j?oc=5",
+   "source": "Red River Radio",
+   "published": "2026-12-16T15:35:23+00:00",
+   "feed": "Google News: South and Texas",
+   "category": "AI Infrastructure",
+   "tags": [
+    "AI Infrastructure",
+    "Analysis / Opinion"
+   ],
+   "locations": [
+    {
+     "name": "Louisiana, US",
+     "lat": 31.1,
+     "lon": -92.0,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "LA"
+   ],
+   "state": "LA",
+   "county": null,
+   "location_precision": "state",
+   "companies": [
+    "Meta"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "ee0ff1b33cbabbc0",
+   "cluster_title": "Traffic Congestion, Crashes Surge Around Meta’s North Louisiana Data Center"
   },
   {
    "id": "5da51fe6ea8155b1",
