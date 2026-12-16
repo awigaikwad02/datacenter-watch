@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-16T21:10:41+00:00",
+ "updated": "2026-12-16T22:10:37+00:00",
  "count": 807,
  "visible": 648,
  "records": [
@@ -25021,6 +25021,15 @@
      "published": "2026-12-15T14:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "0f61e7da071aae19"
+    },
+    {
+     "id": "879708eb71426fd5",
+     "title": "Louisiana Public Service Commission to vote today on Meta data center power plant expansion",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82elNGTk1PLU9vYnVDYW4zUTZrdTB0YmxyOFk5eDNWQTA1cUc4RHRXQWdoVmRONHNpdTZ1cThsR2IwZmNwQTRULTcza2ZKMmF6NDdXbjhSRmdNTDI2MURSZw?oc=5",
+     "source": "louisianaradionetwork.com",
+     "published": "2026-12-16T15:30:29+00:00",
+     "stage_signal": "Expansion",
+     "cluster_id": "879708eb71426fd5"
     }
    ],
    "first_seen": "2024-11-19T08:00:00+00:00",
@@ -25150,12 +25159,17 @@
      "date": "2026-12-09T17:33:55+00:00",
      "type": "Expansion",
      "headline_id": "d6b443f243ea306f"
+    },
+    {
+     "date": "2026-12-16T15:30:29+00:00",
+     "type": "Expansion",
+     "headline_id": "879708eb71426fd5"
     }
    ],
    "capacity_mw": 5000,
    "investment_usd_b": 50.0,
-   "last_news": "2026-12-15T14:00:00+00:00",
-   "sources_count": 48,
+   "last_news": "2026-12-16T15:30:29+00:00",
+   "sources_count": 49,
    "confidence": "low",
    "hidden": false,
    "investors": [
