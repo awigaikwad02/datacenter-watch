@@ -39,8 +39,114 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 3353,
+ "count": 3363,
  "items": [
+  {
+   "id": "c1cb6de17b558e45",
+   "title": "Report Counts 191 GW of Proposed BTM Data Center Power Plants",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdnM0bkV1OWZsQk1URk1xWmhjeW1aU2xfOV91OXdXUkczUTUxTFJRU1I3ZzRvbU5qaEt2d3V3VXh3WkxXMEZlT0VsOHllWk5yR1FWUXRocmhyaTNrUVJUcTdpSkRQWGNuMU1Ma0x6M3Qtbm9IV25JN1hfV09nWC1CNkZUZjR3TkpMVHQtaw?oc=5",
+   "source": "RTO Insider",
+   "published": "2026-12-17T01:10:32+00:00",
+   "feed": "Google News: Data center announced",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Power / Utility",
+    "Analysis / Opinion"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "c1cb6de17b558e45",
+   "cluster_title": "Report Counts 191 GW of Proposed BTM Data Center Power Plants"
+  },
+  {
+   "id": "b7a3459cb76f982a",
+   "title": "Entergy’s $15B plan to power Meta data center gets green light",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeTc4T1B5dlpaRjF1c0tNOWxhaVhjU3VSM0wwVUVhdm9NQ2VFTWtxVDJoNDNUT2d0c1AzbHhmRFYyNVkwUkZhUW5rZHdzcE0ta1IwUzlzdEI1amYtampGSVhtS2Q4UUVoTE5UemtWUmpJMTV1dzY2RUkzU0s3RjdkaURiQUhWR0pwQ3lCN3F1V1Nadl9kUVdRR1BjMWZuVXhOY2gtVWtYeDdEYUFNNjhOd3lWRjNGcHFKRVhoaDRwMGI?oc=5",
+   "source": "Verite News New Orleans",
+   "published": "2026-12-17T00:45:12+00:00",
+   "feed": "Google News: Data center power",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Power / Utility",
+    "AI Infrastructure"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [
+    "Meta"
+   ],
+   "utilities": [
+    "Entergy"
+   ],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "investment_usd_b": 15.0,
+   "cluster_id": "b7a3459cb76f982a",
+   "cluster_title": "Entergy’s $15B plan to power Meta data center gets green light"
+  },
+  {
+   "id": "ad5732eb8e704ed6",
+   "title": "Meta’s data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQaTBLQjlzZW4zb3RWZTJmTjM5ZWNWMXVWRnA1cG5PalhHSWJKZHZ0TlFzOEtzRHBldU05WmMyMkZ5RHJiNXlBS0lwX0lja0t2QnFOZ3ViVFhaMjh1WnhYTl9oYUQxU0V0d2d0amFkUEJUYkdPSnYtTF9sZnNoZVpnNlFnX1daalZxZUVJVklndHZ6SGlRd2FDc3M2ZzdVMDE4RHowclNrbHkzY3dfTExIcmE2UlVURXh5d0o3MVJ0eGJqRGxWcnZ6anNYQUJPOTcxY3dhRlM4eG1Namw3ZFRReWRvY0ZQQmVZQzlpYkJvdFl0cXVzWW9LRWhTeXVpUVNpVlUyMFltNWQyUQ?oc=5",
+   "source": "Entergy",
+   "published": "2026-12-17T00:40:55+00:00",
+   "feed": "Google News: South and Texas",
+   "category": "AI Infrastructure",
+   "tags": [
+    "AI Infrastructure",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Richland Parish, Louisiana, US",
+     "lat": 32.4,
+     "lon": -91.6,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    },
+    {
+     "name": "Louisiana, US",
+     "lat": 31.1,
+     "lon": -92.0,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "LA"
+   ],
+   "state": "LA",
+   "county": "Richland Parish, Louisiana, US",
+   "location_precision": "county",
+   "companies": [
+    "Meta"
+   ],
+   "utilities": [
+    "Entergy"
+   ],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "investment_usd_b": 4.0,
+   "cluster_id": "ad5732eb8e704ed6",
+   "cluster_title": "Meta’s data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills"
+  },
   {
    "id": "afb7ebdbafd9e318",
    "title": "Georgia Power deal shifts more energy costs onto data centers",
@@ -97,6 +203,33 @@
    "location_precision": null,
    "companies": [],
    "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "ac9a9a3569da8e91",
+   "cluster_title": "Cutting power to data centers may be only way to prevent rolling outages in summer, grid agency says"
+  },
+  {
+   "id": "b83a2ca8565cf36f",
+   "title": "Cutting power to data centers may be only way to prevent rolling outages in summer: PJM",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNbmM3aDJ1cm9aamIxbjlZdkNleEdXd0pCTUFpQjY5NkNPTExRb2FTZmpZWjFTYk9oLThYOENCeEJnbEdJMllWd2JjREU4WEFIMlFtODBnTXJLNTdjYU1VZ0tBUFpuUVVTb0RfRTJRdS1fQzZ3WFZaeV9QNTVOREt2R25wZk0tNkJQaC1kZkt1aHZWUW1vY2UwQUw5VkhTUmx1MXFqX2JfUGZhOXlHZGRLV1l0VDJRd2RJZDNid3ctRnZNV1loN3dnaXBIOVJMRVRFeXZQMktmRFlHa3p6Q2xiRjhPaWhULVRySDhGSXR0MzI0Y0JfWUdQSnBfM3F6T19iRG9jbkRNZ3J0MDFnTkVOUQ?oc=5",
+   "source": "WJLA",
+   "published": "2026-12-16T23:41:58+00:00",
+   "feed": "Google News: U.S. grid operators",
+   "category": "Operations",
+   "tags": [
+    "Operations",
+    "Power / Utility"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [
+    "PJM"
+   ],
    "investors": [],
    "builders": [],
    "suppliers": [],
@@ -298,6 +431,46 @@
    "suppliers": [],
    "cluster_id": "70ec131ef0dd11b4",
    "cluster_title": "Texas Grid Plans to Delay Data Center Reviews Until April"
+  },
+  {
+   "id": "ad8f9b27bccac5f6",
+   "title": "Louisiana regulators approve $16B in new power for Meta data center",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQNWZVc3J5ckp3S2dEbU5aaFh1UkhsaDFyR0UwUFVMbzZieGlrVjBYSE94UnBMbGRkYXhKb2tmZlJuSzQxclhIRmZLV192dWc1b3JPcER2YTNkSWNCWDc3TXRsQ1BtbmkzX2kyc2VUWEZuZ2RLZHhuY3NQYVFqSl91V0JMOUUzNHZwcFhXU0oxQ1JfNW9wYTdaSnB3ekRsQmVLQVk5aFVBcG9meWdBdFUtN2FCTjI5YXNfVnJtdkdxbE9wX3hOM0NGNTZfRHRld1c2QUJ5S3BLeS1wWGQ1ZzdwQ0hwemVOeVE?oc=5",
+   "source": "WWLTV.com",
+   "published": "2026-12-16T23:17:44+00:00",
+   "feed": "Google News: South and Texas",
+   "category": "Power / Utility",
+   "tags": [
+    "Power / Utility",
+    "AI Infrastructure",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Louisiana, US",
+     "lat": 31.1,
+     "lon": -92.0,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "LA"
+   ],
+   "state": "LA",
+   "county": null,
+   "location_precision": "state",
+   "companies": [
+    "Meta"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "investment_usd_b": 16.0,
+   "cluster_id": "ad8f9b27bccac5f6",
+   "cluster_title": "Louisiana regulators approve $16B in new power for Meta data center"
   },
   {
    "id": "06677d07e810cce4",
@@ -1137,6 +1310,31 @@
    "cluster_title": "New Orleans data centers expected to see more restrictions"
   },
   {
+   "id": "dbc1bca21fc70a59",
+   "title": "N.O. data centers expected to see more restrictions following community feedback",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFBUeU10cGRYUzZYZ0x1QWI4S0JXLWlqS1Q2UmdwVmtfRHl4YkpCWFBBcFRmUGVOeFBrOVQ1dFJzQUdEMXZUZzB5WjFlSTU3OU5wVmZiVktQekRUeEY1OTBiYWZHV0dvSXk4Z3hrTkNianBfbkdTM0tab2x1Y0VOSS1QNk5wczYyUURTMEI3dk5tOU5rYzdBVW9NUTZlMldBNjRqZzBfLXNfWlE?oc=5",
+   "source": "Verite News New Orleans",
+   "published": "2026-12-16T21:20:05+00:00",
+   "feed": "Google News: Data center policy",
+   "category": "Community",
+   "tags": [
+    "Community",
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "dbc1bca21fc70a59",
+   "cluster_title": "N.O. data centers expected to see more restrictions following community feedback"
+  },
+  {
    "id": "3433438bc0867516",
    "title": "Georgia woman details living next to data center",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYWRKSjUxOEFUZm9fQW5FTXNhY21YaXVYZEE1UTlBUE9KVjJVU0FCTDF2RWQ1OHdUNFBabXUxTF93blBUMGpHOU0xa01VX1ZnMnh4UUtXN0xRLXdQeVpmU3c2TnlHYWVWYUpMYkwzT01rY0plT3hNM1pPbS1sUXB4WUE0ay1Xdmx1QTNHeWRzYmHSAZYBQVVfeXFMTWMzOVZQZTdlczNnUF9zNDNaYXZXRC1UWHZMUW9yMkVJMTlMcnFSZHp5VGNWMC1kZVluQURESk5aQjNtejZ4cWhSSXo0VU1EOEU1RVUzMFhYeHJfa01pRlNMN2J4Ri1zNktZa25rUHJhNTdrcEZXWXpJZmxaaTVjVW1DODhHa19KWF9wVHl1ZGNJVFVuckd3?oc=5",
@@ -1309,6 +1507,30 @@
    "suppliers": [],
    "cluster_id": "b36096b2d9164284",
    "cluster_title": "‘A mess’: Ohio data center regulation bill sputtering?: Ohio lame duck session update"
+  },
+  {
+   "id": "c4939afe0416639c",
+   "title": "Clinton County weighs data center ordinance ahead of public hearing",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOd1VWcDdLRHJzbWF3VWtZWVBMRVRBdXJBMVkzdHFYcGpqZlpvQzNqTkpPaVRWOEFscWp0Sl8wcFNvWG9nc2NBVTkyZ3k4NXRJbFBESWxwS3NfR2NCd200eEpybmZxREdwR0xDSXFlVHl2cWgtY0gwRklmS0g1Nko4RGo5M184b3VzWlNMQVBxQXR6Mk4xU2dOcnRITmZnU2hhVFNMRlljdERUZTZHQ0pyWFpjLVZaUklGREx6TUhkOVRldDFQOHFoamoxaTRZcmg0YURXZ0w4a2psS1VQdzFGNHdOdGM1Z001cUJFS3pvRjU?oc=5",
+   "source": "NorthcentralPA.com",
+   "published": "2026-12-16T20:30:00+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "c4939afe0416639c",
+   "cluster_title": "Clinton County weighs data center ordinance ahead of public hearing"
   },
   {
    "id": "09510181a0991d29",
@@ -3485,6 +3707,42 @@
    "suppliers": [],
    "cluster_id": "02bf1a9c67778919",
    "cluster_title": "Loudoun board rejects NOVEC's substation appeal, leaving data center site without power plan"
+  },
+  {
+   "id": "f4fa00ba8f1bf0c6",
+   "title": "Hazelwood data center moratorium awaits council approval",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0NWcFV0TTdUcERYblBBR2tuUy1GakRmbGt0dlgyLUx1aF9UWGU5YWZfUkxhUmY0RFFTWVFLdy1BeEZUbGxidVViOHAtNU5wREM3czk1UTFhYXFWNHlKakRISGRzcFQxNEUzQ2N0LWhXekZkUXVqY2J1ZnludFhieVNORnBuUTQtV2fSAY8BQVVfeXFMTV9GQlRKU250ZDFVTDIyNTZBREhvazZZc1Q4aFZaallCTVZDZjZJUFVEQjVSSDduVWw4SU5obUNRQVl3RTFKM0VZbnByNl9vR0JiVVhiTE1rVEs3dmh4QTBXcnBBQUlIcTBsR3I1LTQ5dXZqY0xnbWlUQld1cDAtU295ZFVDTE1ET2tzeW1LZUk?oc=5",
+   "source": "FOX 2",
+   "published": "2026-12-16T13:10:21+00:00",
+   "feed": "Google News: Data center policy",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Hazelwood, Missouri, US",
+     "lat": 38.7714,
+     "lon": -90.3709,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "St. Louis"
+    }
+   ],
+   "states": [
+    "MO"
+   ],
+   "state": "MO",
+   "county": null,
+   "location_precision": "city",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "f4fa00ba8f1bf0c6",
+   "cluster_title": "Hazelwood data center moratorium awaits council approval"
   },
   {
    "id": "6ab4a1079238edc9",
@@ -10960,6 +11218,31 @@
    "suppliers": [],
    "cluster_id": "584493de514bf91e",
    "cluster_title": "PARKER: Congress Took on Data Center Costs. What About Past-Due Electric Bills?"
+  },
+  {
+   "id": "47303bb2acfcb139",
+   "title": "Rockford City Council approves data center zoning regulations after protest",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRmxsbUNKUFV3SWRUT2J2VFN1akw5eTNsVWNiM3hNZFFuRHRUS3kwNUU0WWtxR2tMaXlKOEczVExEelhoVHMtcGRuRVVyYS1NOGQ2dWtkQzZsUjFhSjh3dUFZejFQTmlXN0h4bjh0VlQxc0d6UWM1cWNtYjVNenB5am1lUGFkcXRTN1ZIdm9seG96dEFGTHdRU2tmOHN5Nzd1endCQ1AyVEdDcFNKcUFENjlfOWZGZFQ3LWZxeFpn0gHSAUFVX3lxTE13Y2ptRTh5WjU0bzBrTVRaME10SnY3UHA1cVo1MU10U0ZkamQ5RnVHR0NkYnIzYzBZSE9qOVBTa0ltcExYUnNnMENCY0ZCZldXZkhiVm9zVnhDRGJ2NGhBNkNTRS1CaUtBNlNrZERVOU1fR0F3V2FSeXB1VTJIeV9wc1FGYkhhNFJhcWZMeGVjM2ZTdzFpZXZVYzNwUlFBUG9XSzFaQ2xVQmJGYUo0c2JwVXFUOTdqOFBUeWtDWmR6SV9HTGdmTGVUeUNaUWZRMXlQQQ?oc=5",
+   "source": "WIFR",
+   "published": "2026-12-15T04:57:00+00:00",
+   "feed": "Google News: Data center policy",
+   "category": "Community",
+   "tags": [
+    "Community",
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "9bde643d1402fc78",
+   "cluster_title": "Rockford City Council approves new zoning regulations for data centers"
   },
   {
    "id": "7a541a3b1dfaebfd",
@@ -32312,6 +32595,43 @@
    "suppliers": [],
    "cluster_id": "fef2857b797dc578",
    "cluster_title": "Data center is dropped from the plan for a development south of The Villages"
+  },
+  {
+   "id": "b8455824acaa5bb1",
+   "title": "Natrona County Official Says Critics Of $500M Data Center Have Improved Plan",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQWxWNEFicG03Z1A5Vmp2a3pucVBsZ19tdnpDZVNBYzNBQWRFdDlldXZIazgwaVg0WkRWS1Q3WVdKcjBXRU54MWtBRHhPbldMNmNDYnNET00yQmxfSTU4ekYxTXl2a3ZWYWFlNTJoTWFkOGQyS1ppYnJiSVQtZllPTGZ4c1hlT3VfX0hNcUxLSE83b1RxczZRQVJPeVNLSHN1ZVg4YVlYM0tmS0V2WkxZWmNwMDhIbkU?oc=5",
+   "source": "Cowboy State Daily",
+   "published": "2026-12-10T17:41:00+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Community"
+   ],
+   "locations": [
+    {
+     "name": "Natrona County, Wyoming, US",
+     "lat": 42.961,
+     "lon": -106.798,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WY"
+   ],
+   "state": "WY",
+   "county": "Natrona County, Wyoming, US",
+   "location_precision": "county",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "investment_usd_b": 0.5,
+   "cluster_id": "b8455824acaa5bb1",
+   "cluster_title": "Natrona County Official Says Critics Of $500M Data Center Have Improved Plan"
   },
   {
    "id": "9ad1240dff0da484",
