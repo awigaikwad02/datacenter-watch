@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-17T03:14:40+00:00",
+ "updated": "2026-12-17T04:14:40+00:00",
  "count": 808,
  "visible": 649,
  "records": [
@@ -25089,6 +25089,15 @@
      "published": "2026-12-16T23:27:23+00:00",
      "stage_signal": "Expansion",
      "cluster_id": "428c5063a192b434"
+    },
+    {
+     "id": "72d7ac639eb0a6a5",
+     "title": "Louisiana Public Service Commission Approves Meta Data Center Power Plan",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcFpOYURFSm4ydXF1MHFsQVNOOHhfOWdPTlI2U3RHNEVwUlEzRmF4NV9MWW9URU8wYTZlWXpHX2tEYUZGd0Y5Q0cwMjVldjR6cm5OTkExbGRqdUFYSWNiOEtQelBXUVJQN0tzSkpEWjFIZDZGZzlyM2xUNWRwc1RabkFaaW9ZUnh0MmlYWGhrbEREY1FFcjhYc25B?oc=5",
+     "source": "Unite.AI",
+     "published": "2026-12-17T01:11:08+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "879708eb71426fd5"
     }
    ],
    "first_seen": "2024-11-19T08:00:00+00:00",
@@ -25228,12 +25237,17 @@
      "date": "2026-12-16T23:16:00+00:00",
      "type": "Approval",
      "headline_id": "06677d07e810cce4"
+    },
+    {
+     "date": "2026-12-17T01:11:08+00:00",
+     "type": "Approval",
+     "headline_id": "72d7ac639eb0a6a5"
     }
    ],
    "capacity_mw": 5000,
    "investment_usd_b": 50.0,
-   "last_news": "2026-12-16T23:27:23+00:00",
-   "sources_count": 51,
+   "last_news": "2026-12-17T01:11:08+00:00",
+   "sources_count": 52,
    "confidence": "low",
    "hidden": false,
    "investors": [
@@ -29274,6 +29288,24 @@
      "published": "2026-12-16T16:05:49+00:00",
      "stage_signal": "Announced",
      "cluster_id": "64155e1d33410d0e"
+    },
+    {
+     "id": "f7abe713683a0b48",
+     "title": "Chevron Wins Texas Approval for Microsoft Data Center Power Plant",
+     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE50SjZzNExPU1BEWjVtNE5ldUNDRHY4VHlBSVJNRHZfQm4ydXJicWg3VWlXTTlUSUx6XzVibmU0OXNmaDUzV3poS09IbWp6ODRBMFdoQzIzNGE?oc=5",
+     "source": "www.tokenpost.com",
+     "published": "2026-12-16T18:28:56+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "f7abe713683a0b48"
+    },
+    {
+     "id": "0508931fee271a0a",
+     "title": "Chevron wins Texas regulator permit approval for data center power plant",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOempqU0VyZ2tLcXYyWEJMbUFFT3lWM0VPdEY3VV9nU3FZTXQwYnZtUE85VVpvMU10ZWpGdkFaX2g0Z21sYWlIaE02QVlpZlQzeGhidXcwS1Fyb09oeFRDWjk3LUJSelR6azh4d25VQjRMZ3JzVTJYNVBPQ2xrdHZ5NmNNSVdWZWd5bFlFT002blRSR3FEbmdjMm9ha212RFpkMm1CRE1rT3gxa0djN2lPdmlyX0ZEZ1VfVnlWcw?oc=5",
+     "source": "Reuters",
+     "published": "2026-12-16T20:57:46+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "f7abe713683a0b48"
     }
    ],
    "first_seen": "2024-12-18T08:00:00+00:00",
@@ -29312,8 +29344,8 @@
    ],
    "capacity_mw": 2000,
    "investment_usd_b": null,
-   "last_news": "2026-12-16T16:05:49+00:00",
-   "sources_count": 8,
+   "last_news": "2026-12-16T20:57:46+00:00",
+   "sources_count": 10,
    "confidence": "low",
    "hidden": false,
    "investors": [],
@@ -45585,7 +45617,7 @@
   },
   {
    "id": "site-detroit-mi-2025-3",
-   "name": "Saline Township data center ($7B, cancelled 2025)",
+   "name": "Saline Township data center ($43B, cancelled 2025)",
    "company": "",
    "companies": [],
    "location": "Saline Township, Michigan, US",
@@ -45679,6 +45711,15 @@
      "published": "2026-12-15T23:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "881670814656b5b5"
+    },
+    {
+     "id": "804a8bb97827dba6",
+     "title": "Saline Township residents frustrated after state approves major tax break for $43 billion data center",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ0tmMGMxTWNVUXpFSG5BeFIzZUJiYUhzdHAtLTIyclFHaWYtWk45WEJqU0Q1aTZnOFg4MFh4ZjRGNTB0ZDc3QWdNUFh2eVBHTzF4bTNpdUF4czVKS2xacHJJN1ZQUHRDZjRadVBBM3htTjFzTkE2UXBCMlYyNHhSQTJpT0NDbXVOeGpJc1dlUmxLbFJ4cmlrdjRWc2RBNDhIblBpdEhhTXRUdmZsbUlHa3o3VjFRSE52X0haX05LeUo0TzNK?oc=5",
+     "source": "WXYZ Channel 7",
+     "published": "2026-12-17T02:47:29+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "881670814656b5b5"
     }
    ],
    "first_seen": "2025-09-11T07:00:00+00:00",
@@ -45705,6 +45746,11 @@
      "headline_id": "881670814656b5b5"
     },
     {
+     "date": "2026-12-17T02:47:29+00:00",
+     "type": "Approval",
+     "headline_id": "804a8bb97827dba6"
+    },
+    {
      "date": "2026-11-01",
      "type": "Moved to Saline Township",
      "headline_id": "9d48d7e35679ec6b",
@@ -45712,8 +45758,8 @@
     }
    ],
    "capacity_mw": null,
-   "investment_usd_b": 7.0,
-   "last_news": "2026-12-15T23:00:00+00:00",
+   "investment_usd_b": 43.0,
+   "last_news": "2026-12-17T02:47:29+00:00",
    "sources_count": 6,
    "confidence": "medium",
    "hidden": false,

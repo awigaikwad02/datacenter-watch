@@ -8,7 +8,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "count": 808,
+ "count": 805,
  "items": [
   {
    "id": "09073598a6a9ec8b",
@@ -121,19 +121,6 @@
    "source": "Billings Gazette",
    "published": "2026-12-16T21:02:41+00:00",
    "state": "MT",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "state",
-   "reason": "no operator, and only a state"
-  },
-  {
-   "id": "0508931fee271a0a",
-   "title": "Chevron wins Texas regulator permit approval for data center power plant",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOempqU0VyZ2tLcXYyWEJMbUFFT3lWM0VPdEY3VV9nU3FZTXQwYnZtUE85VVpvMU10ZWpGdkFaX2g0Z21sYWlIaE02QVlpZlQzeGhidXcwS1Fyb09oeFRDWjk3LUJSelR6azh4d25VQjRMZ3JzVTJYNVBPQ2xrdHZ5NmNNSVdWZWd5bFlFT002blRSR3FEbmdjMm9ha212RFpkMm1CRE1rT3gxa0djN2lPdmlyX0ZEZ1VfVnlWcw?oc=5",
-   "source": "Reuters",
-   "published": "2026-12-16T20:57:46+00:00",
-   "state": "TX",
    "companies": [],
    "builders": [],
    "suppliers": [],
@@ -359,6 +346,19 @@
    "builders": [],
    "suppliers": [],
    "precision": "city",
+   "reason": "no operator, code name or figure"
+  },
+  {
+   "id": "b70f8cf74895a9cd",
+   "title": "Chelan County eyes interim zoning controls for data centers instead of moratorium",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMFB1MWZsUDlNeWQ5X3YzYVo1RG5kRmtSYjhXQUJIT2t6M1h0NUVIMlE5ZnpxU3FjbUtrNUlVak9kTG5VbE56VFpsTFJEM2UzbFhaUGNrSEhfY2Z3dTY1b2l5aV9JZlJoMGE3dkkwT1FCSjVWTUUxZEVIbi1LZkpvMFlnUHd6MHRTVzIwd1FNNnJJaU8xMU9YSWtWRFZ0OXFyaXFqWVVsQkhJbEFxa215bk9SXzMzWXVfM0FzTGQtem1BaGl6dWhDcWhCZklGVmU4YzF0bXNkcVI1T29yYVRMYnV5S2tEaHR1emZFbkVDT1VEQTMtb2s0Y2lXeEdRRURfNDY4X1Bldw?oc=5",
+   "source": "Source ONE News",
+   "published": "2026-12-16T01:11:00+00:00",
+   "state": "WA",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "county",
    "reason": "no operator, code name or figure"
   },
   {
@@ -880,19 +880,6 @@
    "suppliers": [],
    "precision": "state",
    "reason": "no operator, and only a state"
-  },
-  {
-   "id": "b70f8cf74895a9cd",
-   "title": "Chelan County eyes interim zoning controls for data centers instead of moratorium",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMFB1MWZsUDlNeWQ5X3YzYVo1RG5kRmtSYjhXQUJIT2t6M1h0NUVIMlE5ZnpxU3FjbUtrNUlVak9kTG5VbE56VFpsTFJEM2UzbFhaUGNrSEhfY2Z3dTY1b2l5aV9JZlJoMGE3dkkwT1FCSjVWTUUxZEVIbi1LZkpvMFlnUHd6MHRTVzIwd1FNNnJJaU8xMU9YSWtWRFZ0OXFyaXFqWVVsQkhJbEFxa215bk9SXzMzWXVfM0FzTGQtem1BaGl6dWhDcWhCZklGVmU4YzF0bXNkcVI1T29yYVRMYnV5S2tEaHR1emZFbkVDT1VEQTMtb2s0Y2lXeEdRRURfNDY4X1Bldw?oc=5",
-   "source": "Source ONE News",
-   "published": "2026-12-14T08:00:00+00:00",
-   "state": "WA",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "county",
-   "reason": "no operator, code name or figure"
   },
   {
    "id": "e26aa310f559434f",
@@ -10498,32 +10485,6 @@
    "source": "FOX 17 West Michigan News",
    "published": "2026-11-17T04:32:48+00:00",
    "state": "MI",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "city",
-   "reason": "no operator, code name or figure"
-  },
-  {
-   "id": "31d5e173c13b1041",
-   "title": "Montana joins federal fast-track permitting program as concerns grow over proposed Broadview data center",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWWMzc0FqNFJtaGI5amZ2U09SNDJHbEZzUDdQY3pJUFp0dzAtcHV1d0FnczVhb3Z3a29JMzdUcnRxN1RJR2U4X0haMW1fUktlNEtTZ21ROUloX25jSHFFZlliU2VFb2pncTdYbG80el9jRTlKMU1VdjhadVctVDY0RUVISEJ5S04zOWlRTDVzRnVISGpLMl9SbnVfUTlDYUxuWnFzUmFYTTlCNy0ya1pjMTlFNlFyczlmcXU2bjBBWEphdWpPM1d3Rm5R?oc=5",
-   "source": "KTVQ",
-   "published": "2026-11-17T03:49:25+00:00",
-   "state": "MT",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "state",
-   "reason": "no operator, and only a state"
-  },
-  {
-   "id": "c85ee2d5379dc9ef",
-   "title": "Broken Arrow City Council extends data center moratorium through June 2027",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNemVhbEx3YzFOMUh5enM1OTZ3eVNEenJqUmxoUlQzMEpnXzVoMFRlcldtdGJMeXJPcXZYaXVVWjNja0VBdkpuTWpyREdVSzEtVUIyaG1iVWotLUJlTTRhd2dKcTVlZllqN1BHcFhKUk9DSjJuMlhFaEp5MkdZWVpwMHN0SzVhUlhDTENtdzZVUTFoODFKeHo0cnB1TFZWWDh6TFlqdFVXVWo1LWdoMkNNMlpNaEYzd2R5V3BJUjBpUms?oc=5",
-   "source": "News On 6",
-   "published": "2026-11-17T03:43:02+00:00",
-   "state": "OK",
    "companies": [],
    "builders": [],
    "suppliers": [],
