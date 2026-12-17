@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-17T11:16:27+00:00",
- "count": 808,
- "visible": 649,
+ "updated": "2026-12-17T12:16:42+00:00",
+ "count": 809,
+ "visible": 648,
  "records": [
   {
    "id": "amazon-georgia",
@@ -10920,6 +10920,15 @@
      "published": "2026-03-31T07:00:00+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "b036fdfd83f108a5"
+    },
+    {
+     "id": "4734c54388501c4f",
+     "title": "Beale Infrastructure tops out data center outside Tulsa, Oklahoma",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNempjNmRpSXU2UUJBdHFnN0xNNU5rMUlVYnI4TVN2bWYwNTZuNlpVZ3JLd2tCVnNzT3pMUTNWWl9NSjRhQ3NXLVZPeGllZ2huSWRHUU44b1JBaWVmZHI0b0JxUS1lUnFTTWhlakpWT2NYTnJRdWdZSkp0dlVvcXMxUGNTRHo4ZXZvWTBqN3JGYkNQeDBzak0tVHhmaFIzVVBqbmRIakJ1MUx4cW5Z?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2026-12-17T11:18:53+00:00",
+     "stage_signal": "Under construction",
+     "cluster_id": "4734c54388501c4f"
     }
    ],
    "first_seen": "2026-01-06T08:00:00+00:00",
@@ -10930,7 +10939,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "status": "Cancelled / Blocked",
+   "status": "Under construction",
    "status_history": [
     {
      "date": "2026-01-06T08:00:00+00:00",
@@ -10941,6 +10950,11 @@
      "date": "2026-03-30T07:00:00+00:00",
      "status": "Cancelled / Blocked",
      "headline_id": "e92dafef83560b91"
+    },
+    {
+     "date": "2026-12-17T11:18:53+00:00",
+     "status": "Under construction",
+     "headline_id": "4734c54388501c4f"
     }
    ],
    "events": [
@@ -10948,11 +10962,16 @@
      "date": "2026-03-30T07:00:00+00:00",
      "type": "Cancelled",
      "headline_id": "e92dafef83560b91"
+    },
+    {
+     "date": "2026-12-17T11:18:53+00:00",
+     "type": "Revived",
+     "headline_id": "4734c54388501c4f"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-03-31T07:00:00+00:00",
+   "last_news": "2026-12-17T11:18:53+00:00",
    "sources_count": 3,
    "confidence": "low",
    "hidden": false
@@ -29356,6 +29375,15 @@
      "published": "2026-12-16T20:57:46+00:00",
      "stage_signal": "Announced",
      "cluster_id": "f7abe713683a0b48"
+    },
+    {
+     "id": "16d52ab2bed977c4",
+     "title": "Chevron secures Texas regulatory approval for data center power plant",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeWZuM2hiUm1hTmxaRjZIWWcyUm1wMThxNGE1MjVrRVVtME1EUUtRNTd6T2lUbXdkWVNMTk5RdVBSbFpub1NPUkFlX0lxeS1TbDRuajgtcjdJWkRZU2M5b2hiYVpfVU4zSTBCX1RuNE9DZ1ByYWlMX3dkd0JmUmFNckpndVJPbG1GeWFTMXhkV3ozcTZMbXJqckExdkJCVDdM?oc=5",
+     "source": "Oil & Gas 360",
+     "published": "2026-12-16T21:40:59+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "f7abe713683a0b48"
     }
    ],
    "first_seen": "2024-12-18T08:00:00+00:00",
@@ -29394,8 +29422,8 @@
    ],
    "capacity_mw": 2000,
    "investment_usd_b": null,
-   "last_news": "2026-12-16T20:57:46+00:00",
-   "sources_count": 10,
+   "last_news": "2026-12-16T21:40:59+00:00",
+   "sources_count": 11,
    "confidence": "low",
    "hidden": false,
    "investors": [],
@@ -31265,165 +31293,25 @@
    "notes": "",
    "umbrella": true,
    "umbrella_company": "OpenAI",
-   "news": [
-    {
-     "id": "03046e8871686251",
-     "title": "ChatGPT-creator OpenAI announces massive new data center in Michigan",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUtWOG44X2tlaUpMY19lME1idlJXdGRMQ28wbDVmLWc4WUdtVkZuX1NlNlpNUmNWQVVXZVpzdVp3TVVGLUk2RmJXUmNYSHR1RG93ZGJFbHNsOU94WTlUQnlRU3lYbzlmemVaRjFTeFNNOC1mQjM3VWVJdkhHMGYwNnhsX3dmV19TdHdLaEViRDRmOV9vcTAtWHo1X1BzQmRwdDVNNmFZa2lkQkR6WmFNT0czaS1xUGhjZXBj?oc=5",
-     "source": "MLive.com",
-     "published": "2025-10-30T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "7ea17bff74e970f7"
-    },
-    {
-     "id": "7ea17bff74e970f7",
-     "title": "OpenAI, Oracle plan 1 gigawatt Stargate data center in Michigan with Related Digital",
-     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTndlZUhPR25xRm1DOUJidWlzWHNwNmlSb19JTFd1S2g3RlB3RTRVWVJmUGtobkIyNWE4d1lWM2tjVjhUSWtKMlo2aHhWVGl4Zk1xUFBQd1I4d3dPWUZndXF2bWlRRkRBYThqYzlKeDRHbkFVd0VjV0piZEhMUm90M1kwajI5MmdxU1k3eWdBbGxGVC1ESlNXUXFiMXBUU2xDV29hNXlLMFZjN1pEaEJTMEd4bkpJODJCUGZN?oc=5",
-     "source": "Reuters",
-     "published": "2025-10-30T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "7ea17bff74e970f7"
-    },
-    {
-     "id": "6bcdf666d2ba5c47",
-     "title": "Michigan Chosen to Build Multi-Billion-Dollar OpenAI Stargate Data Center Facility",
-     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNDNkLXEwLU1HX3N3d0F2T3pvRUl1Q2trOVZOVVdyR3lJYmlGZHNKM3JJYnRlc3pnNlFubU93UkRCMEd5OWxxUDFodS1wcjVMc1FIUVpmQno1aHhHM3V1bnBMUldBV2N4dlprRFZSRENFNFltZ056emRBaExBclZxQk9qS1FUcHZtUHJWLVlnZ0FNb0FUTUZGWlVzdnRNYURFRjEzc0tVSFRvLU5fMDN4VjZDOENMVWvSAccBQVVfeXFMT1JGcXRsc3l4VUgzT2VlQ092SWlFWmxUOTF0UWZJNkNST0pVcy1lenhmN2s2Z2VIS01saWI2N0xOenVEZUQxLXZ1MnNzbktfdVdUdUlUZjNPcElrcUhFeThhcEJSMFdGTlVTUWZPVlV6TXAyS2o0OWozUjFHVDl6cW5qSUxnSW5yMEc5UE1qQ3BRc0F6TXpwSjB0QWxaYnpoa28zSENycWpzaTNhZFNRMk0tYmpwNFdhWk5VZ1J0ZWxDbHhLYzFKMA?oc=5",
-     "source": "ConstructConnect News",
-     "published": "2025-11-05T08:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "7ea17bff74e970f7"
-    },
-    {
-     "id": "e9bdc74eeb7359ec",
-     "title": "OpenAI data center planned for farmland in Saline",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZm5zZ1VpSHp2SEN6aUtFUWtLc0stN29nbFk3ZUZhZVV1SEl1bUhKOGM4eTFxQ3pOUjJ6UEF2Y1FVdzlPQjRNVUdxU0tQUFhORlQ3Nl9vV3BZc1RfR0RUNVoyZzJEd3hVZ3R2Rkdhb2FZNjJxS3Q1cXBkMEltcWRyU1hja1BITjdsS1RVa19LV19TbVpJOFBfVm9B?oc=5",
-     "source": "The Michigan Daily",
-     "published": "2025-12-02T08:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "e9bdc74eeb7359ec"
-    },
-    {
-     "id": "7b546986fe323e6f",
-     "title": "Judge denies rural neighbor’s effort to intervene in OpenAI, Oracle data center suit",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX25xaExiUzZZWUtHZ3EyOGNsWVB4UnVVQVdjcHJSd1I4Y1NlaVFnWXExTTZaUzZBa0VIMXdZMDRVQVBPeVNVb2h1TlYzZEYzYTF4VHRxWTVKTWRXRFVVTHNuaXF5bU5tUVRsVnhxNEx1S0tnRnVZVzBtX1cyLTJEMUJ6aG53RDVvR3pLM3QxVU83S1hYUDhxV0VHRHItRDlIU0VKb1ZZZW1PV2gtUXBPU3lLbGNZenVhMGtyMkp3elBvVDZldU85YUl4M2E?oc=5",
-     "source": "MLive.com",
-     "published": "2026-02-20T08:00:00+00:00",
-     "stage_signal": "Cancelled / Blocked",
-     "cluster_id": "7b546986fe323e6f"
-    },
-    {
-     "id": "9583388af208e539",
-     "title": "Judge again denies rural resident’s intervention in OpenAI data center project",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkZ3R1FRalNIVm13NnBzWkpoSDVkZ0VRVUpkODRSaXlyZHBEdnZ5QXh6cFQ4aWFwNVEzQTRtOHdXQTU5ZTBVMjNDWnAxVTZ6QndxTUZxMm1adFhoS2dnX3hfcGV0ZzNkc2dMT0l5SFhxUXBBaURDYjZENEI2eEFjUzROd3ZTenZXNm9VVzJmRlRNSjVVaFgxTHgxNGJJREI3Ry1NZ2dSRjZfOFFaUFlqUkd6dVZtMkMwaVJKMG9FM3I1cTZXS2c?oc=5",
-     "source": "MLive.com",
-     "published": "2026-04-08T07:00:00+00:00",
-     "stage_signal": "Cancelled / Blocked",
-     "cluster_id": "9583388af208e539"
-    },
-    {
-     "id": "73124b6812c34fb3",
-     "title": "Whitmer poses next to OpenAI CEO for Michigan data center groundbreaking – drawing ire",
-     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUG9IUTB4YlZKc2xxS3NzVzVHZUluVWs4bEVfQ0lhMzdXSk5PMlFwa01ILW9mYVp1V2s3Qk1kT2JBRThkNXhzc0k5dnl2Q2JIbDlCZVE3a09JS0NmZE5HNEhSbF92b3ZKeWprZDM2Z3p3X3BISi1BVlZyTTBfN000bWhBWmxRNC1NdWxnWm1IVFFxNzVfd0FjQlp5eEhLdVdnVTlwSFNnbk1YMUQ1SVhXQ09RTWVnWDdzTWIyQktDQTg1NXRNWGNz?oc=5",
-     "source": "MLive.com",
-     "published": "2026-06-02T07:00:00+00:00",
-     "stage_signal": "Under construction",
-     "cluster_id": "73124b6812c34fb3"
-    },
-    {
-     "id": "80c14915990cb4c9",
-     "title": "Democrats Split on Saline Data Center Groundbreaking with OpenAI Founder",
-     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUmhGQVFaSGtNX0RlTGQwMUlYMXFOeGZ6NXA1ckpGaDh0bENIanY0QUgxZjBfckZIenRnWWhrSFptczg0aFJwZ1RJaGVBdHNOcmNLQ2pCUTlFRjl5NUgwa0RBbVhPRVl0RjNJWlpGeDE4VTZ6MFI0SmhHTVlVbUpycTZaaExNMDFOcnBqZUp3QjdNQjhIWkFXMVoxSU5jMTQ4cXYwaktn?oc=5",
-     "source": "The Michigan Chronicle",
-     "published": "2026-06-02T07:00:00+00:00",
-     "stage_signal": "Under construction",
-     "cluster_id": "80c14915990cb4c9"
-    },
-    {
-     "id": "8100c6da2d9490d3",
-     "title": "5 takeaways from OpenAI, Oracle data center groundbreaking south of Ann Arbor",
-     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdTVkbGxjV1ZEODhZb3UwU2tuT20yT3J0OWtGZmlJWUt2TWtuTzM5NF83cHEzSTY1eXduRFNJMHBpbjA0NUluRU1TclRJVW9IOFRYSVJyekpxOTNid0dROEpFZGJUV0E0Nlo5VmF6ajR6WDN2d0FzZ20xbGtTTEFZaWNrQTF5eUJwajFSMm5CSEd5M0dOYno5RFRKSkdrcDhib1JsSFJQbVdpRTdwbWhHdVA0Rk5ZbEVCOWJjWlJrc3JNR25k?oc=5",
-     "source": "MLive.com",
-     "published": "2026-06-02T07:00:00+00:00",
-     "stage_signal": "Under construction",
-     "cluster_id": "e2556e5e19abc8c7"
-    },
-    {
-     "id": "18a2b2557e30c6c7",
-     "title": "Pond near Oracle, OpenAI data center construction site recovering after level drops",
-     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWmdLVjRmYXBuYzI1RU1lWjhJVlF4ZlR2RzZMakJWRmtBVF8tVWdZbnpMd0ZOZ0o5SFNYMWhma20yNjZpbFY4VWthR2lCWXVVWDFoTHMwcU9ZbkQ2MGNoVnVobms1WjN3aWJOeXpjMlpBVlIyVl82aWJHR0VJSTUwQnBLeC1LWUg5S012UDZyQ1pTMFozal9rc3hvd2VYTk9zS3I0WDZoajVmb1RhbGdqRk1JQlNVNDZ6QWFzWGpOcVk0X1dPdjhnLUtiZjk?oc=5",
-     "source": "MLive.com",
-     "published": "2026-07-13T07:00:00+00:00",
-     "stage_signal": null,
-     "cluster_id": "18a2b2557e30c6c7"
-    },
-    {
-     "id": "e7d9ca05af1350c5",
-     "title": "Township near Ann Arbor approves much smaller tax break for $43B Oracle, OpenAI data center",
-     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSkwxdVdRM0FJT2hady0tOHVvQ2ZtYlBYZDJTRUZfTlE1OXViUGhpUEQtUmprX1JESi1HcmxFVExFR1VZa013bW1Vaml2eFVDT2JDdEN6T21UcjNGRUVKLXFUOXdDRkNfNDhRellySjhDTEVBNEFXdHIwdnV3TnJjVTZOcUpycEdqdjRiY1hKNU1mZGtzVnRqQlhneW5xNUVIU2hxUFRfLV95a1lrMTFIUlVaU2ZjLXlteFpFUVBfNjltNVNOXzJtRUh4cTl3Uk02WldsT2hR?oc=5",
-     "source": "MLive.com",
-     "published": "2026-07-15T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "e7d9ca05af1350c5"
-    },
-    {
-     "id": "f291ac9ea9a2529e",
-     "title": "Public hearing set on OpenAI, Oracle data center’s proposal to discharge wastewater into Saline River",
-     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZmJ2ekM3RjZLRzd5VEtVbUVVemgwckxCaHdsU3VUa0V0N1RscTVXbnJpbzQ2ZVhKV05zeWFvcDctTW1oLXktLXFTNnVGeVBlaVJYaGlzSkhBdy1XQ1ZlUl9vdms0dmJYNTdFaUZmWGRPbmZ2d1I2Mmpxei1zZ0ZiNFh5SmJ0MEk0bW1QUDNyajQtanNrSGkyWlBlTy1zbkxyMzY3Rk1GQUpCVy1mSHl4ZjlXdjJ0X2ItdFk0MHA2aG8xTEE3QTQwSjVBbE1oT1c4cmxWQ3cwc0YtYldUQjZlQ3YtOA?oc=5",
-     "source": "MLive.com",
-     "published": "2026-09-12T07:00:00+00:00",
-     "stage_signal": "Announced",
-     "cluster_id": "f291ac9ea9a2529e"
-    }
-   ],
+   "news": [],
    "first_seen": "2025-10-30T07:00:00+00:00",
    "utilities": [],
-   "status": "Under construction",
-   "status_history": [
-    {
-     "date": "2025-10-30T07:00:00+00:00",
-     "status": "Announced",
-     "headline_id": "03046e8871686251"
-    },
-    {
-     "date": "2026-02-20T08:00:00+00:00",
-     "status": "Cancelled / Blocked",
-     "headline_id": "7b546986fe323e6f"
-    },
-    {
-     "date": "2026-06-02T07:00:00+00:00",
-     "status": "Under construction",
-     "headline_id": "73124b6812c34fb3"
-    }
-   ],
-   "events": [
-    {
-     "date": "2026-02-20T08:00:00+00:00",
-     "type": "Cancelled",
-     "headline_id": "7b546986fe323e6f"
-    },
-    {
-     "date": "2026-06-02T07:00:00+00:00",
-     "type": "Revived",
-     "headline_id": "73124b6812c34fb3"
-    },
-    {
-     "date": "2026-07-15T07:00:00+00:00",
-     "type": "Approval",
-     "headline_id": "e7d9ca05af1350c5"
-    }
-   ],
-   "capacity_mw": 1000,
-   "investment_usd_b": 43.0,
-   "last_news": "2026-09-12T07:00:00+00:00",
-   "sources_count": 5,
+   "status": "Announced",
+   "status_history": [],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": null,
+   "sources_count": 0,
    "confidence": "low",
-   "hidden": false,
+   "hidden": true,
    "investors": [
     "SoftBank"
    ],
    "builders": [],
    "suppliers": [],
-   "name_hints": []
+   "name_hints": [],
+   "merged_into": "oracle-saline-mi-2026"
   },
   {
    "id": "openai-nm-unnamed",
@@ -31839,7 +31727,88 @@
    "notes": "",
    "umbrella": true,
    "umbrella_company": "Oracle",
+   "news": [],
+   "first_seen": "2026-04-01T07:00:00+00:00",
+   "utilities": [],
+   "status": "Announced",
+   "status_history": [],
+   "events": [],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": null,
+   "sources_count": 0,
+   "confidence": "low",
+   "hidden": true,
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "name_hints": [],
+   "merged_into": "oracle-saline-mi-2026"
+  },
+  {
+   "id": "oracle-saline-mi-2026",
+   "name": "Oracle Saline data center",
+   "company": "Oracle, OpenAI",
+   "companies": [
+    "Oracle",
+    "OpenAI"
+   ],
+   "location": "Saline, Michigan, US",
+   "state": "MI",
+   "county": null,
+   "city": "Saline, Michigan, US",
+   "lat": 42.1667,
+   "lon": -83.7816,
+   "precision": "city",
+   "curated": false,
+   "verified": false,
+   "notes": "",
    "news": [
+    {
+     "id": "03046e8871686251",
+     "title": "ChatGPT-creator OpenAI announces massive new data center in Michigan",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTUtWOG44X2tlaUpMY19lME1idlJXdGRMQ28wbDVmLWc4WUdtVkZuX1NlNlpNUmNWQVVXZVpzdVp3TVVGLUk2RmJXUmNYSHR1RG93ZGJFbHNsOU94WTlUQnlRU3lYbzlmemVaRjFTeFNNOC1mQjM3VWVJdkhHMGYwNnhsX3dmV19TdHdLaEViRDRmOV9vcTAtWHo1X1BzQmRwdDVNNmFZa2lkQkR6WmFNT0czaS1xUGhjZXBj?oc=5",
+     "source": "MLive.com",
+     "published": "2025-10-30T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "7ea17bff74e970f7"
+    },
+    {
+     "id": "7ea17bff74e970f7",
+     "title": "OpenAI, Oracle plan 1 gigawatt Stargate data center in Michigan with Related Digital",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTndlZUhPR25xRm1DOUJidWlzWHNwNmlSb19JTFd1S2g3RlB3RTRVWVJmUGtobkIyNWE4d1lWM2tjVjhUSWtKMlo2aHhWVGl4Zk1xUFBQd1I4d3dPWUZndXF2bWlRRkRBYThqYzlKeDRHbkFVd0VjV0piZEhMUm90M1kwajI5MmdxU1k3eWdBbGxGVC1ESlNXUXFiMXBUU2xDV29hNXlLMFZjN1pEaEJTMEd4bkpJODJCUGZN?oc=5",
+     "source": "Reuters",
+     "published": "2025-10-30T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "7ea17bff74e970f7"
+    },
+    {
+     "id": "6bcdf666d2ba5c47",
+     "title": "Michigan Chosen to Build Multi-Billion-Dollar OpenAI Stargate Data Center Facility",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNDNkLXEwLU1HX3N3d0F2T3pvRUl1Q2trOVZOVVdyR3lJYmlGZHNKM3JJYnRlc3pnNlFubU93UkRCMEd5OWxxUDFodS1wcjVMc1FIUVpmQno1aHhHM3V1bnBMUldBV2N4dlprRFZSRENFNFltZ056emRBaExBclZxQk9qS1FUcHZtUHJWLVlnZ0FNb0FUTUZGWlVzdnRNYURFRjEzc0tVSFRvLU5fMDN4VjZDOENMVWvSAccBQVVfeXFMT1JGcXRsc3l4VUgzT2VlQ092SWlFWmxUOTF0UWZJNkNST0pVcy1lenhmN2s2Z2VIS01saWI2N0xOenVEZUQxLXZ1MnNzbktfdVdUdUlUZjNPcElrcUhFeThhcEJSMFdGTlVTUWZPVlV6TXAyS2o0OWozUjFHVDl6cW5qSUxnSW5yMEc5UE1qQ3BRc0F6TXpwSjB0QWxaYnpoa28zSENycWpzaTNhZFNRMk0tYmpwNFdhWk5VZ1J0ZWxDbHhLYzFKMA?oc=5",
+     "source": "ConstructConnect News",
+     "published": "2025-11-05T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "7ea17bff74e970f7"
+    },
+    {
+     "id": "e9bdc74eeb7359ec",
+     "title": "OpenAI data center planned for farmland in Saline",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZm5zZ1VpSHp2SEN6aUtFUWtLc0stN29nbFk3ZUZhZVV1SEl1bUhKOGM4eTFxQ3pOUjJ6UEF2Y1FVdzlPQjRNVUdxU0tQUFhORlQ3Nl9vV3BZc1RfR0RUNVoyZzJEd3hVZ3R2Rkdhb2FZNjJxS3Q1cXBkMEltcWRyU1hja1BITjdsS1RVa19LV19TbVpJOFBfVm9B?oc=5",
+     "source": "The Michigan Daily",
+     "published": "2025-12-02T08:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e9bdc74eeb7359ec"
+    },
+    {
+     "id": "7b546986fe323e6f",
+     "title": "Judge denies rural neighbor’s effort to intervene in OpenAI, Oracle data center suit",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX25xaExiUzZZWUtHZ3EyOGNsWVB4UnVVQVdjcHJSd1I4Y1NlaVFnWXExTTZaUzZBa0VIMXdZMDRVQVBPeVNVb2h1TlYzZEYzYTF4VHRxWTVKTWRXRFVVTHNuaXF5bU5tUVRsVnhxNEx1S0tnRnVZVzBtX1cyLTJEMUJ6aG53RDVvR3pLM3QxVU83S1hYUDhxV0VHRHItRDlIU0VKb1ZZZW1PV2gtUXBPU3lLbGNZenVhMGtyMkp3elBvVDZldU85YUl4M2E?oc=5",
+     "source": "MLive.com",
+     "published": "2026-02-20T08:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "7b546986fe323e6f"
+    },
     {
      "id": "b4e46a66b4a604ec",
      "title": "Michigan approves 1.3 GW BESS portfolio, including contested Oracle data center assets",
@@ -31848,6 +31817,15 @@
      "published": "2026-04-01T07:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "b4e46a66b4a604ec"
+    },
+    {
+     "id": "9583388af208e539",
+     "title": "Judge again denies rural resident’s intervention in OpenAI data center project",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbkZ3R1FRalNIVm13NnBzWkpoSDVkZ0VRVUpkODRSaXlyZHBEdnZ5QXh6cFQ4aWFwNVEzQTRtOHdXQTU5ZTBVMjNDWnAxVTZ6QndxTUZxMm1adFhoS2dnX3hfcGV0ZzNkc2dMT0l5SFhxUXBBaURDYjZENEI2eEFjUzROd3ZTenZXNm9VVzJmRlRNSjVVaFgxTHgxNGJJREI3Ry1NZ2dSRjZfOFFaUFlqUkd6dVZtMkMwaVJKMG9FM3I1cTZXS2c?oc=5",
+     "source": "MLive.com",
+     "published": "2026-04-08T07:00:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "9583388af208e539"
     },
     {
      "id": "a6e6903cae5196e1",
@@ -31895,6 +31873,60 @@
      "cluster_id": "95dc19dbad58b84d"
     },
     {
+     "id": "73124b6812c34fb3",
+     "title": "Whitmer poses next to OpenAI CEO for Michigan data center groundbreaking – drawing ire",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUG9IUTB4YlZKc2xxS3NzVzVHZUluVWs4bEVfQ0lhMzdXSk5PMlFwa01ILW9mYVp1V2s3Qk1kT2JBRThkNXhzc0k5dnl2Q2JIbDlCZVE3a09JS0NmZE5HNEhSbF92b3ZKeWprZDM2Z3p3X3BISi1BVlZyTTBfN000bWhBWmxRNC1NdWxnWm1IVFFxNzVfd0FjQlp5eEhLdVdnVTlwSFNnbk1YMUQ1SVhXQ09RTWVnWDdzTWIyQktDQTg1NXRNWGNz?oc=5",
+     "source": "MLive.com",
+     "published": "2026-06-02T07:00:00+00:00",
+     "stage_signal": "Under construction",
+     "cluster_id": "73124b6812c34fb3"
+    },
+    {
+     "id": "80c14915990cb4c9",
+     "title": "Democrats Split on Saline Data Center Groundbreaking with OpenAI Founder",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUmhGQVFaSGtNX0RlTGQwMUlYMXFOeGZ6NXA1ckpGaDh0bENIanY0QUgxZjBfckZIenRnWWhrSFptczg0aFJwZ1RJaGVBdHNOcmNLQ2pCUTlFRjl5NUgwa0RBbVhPRVl0RjNJWlpGeDE4VTZ6MFI0SmhHTVlVbUpycTZaaExNMDFOcnBqZUp3QjdNQjhIWkFXMVoxSU5jMTQ4cXYwaktn?oc=5",
+     "source": "The Michigan Chronicle",
+     "published": "2026-06-02T07:00:00+00:00",
+     "stage_signal": "Under construction",
+     "cluster_id": "80c14915990cb4c9"
+    },
+    {
+     "id": "8100c6da2d9490d3",
+     "title": "5 takeaways from OpenAI, Oracle data center groundbreaking south of Ann Arbor",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdTVkbGxjV1ZEODhZb3UwU2tuT20yT3J0OWtGZmlJWUt2TWtuTzM5NF83cHEzSTY1eXduRFNJMHBpbjA0NUluRU1TclRJVW9IOFRYSVJyekpxOTNid0dROEpFZGJUV0E0Nlo5VmF6ajR6WDN2d0FzZ20xbGtTTEFZaWNrQTF5eUJwajFSMm5CSEd5M0dOYno5RFRKSkdrcDhib1JsSFJQbVdpRTdwbWhHdVA0Rk5ZbEVCOWJjWlJrc3JNR25k?oc=5",
+     "source": "MLive.com",
+     "published": "2026-06-02T07:00:00+00:00",
+     "stage_signal": "Under construction",
+     "cluster_id": "e2556e5e19abc8c7"
+    },
+    {
+     "id": "18a2b2557e30c6c7",
+     "title": "Pond near Oracle, OpenAI data center construction site recovering after level drops",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWmdLVjRmYXBuYzI1RU1lWjhJVlF4ZlR2RzZMakJWRmtBVF8tVWdZbnpMd0ZOZ0o5SFNYMWhma20yNjZpbFY4VWthR2lCWXVVWDFoTHMwcU9ZbkQ2MGNoVnVobms1WjN3aWJOeXpjMlpBVlIyVl82aWJHR0VJSTUwQnBLeC1LWUg5S012UDZyQ1pTMFozal9rc3hvd2VYTk9zS3I0WDZoajVmb1RhbGdqRk1JQlNVNDZ6QWFzWGpOcVk0X1dPdjhnLUtiZjk?oc=5",
+     "source": "MLive.com",
+     "published": "2026-07-13T07:00:00+00:00",
+     "stage_signal": null,
+     "cluster_id": "18a2b2557e30c6c7"
+    },
+    {
+     "id": "e7d9ca05af1350c5",
+     "title": "Township near Ann Arbor approves much smaller tax break for $43B Oracle, OpenAI data center",
+     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSkwxdVdRM0FJT2hady0tOHVvQ2ZtYlBYZDJTRUZfTlE1OXViUGhpUEQtUmprX1JESi1HcmxFVExFR1VZa013bW1Vaml2eFVDT2JDdEN6T21UcjNGRUVKLXFUOXdDRkNfNDhRellySjhDTEVBNEFXdHIwdnV3TnJjVTZOcUpycEdqdjRiY1hKNU1mZGtzVnRqQlhneW5xNUVIU2hxUFRfLV95a1lrMTFIUlVaU2ZjLXlteFpFUVBfNjltNVNOXzJtRUh4cTl3Uk02WldsT2hR?oc=5",
+     "source": "MLive.com",
+     "published": "2026-07-15T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e7d9ca05af1350c5"
+    },
+    {
+     "id": "f291ac9ea9a2529e",
+     "title": "Public hearing set on OpenAI, Oracle data center’s proposal to discharge wastewater into Saline River",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZmJ2ekM3RjZLRzd5VEtVbUVVemgwckxCaHdsU3VUa0V0N1RscTVXbnJpbzQ2ZVhKV05zeWFvcDctTW1oLXktLXFTNnVGeVBlaVJYaGlzSkhBdy1XQ1ZlUl9vdms0dmJYNTdFaUZmWGRPbmZ2d1I2Mmpxei1zZ0ZiNFh5SmJ0MEk0bW1QUDNyajQtanNrSGkyWlBlTy1zbkxyMzY3Rk1GQUpCVy1mSHl4ZjlXdjJ0X2ItdFk0MHA2aG8xTEE3QTQwSjVBbE1oT1c4cmxWQ3cwc0YtYldUQjZlQ3YtOA?oc=5",
+     "source": "MLive.com",
+     "published": "2026-09-12T07:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "f291ac9ea9a2529e"
+    },
+    {
      "id": "63690e223c4f2e75",
      "title": "Michigan approves solar farm near Oracle data center despite local opposition",
      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzZJS0tkNmIyMkZibjl2OXBGNzkybmtIU2l0R2d1UmlSVXlxOWFvQUhWQjNEbFNmQlpRYjlONWJkYXlnU3c1enF1bGYxUDhIU2dlcGxzaHMxQk1lV2IyUVc1RFZkZ2JuWGgxN0ZvWHBpbkdTdDhJNkJGemtfS1pwaExZY1VpTGpFVDI3RV83Zw?oc=5",
@@ -31902,19 +31934,47 @@
      "published": "2026-12-08T21:58:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "63690e223c4f2e75"
+    },
+    {
+     "id": "7a58b5bfc276c43f",
+     "title": "State approves tax break for $43B Oracle, OpenAI data center near Saline",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTXdMUnozUUFpc3d5dUw5TGJHUFEyV3pTYjM4WW1zdmNCTjZQREs0bmdQdVRBUEZJdXJTMlF4RTFDRWNCRGxaUHhvcW1rZWhaRXNiODdjWnNSM1hFS1FZNFBCbjlQQWdPcXVwMHB3NW1INHlNY2pOZ2plMnJseXpWTzA0TU5nbzZBRlNaaXdPZEw0aU11WjdlY1U3TlR2dWVIUDVRQjBMcXRNRmd3Vkpab2JMSDhSTWkwcDNOYQ?oc=5",
+     "source": "MLive.com",
+     "published": "2026-12-15T19:08:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "7a58b5bfc276c43f"
     }
    ],
-   "first_seen": "2026-04-01T07:00:00+00:00",
+   "first_seen": "2025-10-30T07:00:00+00:00",
+   "name_hints": [],
    "utilities": [],
-   "status": "Announced",
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "status": "Under construction",
    "status_history": [
     {
-     "date": "2026-04-01T07:00:00+00:00",
+     "date": "2025-10-30T07:00:00+00:00",
      "status": "Announced",
-     "headline_id": "b4e46a66b4a604ec"
+     "headline_id": "03046e8871686251"
+    },
+    {
+     "date": "2026-02-20T08:00:00+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "7b546986fe323e6f"
+    },
+    {
+     "date": "2026-06-02T07:00:00+00:00",
+     "status": "Under construction",
+     "headline_id": "73124b6812c34fb3"
     }
    ],
    "events": [
+    {
+     "date": "2026-02-20T08:00:00+00:00",
+     "type": "Cancelled",
+     "headline_id": "7b546986fe323e6f"
+    },
     {
      "date": "2026-04-01T07:00:00+00:00",
      "type": "Approval",
@@ -31926,21 +31986,32 @@
      "headline_id": "95dc19dbad58b84d"
     },
     {
+     "date": "2026-06-02T07:00:00+00:00",
+     "type": "Revived",
+     "headline_id": "73124b6812c34fb3"
+    },
+    {
+     "date": "2026-07-15T07:00:00+00:00",
+     "type": "Approval",
+     "headline_id": "e7d9ca05af1350c5"
+    },
+    {
      "date": "2026-12-08T21:58:00+00:00",
      "type": "Approval",
      "headline_id": "63690e223c4f2e75"
+    },
+    {
+     "date": "2026-12-15T19:08:00+00:00",
+     "type": "Approval",
+     "headline_id": "7a58b5bfc276c43f"
     }
    ],
    "capacity_mw": 1300,
-   "investment_usd_b": 16.0,
-   "last_news": "2026-12-08T21:58:00+00:00",
-   "sources_count": 7,
-   "confidence": "low",
-   "hidden": false,
-   "investors": [],
-   "builders": [],
-   "suppliers": [],
-   "name_hints": []
+   "investment_usd_b": 43.0,
+   "last_news": "2026-12-15T19:08:00+00:00",
+   "sources_count": 11,
+   "confidence": "high",
+   "hidden": false
   },
   {
    "id": "oracle-tx-unnamed",
