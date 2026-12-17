@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-17T14:18:32+00:00",
+ "updated": "2026-12-17T15:18:32+00:00",
  "count": 809,
  "visible": 648,
  "records": [
@@ -53958,6 +53958,15 @@
      "published": "2026-12-16T13:17:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "02bf1a9c67778919"
+    },
+    {
+     "id": "37821d004cb0386d",
+     "title": "Loudoun County rejects proposed substation for Stack’s planned 144MW data center campus in Virginia",
+     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQbVVPSmFBUEI4UmJFamlDRERtbGkyR2o1NnAwRHQ2c1lmUXVVVEpQM1FmejZMT085emZCU2VZLWFxWjJEM3pmS3BqcU42b0UteFVLZzcwdGZWNWRZZW9PN3hWWTJhcHZfdVFhcE1BWFdfcndoLW5sWEdGZDNBbjhnNHRoOUp0UHkyaENpRXlfYVp5aU55c0p1Mi1ETGNqWEJWQlFXazBjekFyV1BNdkJkRS1IR2RSdUNZbUZEamZHSjBDWVFvNGhGX0JIeFVMWDlPTU8zcEdTNWNKUQ?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2026-12-17T14:53:58+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "37821d004cb0386d"
     }
    ],
    "first_seen": "2026-04-13T07:00:00+00:00",
@@ -53998,10 +54007,10 @@
      "headline_id": "77a086d8e3c07d99"
     }
    ],
-   "capacity_mw": null,
+   "capacity_mw": 144,
    "investment_usd_b": 0.344,
-   "last_news": "2026-12-16T13:17:00+00:00",
-   "sources_count": 7,
+   "last_news": "2026-12-17T14:53:58+00:00",
+   "sources_count": 8,
    "confidence": "medium",
    "hidden": false
   },
