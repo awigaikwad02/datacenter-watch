@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-17T21:20:15+00:00",
+ "updated": "2026-12-17T22:20:16+00:00",
  "count": 809,
  "visible": 648,
  "records": [
@@ -58009,16 +58009,16 @@
   },
   {
    "id": "site-new-braunfels-tx-2026",
-   "name": "New Data Center (New Braunfels)",
+   "name": "New Data Center (Guadalupe County)",
    "company": "",
    "companies": [],
-   "location": "New Braunfels, Texas, US",
+   "location": "Guadalupe County, Texas, US",
    "state": "TX",
    "county": "Guadalupe County, Texas, US",
-   "city": "New Braunfels, Texas, US",
-   "lat": 29.7,
-   "lon": -98.12,
-   "precision": "city",
+   "city": null,
+   "lat": 29.583,
+   "lon": -97.948,
+   "precision": "county",
    "curated": false,
    "verified": false,
    "notes": "",
@@ -58070,7 +58070,14 @@
      "headline_id": "8a96e5bb01694fe1"
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-17",
+     "type": "Moved to Guadalupe County",
+     "headline_id": "debf183b624ee910",
+     "from": "New Braunfels, Texas, US"
+    }
+   ],
    "capacity_mw": null,
    "investment_usd_b": null,
    "last_news": "2026-12-16T11:44:15+00:00",
@@ -58082,6 +58089,14 @@
    "suppliers": [],
    "name_hints": [
     "New Data Center"
+   ],
+   "location_events": [
+    {
+     "date": "2026-12-17",
+     "type": "Moved to Guadalupe County",
+     "headline_id": "debf183b624ee910",
+     "from": "New Braunfels, Texas, US"
+    }
    ]
   },
   {
