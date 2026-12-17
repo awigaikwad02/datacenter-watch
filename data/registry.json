@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-17T04:14:40+00:00",
+ "updated": "2026-12-17T05:14:40+00:00",
  "count": 808,
  "visible": 649,
  "records": [
@@ -9742,6 +9742,15 @@
      "published": "2026-09-09T07:00:00+00:00",
      "stage_signal": "Expansion",
      "cluster_id": "e518c7f1661d5f58"
+    },
+    {
+     "id": "00791ce32fcfe900",
+     "title": "Texas PUC Approves Amazon's 1,200 MW Data Center Deal at the Comanche Peak Nuclear Plant",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeTFTam0tcXZMcjJ6UWxGOGh0bU1fMVJ2Zk5DNWRmV0tGTGhaclZzR3VZZHpkYTdnNEo5V25jUFVHenFBaU8zdnBLWDFZTld6LV9EZkt5OTFBa1FJR2FjZVhDNV9yNklCRjdsT0tUWlI4dUJMc0o2MThZd2tOYlp4MHZqekhDT0tBY2pDdXBMOXdMTjRVYWhBN3JZek5ORlZHMTZ0X1VWNTNhTUVTcFY2X3VEcGZvZVE?oc=5",
+     "source": "Energy News Beat",
+     "published": "2026-12-12T13:13:41+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "00791ce32fcfe900"
     }
    ],
    "first_seen": "2026-02-24T08:00:00+00:00",
@@ -9759,12 +9768,17 @@
      "date": "2026-09-09T07:00:00+00:00",
      "type": "Expansion",
      "headline_id": "e518c7f1661d5f58"
+    },
+    {
+     "date": "2026-12-12T13:13:41+00:00",
+     "type": "Approval",
+     "headline_id": "00791ce32fcfe900"
     }
    ],
-   "capacity_mw": null,
+   "capacity_mw": 1200,
    "investment_usd_b": 10.0,
-   "last_news": "2026-09-09T07:00:00+00:00",
-   "sources_count": 8,
+   "last_news": "2026-12-12T13:13:41+00:00",
+   "sources_count": 9,
    "confidence": "low",
    "hidden": false,
    "investors": [],
@@ -46482,6 +46496,15 @@
      "published": "2026-11-04T19:09:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "73d00f314c67eabf"
+    },
+    {
+     "id": "9ca33c454d2e796d",
+     "title": "$3.5B data center proposed for Eatonton",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5a1RzZm50LU9QeFN2NXZ0VHpjQi1BSEhtRGd4SXZUaEpRdlBZbzVmU1M4ZDA0dTZ3Z0dEUUI5WEJRWnF6dzEzZDlnRUxhUGROZGIzM3NDWEFaYURheXRGMEdvSXpGLV8xc3JJNHRtNjU?oc=5",
+     "source": "The Eatonton Messenger",
+     "published": "2026-12-17T03:58:15+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "9ca33c454d2e796d"
     }
    ],
    "first_seen": "2026-10-27T12:20:33+00:00",
@@ -46501,8 +46524,8 @@
    "events": [],
    "capacity_mw": 520,
    "investment_usd_b": 3.5,
-   "last_news": "2026-11-04T19:09:00+00:00",
-   "sources_count": 3,
+   "last_news": "2026-12-17T03:58:15+00:00",
+   "sources_count": 4,
    "confidence": "medium",
    "hidden": false
   },

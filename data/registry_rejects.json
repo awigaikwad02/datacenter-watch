@@ -8,7 +8,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "count": 805,
+ "count": 800,
  "items": [
   {
    "id": "09073598a6a9ec8b",
@@ -336,6 +336,19 @@
    "reason": "a policy story with no operator or project name"
   },
   {
+   "id": "b70f8cf74895a9cd",
+   "title": "Chelan County eyes interim zoning controls for data centers instead of moratorium",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMFB1MWZsUDlNeWQ5X3YzYVo1RG5kRmtSYjhXQUJIT2t6M1h0NUVIMlE5ZnpxU3FjbUtrNUlVak9kTG5VbE56VFpsTFJEM2UzbFhaUGNrSEhfY2Z3dTY1b2l5aV9JZlJoMGE3dkkwT1FCSjVWTUUxZEVIbi1LZkpvMFlnUHd6MHRTVzIwd1FNNnJJaU8xMU9YSWtWRFZ0OXFyaXFqWVVsQkhJbEFxa215bk9SXzMzWXVfM0FzTGQtem1BaGl6dWhDcWhCZklGVmU4YzF0bXNkcVI1T29yYVRMYnV5S2tEaHR1emZFbkVDT1VEQTMtb2s0Y2lXeEdRRURfNDY4X1Bldw?oc=5",
+   "source": "Source ONE News",
+   "published": "2026-12-16T01:31:57+00:00",
+   "state": "WA",
+   "companies": [],
+   "builders": [],
+   "suppliers": [],
+   "precision": "county",
+   "reason": "no operator, code name or figure"
+  },
+  {
    "id": "9defa9daf50bd52a",
    "title": "State Sen. Ventura pushes for Illinois data center moratorium amid plans for huge Joliet project",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBnUzR0XzhOZ2F2T2RXc25uMFlzdHNZQ3FQMkh5NFpad3hHT01MbmVsRE90V3Axb0lHY21DTHc3SDUzcUtEWFQyNmVjTlBtNi0zRFN1NlJEUnpqRnpXU0pNdkljY0Z2d9IBa0FVX3lxTFB0QnFqTWZvblpTemp6TTFoQktOclJ5bERHaWZMNWxrWEt5R2ZwTUdUQWxncWs1Z2JSUXVTdnBjS2Vwai1LS1E2RkVxWHB2NENzejVwTTRmS2NVR2UwX0N3TUxnM19iT3RiZGtv?oc=5",
@@ -346,19 +359,6 @@
    "builders": [],
    "suppliers": [],
    "precision": "city",
-   "reason": "no operator, code name or figure"
-  },
-  {
-   "id": "b70f8cf74895a9cd",
-   "title": "Chelan County eyes interim zoning controls for data centers instead of moratorium",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOMFB1MWZsUDlNeWQ5X3YzYVo1RG5kRmtSYjhXQUJIT2t6M1h0NUVIMlE5ZnpxU3FjbUtrNUlVak9kTG5VbE56VFpsTFJEM2UzbFhaUGNrSEhfY2Z3dTY1b2l5aV9JZlJoMGE3dkkwT1FCSjVWTUUxZEVIbi1LZkpvMFlnUHd6MHRTVzIwd1FNNnJJaU8xMU9YSWtWRFZ0OXFyaXFqWVVsQkhJbEFxa215bk9SXzMzWXVfM0FzTGQtem1BaGl6dWhDcWhCZklGVmU4YzF0bXNkcVI1T29yYVRMYnV5S2tEaHR1emZFbkVDT1VEQTMtb2s0Y2lXeEdRRURfNDY4X1Bldw?oc=5",
-   "source": "Source ONE News",
-   "published": "2026-12-16T01:11:00+00:00",
-   "state": "WA",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "county",
    "reason": "no operator, code name or figure"
   },
   {
@@ -2041,7 +2041,7 @@
   {
    "id": "5a225f58275a7897",
    "title": "Prince William commission approves data center substation near Bristow homes, reversing earlier rejection",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQl9YY3BLajBZVHdHVG1KZ09zZkoxMkk3akV4dVVrV084cC1kOVRjVDQ4VTZQRWdDczZCSnB5NFZVZXQwMVg1dXpOVjRZcTBJRWN3ZGk0dFV5N0VUdDVlV1RHblk5a3RwYlJRamFIaVM0WHZFYWhDMWE2cTBCbmFSb2Z5a3FWd3k0ckM4bXBucGJYV3ZRdDFXR29LOVViSjZ0elZLSDhQSVowRzhSai13VVNDSXNVdXI2dWRZRzFMR1NzcXFyNkpTdkZFNkZ4SDBCak1QRzZla9IB3AFBVV95cUxPV3UxbVpiaENqQlFCZU1TbXQteXlpYmtMLWpWczlkaGl6WDBXa3hRRFFnNjN6R3lWV1h1ZW91Z1FfZm1nTnBfMG9TREp3U3hGbVBnZkozZlduNHgxRjRyX0k2dHhHZG1yZDNmdE5lRHh3NXI0U3c1b0VvZ0EtcnVTV0NhdDdScDBrWHFXZWR3RTFOUHhubklET1ctbGZoazdHY0l3dTZ0VUZxblUxbDhmQkdIRFR1T2xxMl9VTFZwU0ZJN3FFZmd6SlE4enFNWmJRbTBoT1pZR2l5clJK?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUmZ3WUs2bE5hVmpGeWwxR0dPRTZMb3RtZGtyV29jWGNaNnltdTJTQmFZX3dqQlZYYlRNVFZ2b0ppNTNTQ0xOR2puMUV6S3RSV2E3UC1ScXVzMHplMkFfTWhLekI0VzlaMmRNWkJxdGFfMU9ycG1CY04xTnhqQ1dTcFUxam9DamtmaG1pdGtybUllTVZaYnhXVWc5aU9UN2Y5ZS1vd2hLQVhXOFZITGRtbVVuZFVpQ2Z3UWxJa3BiQmxTMU5qSDctdGVia2VGcXhsZm5wMDZOVlVtVDZjTjVCVU5qN191elHSAdwBQVVfeXFMT1d1MW1aYmhDakJRQmVNU210LXl5aWJrTC1qVnM5ZGhpelgwV2t4UURRZzYzekd5VldYdWVvdWdRX2ZtZ05wXzBvU0RKd1N4Rm1QZ2ZKM2ZXbjR4MUY0cl9JNnR4R2RtcmQzZnROZUR4dzVyNFN3NW9Fb2dBLXJ1U1dDYXQ3UnAwa1hxV2Vkd0UxTlB4bm5JRE9XLWxmaGs3R2NJd3U2dFVGcW5VMWw4ZkJHSERUdU9scTJfVUxWcFNGSTdxRWZnekpROHpxTVpiUW0waE9aWUdpeXJSSg?oc=5",
    "source": "WAVY.com",
    "published": "2026-12-10T16:55:16+00:00",
    "state": "VA",
@@ -10425,71 +10425,6 @@
    "suppliers": [],
    "precision": "source",
    "reason": "no operator, and only a state"
-  },
-  {
-   "id": "f6635031a4219a1c",
-   "title": "Pitt County commissioners holds public hearing on proposed data center moratorium",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQR3ZOUjJDRFFYcTV5QkJSYmdycVJzREZPaE8wMU9teV85WVZKRVV2dlZIX0ZwVnltYU50ZFdIV0R6RVdlSUFXelRfT05SVFhndzdCc2xjbjZ2M0ZJd3h3SVVWNDNUVm96Y3ZZNmF6aXNPUVlCa2FkYzJtblRyLWZWbmVKRzZRUkpET0RGcl9BbkstckhQNHBrWDU1Q1NfdDRuY2ctWGsyTjBhZDVWX1hRbXZyaVE?oc=5",
-   "source": "WCTI",
-   "published": "2026-11-17T05:01:53+00:00",
-   "state": "NC",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "county",
-   "reason": "no operator, code name or figure"
-  },
-  {
-   "id": "367ec52c26d26d89",
-   "title": "Advisory committee says it has reached no final conclusions on proposed Luther data center",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX1hncWZ2T3NJQ1RaTjgyVWt3ZG9xWDQzWFNvZU1hRUg1aFZGR3hFUjJ5cVZXTDdZLXB0aUoxUVU5YXREM21SWmdWM25jWm8zMVFXb2NnNFhhVkEzRHlFUWdMM1ZhcjEwY09jaGxXUjB2aVZVUlFyWTZBLTZpZXdnLWNoOUpqNGFiVTNZN2xsU1NUYUlZYXZqOVVPRF9oUm5USUlWRk4wSXVpSnhmS0hBNFJmcDJTX182NUh6Vw?oc=5",
-   "source": "KOKH",
-   "published": "2026-11-17T05:00:36+00:00",
-   "state": "OK",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "source",
-   "reason": "no operator, and only a state"
-  },
-  {
-   "id": "6a1654add6ecc8c9",
-   "title": "Valor Energy Plans to Invest $700 Million into Data Center Project",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdmFaNmFGVVNZVUE0NndtOFBjcEZfOUE5b0hsRkxNbVpfSzE4Q2d1RlJ1V05qYmlaVTk4THo5MmUyTXV6QlB5eVZ1US1jUEd3OHo0X01hT1RRcnFyc0d5ZURoWTM4ZV8wcjMzUF9mX3MzSFBMaW5wWHJFN0p2TTRvWG9UZXZNWGNMUVp3NXBxUUZITDJESEJiMThsMTJKWm5aOXJFcXdvMEY1SXZBYzJPWF9haHhyVzJ0eThRclpZbEwxRHU3eUdxQmxCM3BtQnlvYk85WE5NSkNUc3Y0OEE?oc=5",
-   "source": "WFMJ",
-   "published": "2026-11-17T04:48:00+00:00",
-   "state": "OH",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "source",
-   "reason": "no operator, and only a state"
-  },
-  {
-   "id": "6d214d46c1ebe048",
-   "title": "City of Oregon decides future of land for previously proposed data center",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNX1dtYVo3M3pSY2ZTaUV6ZXVMSjhoQlZVbGNSRmpOc3hrVkNyWGRCdVBrVmxDekE4Uk9MT195R3N3N2dZanlVZS1IZXVKNTVzQXNVbnBEblRLYlVDa0sydVIyNUZCSkxTdVQySGZnaXpoUDQ4WmhPc2tFQ0N1VVNiQnhad0tLa2otS29zZnJ0VVAwNTZqeWVZMDVQU09UbWh6LU0wa0YyWUhyNm1CXzJNRjJ1NTZRa0l3TW9RSjRzN0FxS0kwRFB0Ymo4LU9CNkIwLXlPSDZDbWlxV08tOU5hdU9jLTV0bms?oc=5",
-   "source": "wtol.com",
-   "published": "2026-11-17T04:35:00+00:00",
-   "state": "OR",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "state",
-   "reason": "no operator, and only a state"
-  },
-  {
-   "id": "0e6ba1fc07c993c4",
-   "title": "Lowell Township leaders review proposed ordinance for potential data center developments",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUklmVjNGa0pNaC14ZWwzZFpvZGxGQi1LTWltQ0ZLQ1RZVDFoVnBxWGpCSEl4RGZ1YzJweFpsd0p2UUJuLWxsdW5OTjJiS2E0ZUd0RFJyM0RPWFhKZm9YMjJTaEdyWjRuZmJ3UV9KVmR2Mi1sZ2dPaXBsUGdkUnNEa3BnT1Fvdk52QTR5UU53OXk2aG54VXo4ekRmaWZEZjZSRlhtTF93ejFBSDBxUmpJTmZOR2hPekYwU3NBV0R4bGJ6cXVYMGhVc0J2Z0dWYW1jV0FYRmtqWTF1ZzRxTzU2T1VveDJsaFhMWDRxR2o4d3AxTDN3VjB3?oc=5",
-   "source": "FOX 17 West Michigan News",
-   "published": "2026-11-17T04:32:48+00:00",
-   "state": "MI",
-   "companies": [],
-   "builders": [],
-   "suppliers": [],
-   "precision": "city",
-   "reason": "no operator, code name or figure"
   }
  ]
 }
