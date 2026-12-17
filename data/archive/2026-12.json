@@ -39,8 +39,85 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 3413,
+ "count": 3422,
  "items": [
+  {
+   "id": "48ae8359ad58f0a4",
+   "title": "Phoenix Build Brief Maps 50 Arizona Data Center Campuses and 24 Chip Plant Sites From Public Records",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQUXZZclh4Y0dPeWprcmN3OXVVei1ObVlVUnhKQmxQemZLWnl6RDdMWTktclM0UlF5aVhwQXBIU2NTR2diMFJMV19oODVRZFVJNk5fTTNQZ09sSDE4UGVISUhaeGRpeDI5Q3M2S1dfWGxib0lTUjZuMDBEc25sTmlRLWk3Y25WSExmNzdFODVuaEQ0Yko4Z0MxYjVwbFlmMkF4SkplQllOZVNxUlJoU09oV2VKSnAtSGF3ZXpmSVJDTlRRNWtsQXlObndaR09zU3ItQU45ME0zNUJMZVEwVHl5UzhmMFFFWlZU?oc=5",
+   "source": "Milwaukee Journal Sentinel",
+   "published": "2026-12-17T08:06:50+00:00",
+   "feed": "Google News: West",
+   "category": "AI Infrastructure",
+   "tags": [
+    "AI Infrastructure"
+   ],
+   "locations": [
+    {
+     "name": "Phoenix, Arizona, US",
+     "lat": 33.45,
+     "lon": -112.07,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "Phoenix"
+    },
+    {
+     "name": "Arizona, US",
+     "lat": 34.3,
+     "lon": -111.7,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "AZ"
+   ],
+   "state": "AZ",
+   "county": null,
+   "location_precision": "city",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "48ae8359ad58f0a4",
+   "cluster_title": "Phoenix Build Brief Maps 50 Arizona Data Center Campuses and 24 Chip Plant Sites From Public Records"
+  },
+  {
+   "id": "b5f93200285c4e49",
+   "title": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLW1nV0t1MHAzM0Zqb0dESXJhMXp0c2dBWlFyN1Z3STVqeXp3bl9mOG56cVZRTWxUbFFvaG05d1hLWm5ST0t6V05XX0Naejd2U0xNLVNaSjBScks4alBTRTUwVjdNdEkzRnN3NUdpem5MdVdNR1NCa3pwd25PWnBMZGM0d0QtbnVsU1FVS0pmdGpVanRsUUNXX2U5ZzVwSlFMZ253RFZDYVYxVG9mYm9VeGhwUUtIem1HQ1Jz?oc=5",
+   "source": "Nasdaq",
+   "published": "2026-12-17T07:20:00+00:00",
+   "feed": "Google News: Mid-Atlantic and Southeast",
+   "category": "Cancelled / Blocked",
+   "tags": [
+    "Cancelled / Blocked",
+    "Deals / Investment",
+    "AI Infrastructure",
+    "Analysis / Opinion"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [
+    "Anthropic",
+    "Nscale"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [
+    "Nvidia"
+   ],
+   "investment_usd_b": 45.0,
+   "cluster_id": "b5f93200285c4e49",
+   "cluster_title": "Nscale Just Paused a $45 Billion Anthropic Data Center While It Looks for Financing. Here's What That Means for Nvidia."
+  },
   {
    "id": "b318b307f98eb9a5",
    "title": "PJM Proposes Canceling May 2027 Capacity Auction as Data-Center Demand Overwhelms Biggest US Grid",
@@ -194,6 +271,48 @@
    "suppliers": [],
    "cluster_id": "3cacb96626f59b91",
    "cluster_title": "West Valley City neighbors appeal approval of proposed data center"
+  },
+  {
+   "id": "fe6d86779b512c2a",
+   "title": "Entergy Louisiana $16B buildout approved by regulators for Meta data center",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORldWQTRXSG5xX1pkSTJrTGVvOEVEOVQweUpKU2hOclJDZzJRZzE2bXNKVXc5LW44bFpPQUN3Tk03dWpXSDBha3B1MXlEUTlMT3Y2emtFTW5RN1lIOVhmZ1h5eEVTMUVuWVYzaGVua0owZktWaGYtbDBteDhybXdCNGtoSk1EQWR5NG81bmw1bzM2TFRzamZsUU05QXJWM2pBMWt1LUVjelBmZ2NGUEdGMVNSRFc1LTgzZVdGeTR2cVZ0VUFCV0p6TWF0X1FuTVhfMkkzaFhYVkxQWVZuRENZTG5EQktfOUc0VVgtWGZOTQ?oc=5",
+   "source": "WWLTV.com",
+   "published": "2026-12-17T04:23:37+00:00",
+   "feed": "Google News: South and Texas",
+   "category": "Construction",
+   "tags": [
+    "Construction",
+    "AI Infrastructure",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Louisiana, US",
+     "lat": 31.1,
+     "lon": -92.0,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "LA"
+   ],
+   "state": "LA",
+   "county": null,
+   "location_precision": "state",
+   "companies": [
+    "Meta"
+   ],
+   "utilities": [
+    "Entergy"
+   ],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "investment_usd_b": 16.0,
+   "cluster_id": "879708eb71426fd5",
+   "cluster_title": "Louisiana Public Service Commission to vote today on Meta data center power plant expansion"
   },
   {
    "id": "9ca33c454d2e796d",
@@ -788,6 +907,42 @@
    "suppliers": [],
    "cluster_id": "101dbbb89008ccd1",
    "cluster_title": "Warrick school board urges county leaders to adopt data center safeguards"
+  },
+  {
+   "id": "e601a82d64f634a4",
+   "title": "Santa Clara to Consider Data Center Moratorium",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLNHRsbHgteVQxVlhrVUlGZ3VHQmxzdzF4amswb0ZCQkxpNUM3WVhpY250M0pfRmw4VENZOTBILU5XYURtNVNLUEw4WHlPNkxyQVg1Z0JTeE1OUnlnTld6RTBLLTR0U0FOTWtmal8wTnVOcUpHWFBRWVZOVdIBgAFBVV95cUxPWFY0LVFGVkc2Q0xZZ244c05MdllwamtqNnppRE1rRy11dU5YazMycnkzbjBtZy1fZTFLQl81TTBTX00xemxxR09BVlFfOWlUSUwyR3V4SXlGeW9fX0pRT2otT0tPeXZfU1dPUjRfM3BhaUEzNjlWOWZjQU0tTU1DWg?oc=5",
+   "source": "The Silicon Valley Voice",
+   "published": "2026-12-17T00:13:32+00:00",
+   "feed": "Google News: Data center policy",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Santa Clara, California, US",
+     "lat": 37.35,
+     "lon": -121.95,
+     "level": 3,
+     "precision": "city",
+     "country": "US",
+     "metro": "San Jose"
+    }
+   ],
+   "states": [
+    "CA"
+   ],
+   "state": "CA",
+   "county": null,
+   "location_precision": "city",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "e601a82d64f634a4",
+   "cluster_title": "Santa Clara to Consider Data Center Moratorium"
   },
   {
    "id": "afb7ebdbafd9e318",
@@ -3534,6 +3689,41 @@
    "cluster_title": "Ames mulls new data center regulations amid public opposition"
   },
   {
+   "id": "7d9b164df80dc2cf",
+   "title": "Veto overrides, data center bill facing votes today: Ohio lame duck session update",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUE96MXhMNWVJSUNMZG1QMm9aRHJOMDU3VDg1WVhCay1WTDVvbC01THI5WFlRcEl5Wm5tZnNrSXVYS3d1WEZKR2paTFpkbUJqZTBXVHdkdE9kR25HS0dfT3RaMW9Velo0T01HNUlBNlcyQkI0Y19iRi0xckY4TWQxbzZJeEJoeEE3dTdjT0diYm9BS2IxakNFcmwxQjAtY1NYRzhaRHozR0laLUdJMDVSelJxdVNCNm4wMm81SlZSN0dFcGpKaS1HRXlrWjdmMjh3TmxMODdOZktTMFJ0aEktV1VxS2xkNWtlMzFyVEZLU2JYbUROOUcxUg?oc=5",
+   "source": "Journal-News.com",
+   "published": "2026-12-16T17:09:57+00:00",
+   "feed": "Google News: Midwest",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Ohio, US",
+     "lat": 40.3,
+     "lon": -82.8,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "OH"
+   ],
+   "state": "OH",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "7d9b164df80dc2cf",
+   "cluster_title": "Veto overrides, data center bill facing votes today: Ohio lame duck session update"
+  },
+  {
    "id": "0508931fee271a0a",
    "title": "Chevron wins Texas regulator permit approval for data center power plant",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOempqU0VyZ2tLcXYyWEJMbUFFT3lWM0VPdEY3VV9nU3FZTXQwYnZtUE85VVpvMU10ZWpGdkFaX2g0Z21sYWlIaE02QVlpZlQzeGhidXcwS1Fyb09oeFRDWjk3LUJSelR6azh4d25VQjRMZ3JzVTJYNVBPQ2xrdHZ5NmNNSVdWZWd5bFlFT002blRSR3FEbmdjMm9ha212RFpkMm1CRE1rT3gxa0djN2lPdmlyX0ZEZ1VfVnlWcw?oc=5",
@@ -5856,6 +6046,41 @@
    "cluster_title": "Henrico plans to build 3 new high schools using data center money"
   },
   {
+   "id": "6add7e345f3ad041",
+   "title": "Maryland data center debate intensifies as local rules diverge",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObWV3VEJCSTdkZ1lRV0x2Z0RJWV9SSzZ2akRORnBnOW1ybDQ2N1VhQlhfOGtkV3RNSGt6SkdCMTlnT05kS3ZScHMzbUphcGNJeC0yT1VuZk5uak45YlhXRGZ5VERlaGNacWtFSXF4Qk9WVlZSc1FCR1dpTFhVcHlZTzYtTkVQNHBNVG1JeHJnQjEwaUh5YWkyZkVBWnQwTXNDZ3VEV3N0QUpyZWRPVEZRSUJpaGI?oc=5",
+   "source": "WBFF",
+   "published": "2026-12-16T06:02:50+00:00",
+   "feed": "Google News: Mid-Atlantic and Southeast",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Maryland, US",
+     "lat": 39.0,
+     "lon": -76.8,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "MD"
+   ],
+   "state": "MD",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "6add7e345f3ad041",
+   "cluster_title": "Maryland data center debate intensifies as local rules diverge"
+  },
+  {
    "id": "cf4e5ffb8c5facb5",
    "title": "Adams County passes data center moratorium",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRWhSdGZKSldJYkJqUFBFN2swZHkwYi0wOExUYWV4NWN5elRONGxUNlFCaTlET0xUa1ZlclVodXUydHkzdm9tWTBIclBQQ1JTRkg5Nm84bWs2Nm0za1BrcC1WT29FZTUtazBSV29BYlhpRXItTnV4MUx5YjVMemZ4a2FZZkk0TG1sOXc?oc=5",
@@ -7995,6 +8220,42 @@
    "suppliers": [],
    "cluster_id": "e2485c8ef4dbe0a8",
    "cluster_title": "Developer wants to build a hyperscale data center at a Mercer County industrial site"
+  },
+  {
+   "id": "ffbdd1cafb154f31",
+   "title": "Hochul Accused of Trying to 'Gut' New York Data Center Moratorium Proposal",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNcWx0Ty1XaEY1TDBXbHR1QnBYak50eXdITlJmOHVWaDF3eklXUzJvWkdRN3RlZWtRUHNiMVFCc2tqYjNZcDRxZURQRzV0Rko3X1JQR21CUTNSZWdZQ0FUaDVKQU1XM1BUUXg0?oc=5",
+   "source": "Common Dreams",
+   "published": "2026-12-15T22:09:44+00:00",
+   "feed": "Google News: Data center policy",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "New York, US",
+     "lat": 42.9,
+     "lon": -75.5,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "NY"
+   ],
+   "state": "NY",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "ffbdd1cafb154f31",
+   "cluster_title": "Hochul Accused of Trying to 'Gut' New York Data Center Moratorium Proposal"
   },
   {
    "id": "4fe2b0bc854fb3b2",
@@ -11532,6 +11793,51 @@
    "builders": [],
    "suppliers": [],
    "investment_usd_b": 1.5,
+   "cluster_id": "b76e7775093e6645",
+   "cluster_title": "300 Jones Road Associates Plans $1.5 Billion Data Center in Spartanburg County, South Carolina"
+  },
+  {
+   "id": "1d774247cc9000c8",
+   "title": "SC 1 Mining Site Plans $1.15 Billion Data Center Upgrade in Spartanburg County, South Carolina",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdzAwbldSQnBCN2pGQ3hXMDRkTGQ0N2RtZVhaS3lKZ3R5MmNNa2VOY0tBSTdPTnhvWFRyUi1EYkdtdi0xc2x3WkxlcUR6QUwyajhBbTNSOFJ0YVF5Znk0NmZKM3VWZkZBNXJpZC1ZeHpOM0JjelFPOHptYmhPMGRna1BMV0dNV25tQnM0UExrRWZ2NHdqamtZYmUzZ0tGcTZVbDEwVHFVakFFcS1RaWFBQlA0VnR4YmpxOGpweXpmM1ZOYWNxdTN4c2hn?oc=5",
+   "source": "Construction Review",
+   "published": "2026-12-15T12:14:54+00:00",
+   "feed": "Google News: Mid-Atlantic and Southeast",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Deals / Investment"
+   ],
+   "locations": [
+    {
+     "name": "Spartanburg County, South Carolina, US",
+     "lat": 34.93,
+     "lon": -81.991,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    },
+    {
+     "name": "South Carolina, US",
+     "lat": 33.9,
+     "lon": -80.9,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "SC"
+   ],
+   "state": "SC",
+   "county": "Spartanburg County, South Carolina, US",
+   "location_precision": "county",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "investment_usd_b": 1.15,
    "cluster_id": "b76e7775093e6645",
    "cluster_title": "300 Jones Road Associates Plans $1.5 Billion Data Center in Spartanburg County, South Carolina"
   },
@@ -16556,6 +16862,45 @@
    "suppliers": [],
    "cluster_id": "5d0957a8f9b8066c",
    "cluster_title": "No more NDAs: Cities demand transparency as data center backlash grows"
+  },
+  {
+   "id": "6d8381cfcf4ef8ca",
+   "title": "Nvidia Weighs Financial Guarantee to Revive Nscale West Virginia AI Data Center (NVDA)",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZkZzcklna0QzWWRzOXlQSkJvVWo4eHd1UUJ6M3RCNlZmUE16Ull3QjdyRUY5cjVBbEwtVFQ2OExkRmotbG1qVDdSMFpGU0FEQnNma3o1WlFuREszbHAyaW8waURCWUswNVQ5eUl1cURhODZUVlR2ekZKUXBFMlJISEJkcG4zZk1FejJzT1BDVTJIcndvOXc5UU5CN1lnYlBIRVViUWtQbTZvbW81cFpHR21ZS2VNRk14N2dEYTh6bUQ?oc=5",
+   "source": "GuruFocus",
+   "published": "2026-12-14T16:16:31+00:00",
+   "feed": "Google News: Mid-Atlantic and Southeast",
+   "category": "AI Infrastructure",
+   "tags": [
+    "AI Infrastructure"
+   ],
+   "locations": [
+    {
+     "name": "West Virginia, US",
+     "lat": 38.6,
+     "lon": -80.6,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "WV"
+   ],
+   "state": "WV",
+   "county": null,
+   "location_precision": "state",
+   "companies": [
+    "Nscale"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [
+    "Nvidia"
+   ],
+   "cluster_id": "fb5023e3771f3d13",
+   "cluster_title": "Nscale slows construction at Mason County data center while it seeks financing"
   },
   {
    "id": "fe1fd9799a74de56",
