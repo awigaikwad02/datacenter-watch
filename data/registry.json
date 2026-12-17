@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-17T18:20:17+00:00",
+ "updated": "2026-12-17T19:20:16+00:00",
  "count": 809,
  "visible": 648,
  "records": [
@@ -56919,6 +56919,15 @@
      "published": "2026-11-16T08:00:00+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "f2445ac4544c5d15"
+    },
+    {
+     "id": "f0c304e25c99c5d8",
+     "title": "Minneapolis City Council unanimously approves data center ordinance",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdTl2YnoyRnp3VUNTNWQ0RzRQdnd5SS05SDA0c1QtLVduNU56cUtlVzNveTNJWExBRXRldTlUR2dZVEhQbkNKT2Q1RzZib2pDT2FoZTR3dVctWDRPaTVhTTBlajE2eFpMZnNOSU5LT3UwdUo1VVdUSW1LUnRubVNYNW8zWWwwTWhrM0x5dWhfTDZQeTc4TWhEdVVtNkd4bU9RYVR3QTk0bw?oc=5",
+     "source": "5 EYEWITNESS NEWS",
+     "published": "2026-12-17T00:16:44+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "48b95524d0decaa7"
     }
    ],
    "first_seen": "2025-08-06T07:00:00+00:00",
@@ -56956,11 +56965,16 @@
      "date": "2026-11-14T00:18:00+00:00",
      "type": "Approval",
      "headline_id": "5741f5b1c48f39a8"
+    },
+    {
+     "date": "2026-12-17T00:16:44+00:00",
+     "type": "Approval",
+     "headline_id": "f0c304e25c99c5d8"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": 0.4,
-   "last_news": "2026-11-16T08:00:00+00:00",
+   "last_news": "2026-12-17T00:16:44+00:00",
    "sources_count": 13,
    "confidence": "medium",
    "hidden": false,
