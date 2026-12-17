@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-17T17:18:33+00:00",
+ "updated": "2026-12-17T18:18:35+00:00",
  "count": 809,
  "visible": 648,
  "records": [
@@ -2724,6 +2724,15 @@
      "published": "2026-12-16T23:32:37+00:00",
      "stage_signal": "Announced",
      "cluster_id": "6788a433cbfabffe"
+    },
+    {
+     "id": "fe7f3dd9df2befe7",
+     "title": "Entergy Louisiana secures approval for seven natural gas plants to power Meta's 5GW Hyperion data center campus in Richland Parish",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdEhqaXc0MXFHSGlsaHZVei1WZlh5Q3l6WmU5SjZlS3RMNWUxSjduMHpUSGo3WUJxSDZoZXYzNmNHWThmSG4wS2p1RjVJOG5fR0pueUpFZ2RHdFk3cDg0QVFNak00NjMxOUQzZmUyLWhIaWd0VHQzZTV2U0N4dFZrblJ0QkdNRXJhUDFYdjFUU1pPa0N5WHEwYTU3OFZISzRmZS14SC10aXRwVXZxLWc3ZEpJWF9Lc2hrUVdQZEMxYW1QVXJlYmJyMFRjeFg3ZmVacTduWTQ1T3UzRm9kS2hGRU5DaGFsVE5tcVVBY0ZkbHRsXzdrOHFyUHlYSmJYLXFEekI0?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2026-12-17T14:48:58+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "2e2876583a7c4ec4"
     }
    ],
    "first_seen": "2024-11-19T08:00:00+00:00",
@@ -2785,12 +2794,17 @@
      "date": "2026-12-16T23:32:37+00:00",
      "type": "Approval",
      "headline_id": "6788a433cbfabffe"
+    },
+    {
+     "date": "2026-12-17T14:48:58+00:00",
+     "type": "Approval",
+     "headline_id": "fe7f3dd9df2befe7"
     }
    ],
    "capacity_mw": 2000,
    "investment_usd_b": 10,
-   "last_news": "2026-12-16T23:32:37+00:00",
-   "sources_count": 5,
+   "last_news": "2026-12-17T14:48:58+00:00",
+   "sources_count": 6,
    "confidence": "high",
    "hidden": false,
    "imported": "2026-10-26",
