@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-17T23:20:15+00:00",
+ "updated": "2026-12-17T23:22:14+00:00",
  "count": 809,
  "visible": 648,
  "records": [
@@ -68530,6 +68530,15 @@
      "published": "2026-03-20T07:00:00+00:00",
      "stage_signal": "Under construction",
      "cluster_id": "d2354657ad2a6955"
+    },
+    {
+     "id": "278bf03a3507cd6c",
+     "title": "TeraWulf completes 168MW data center building at New York campus",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaGtfQmhwd3RUUkp1TFE0RHpxN093SDh4bDR2bEdmTHdLdElab0M1UjBRQmZSSmFpeW4zM1hMSnlCVEw0ZGtNRDM2cF9ReGsydHg2aDVqRGYxSHlWTXdVWHQteE9BSUwwR0JPeUtvc085Wm1OUjR4TkdCdDBkeG92Sm1CZ1d6bE5nODg0QWp0a1B5UWpBM0pnTzljdjNuMmh3cC1VRnFLTzZGVFFY?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2026-12-17T14:03:57+00:00",
+     "stage_signal": "Operational",
+     "cluster_id": "278bf03a3507cd6c"
     }
    ],
    "first_seen": "2026-02-18T08:00:00+00:00",
@@ -68540,7 +68549,7 @@
    "investors": [],
    "builders": [],
    "suppliers": [],
-   "status": "Under construction",
+   "status": "Operational",
    "status_history": [
     {
      "date": "2026-02-18T08:00:00+00:00",
@@ -68551,12 +68560,17 @@
      "date": "2026-03-20T07:00:00+00:00",
      "status": "Under construction",
      "headline_id": "d2354657ad2a6955"
+    },
+    {
+     "date": "2026-12-17T14:03:57+00:00",
+     "status": "Operational",
+     "headline_id": "278bf03a3507cd6c"
     }
    ],
    "events": [],
-   "capacity_mw": null,
+   "capacity_mw": 168,
    "investment_usd_b": null,
-   "last_news": "2026-03-20T07:00:00+00:00",
+   "last_news": "2026-12-17T14:03:57+00:00",
    "sources_count": 2,
    "confidence": "low",
    "hidden": false
