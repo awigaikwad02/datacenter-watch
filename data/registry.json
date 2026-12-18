@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-18T21:30:30+00:00",
+ "updated": "2026-12-18T22:30:28+00:00",
  "count": 810,
  "visible": 649,
  "records": [
@@ -9817,6 +9817,15 @@
      "cluster_id": "00791ce32fcfe900"
     },
     {
+     "id": "070c4cf59ad4c690",
+     "title": "Texas approves Amazon's 1,200 MW data center at Comanche Peak nuclear plant",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR1lRZnYtX1U2S19oS1BtN25MTzRCZGJGeEl3WHljTVZBSkM4Ym9YVFhqTUlIMUpYSTIwLTRHbTFldy1sczVGcDhKSDVEVXRfa3ltX1BFd253Q2JkdUJhV0FVT0ZWc0JIclc2RlBWcUszU2tjTGJOTzMzWDRjN2JpTktPSDBuQlhBemt0aTg4aUNmRzNkWU54MUdn?oc=5",
+     "source": "MLQ.ai",
+     "published": "2026-12-14T16:02:38+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "00791ce32fcfe900"
+    },
+    {
      "id": "9172f6301219e0c3",
      "title": "Texas commission approves Comanche Peak, Amazon agreement to power data center",
      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1M3M1JGN0tKZ01TTzFEN0c3M3M4NW92V3ZhZ09GZUZiak4yNDMwSWpWLTBxREt3cjFIQ3pKei1PQnN0SlhYcmh4R0Z1OEQwNmY4ajlCXzdwMFdINlVnTHJTZzJxLUd0MlE5TjJyRkppMF9kdjhIN3JiR3dKdVVieDBqRTRUbDExQ1hpVzdfV2Z5SndGRVdVeWt5ZG1rN0dnQ1B4bFFDRnhuTENlX3VBcEVvYVdVSUE?oc=5",
@@ -9848,6 +9857,11 @@
      "headline_id": "00791ce32fcfe900"
     },
     {
+     "date": "2026-12-14T16:02:38+00:00",
+     "type": "Approval",
+     "headline_id": "070c4cf59ad4c690"
+    },
+    {
      "date": "2026-12-18T13:11:30+00:00",
      "type": "Approval",
      "headline_id": "9172f6301219e0c3"
@@ -9856,7 +9870,7 @@
    "capacity_mw": 1200,
    "investment_usd_b": 10.0,
    "last_news": "2026-12-18T13:11:30+00:00",
-   "sources_count": 10,
+   "sources_count": 11,
    "confidence": "low",
    "hidden": false,
    "investors": [],
@@ -22479,6 +22493,15 @@
      "published": "2026-12-18T19:13:50+00:00",
      "stage_signal": "Announced",
      "cluster_id": "e6a518ad67e88113"
+    },
+    {
+     "id": "e925e49345319201",
+     "title": "Wyoming leases 1,700 acres of land near Cheyenne to data center developers Google, Tallgrass",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONjE2VXlPcTJfR2t0LWFLdllidnlJY0JSZDRqWVRMYTVCaE9OM1pZdTNCWHRMMmw1d0dzT0NmOVhXenRzaGtmaG1YYkJnUXV6UU9PRldQZGtMdi01dFRjUXNfbXJtVFZRS19rR216dGVFT2pHdm9TdjR5ZXNXQzQxVTR2SjlrVWlpdi1mNEdsYWlPYy1GMmF0MkVFdE9aQW9pc1N5TWwwQzlaek8yUURDTw?oc=5",
+     "source": "WyoFile",
+     "published": "2026-12-18T21:47:37+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e6a518ad67e88113"
     }
    ],
    "first_seen": "2026-10-08T12:00:05+00:00",
@@ -22500,7 +22523,7 @@
    ],
    "capacity_mw": 2100,
    "investment_usd_b": 17.0,
-   "last_news": "2026-12-18T19:13:50+00:00",
+   "last_news": "2026-12-18T21:47:37+00:00",
    "sources_count": 22,
    "confidence": "low",
    "hidden": false,
