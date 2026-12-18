@@ -58,9 +58,9 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-18T12:26:11+00:00",
- "count": 809,
- "visible": 648,
+ "updated": "2026-12-18T13:26:12+00:00",
+ "count": 810,
+ "visible": 649,
  "records": [
   {
    "id": "amazon-georgia",
@@ -9797,6 +9797,15 @@
      "published": "2026-12-12T13:13:41+00:00",
      "stage_signal": "Announced",
      "cluster_id": "00791ce32fcfe900"
+    },
+    {
+     "id": "9172f6301219e0c3",
+     "title": "Texas commission approves Comanche Peak, Amazon agreement to power data center",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM1M3M1JGN0tKZ01TTzFEN0c3M3M4NW92V3ZhZ09GZUZiak4yNDMwSWpWLTBxREt3cjFIQ3pKei1PQnN0SlhYcmh4R0Z1OEQwNmY4ajlCXzdwMFdINlVnTHJTZzJxLUd0MlE5TjJyRkppMF9kdjhIN3JiR3dKdVVieDBqRTRUbDExQ1hpVzdfV2Z5SndGRVdVeWt5ZG1rN0dnQ1B4bFFDRnhuTENlX3VBcEVvYVdVSUE?oc=5",
+     "source": "American Nuclear Society",
+     "published": "2026-12-18T13:11:30+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "9172f6301219e0c3"
     }
    ],
    "first_seen": "2026-02-24T08:00:00+00:00",
@@ -9819,12 +9828,17 @@
      "date": "2026-12-12T13:13:41+00:00",
      "type": "Approval",
      "headline_id": "00791ce32fcfe900"
+    },
+    {
+     "date": "2026-12-18T13:11:30+00:00",
+     "type": "Approval",
+     "headline_id": "9172f6301219e0c3"
     }
    ],
    "capacity_mw": 1200,
    "investment_usd_b": 10.0,
-   "last_news": "2026-12-12T13:13:41+00:00",
-   "sources_count": 9,
+   "last_news": "2026-12-18T13:11:30+00:00",
+   "sources_count": 10,
    "confidence": "low",
    "hidden": false,
    "investors": [],
@@ -11670,6 +11684,64 @@
    "last_news": "2026-12-04T20:09:17+00:00",
    "sources_count": 1,
    "confidence": "medium",
+   "hidden": false
+  },
+  {
+   "id": "cologix-mn-unnamed",
+   "name": "Cologix, Minnesota (site not yet named)",
+   "company": "Cologix",
+   "companies": [
+    "Cologix"
+   ],
+   "location": "Minnesota, US",
+   "state": "MN",
+   "county": null,
+   "city": null,
+   "lat": 46.3,
+   "lon": -94.3,
+   "precision": "state",
+   "curated": false,
+   "verified": false,
+   "notes": "",
+   "umbrella": true,
+   "umbrella_company": "Cologix",
+   "news": [
+    {
+     "id": "4cbccaf5159ba8b0",
+     "title": "Cologix gains approval for data center outside Minneapolis, Minnesota",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGphUkZGQ3ozaFJFTmtoQUY1M3Nyb1Zic0dvSXk3MlVVX3A0UGU0VXBqOXFRdzQtMmlnY3V0RkJONVUyRkstOVRoLVRWV1YtQUUwWXJ3ZlBSaHhxY05wMWZzNngyLU1BVDJQVkptOExfSW9nYUVzZ0JhWVg4YnlKNEY3MmNzbGh4RWRsOURJR1VOUGk2bkdqUU5xd1pqTXhPTksyYkl0RXlZYzd6bURpRWRn?oc=5",
+     "source": "Data Center Dynamics",
+     "published": "2026-12-18T12:49:37+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "4cbccaf5159ba8b0"
+    }
+   ],
+   "first_seen": "2026-12-18T12:49:37+00:00",
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "name_hints": [],
+   "status": "Announced",
+   "status_history": [
+    {
+     "date": "2026-12-18T12:49:37+00:00",
+     "status": "Announced",
+     "headline_id": "4cbccaf5159ba8b0"
+    }
+   ],
+   "events": [
+    {
+     "date": "2026-12-18T12:49:37+00:00",
+     "type": "Approval",
+     "headline_id": "4cbccaf5159ba8b0"
+    }
+   ],
+   "capacity_mw": null,
+   "investment_usd_b": null,
+   "last_news": "2026-12-18T12:49:37+00:00",
+   "sources_count": 1,
+   "confidence": "low",
    "hidden": false
   },
   {
