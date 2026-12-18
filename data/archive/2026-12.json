@@ -39,7 +39,7 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 3799,
+ "count": 3801,
  "items": [
   {
    "id": "ecc07dae791f87b3",
@@ -106,6 +106,44 @@
    "suppliers": [],
    "cluster_id": "e6a518ad67e88113",
    "cluster_title": "Wyoming approves state land leases for Google and Tallgrass data center campus, closing 1,700 acres to public"
+  },
+  {
+   "id": "5afd4d103f11708d",
+   "title": "Protester arrested during Louisville Metro Council debate over data center regulations",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSDllb0JCZUF4R1RnZi15ZlM4X0hGbE9oNkJhS3pmYkpXY08xWXdDYlpPckhlQ3dTelJyYXZtMjNxVFhqUWlWejEtZDVBT1I0WGd1WHM2ejFrdUVfZnJLNS1TbU1qYjByenVrczJvMkFHYjlFVnZGM1NrZ1pjaTR2LVdmSHNQa1k2aDF0MlRWLUxxX0RnSmwtM0p0VlppR3F5QlBJM3NxWVpMT2RXOHZaV0w0aE13eXFlTmhCcFY3REY?oc=5",
+   "source": "WDRB",
+   "published": "2026-12-18T19:12:00+00:00",
+   "feed": "Google News: Data center policy",
+   "category": "Community",
+   "tags": [
+    "Community",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Kentucky, US",
+     "lat": 37.5,
+     "lon": -85.3,
+     "level": 2,
+     "precision": "state",
+     "country": "US",
+     "note": "near Louisville"
+    }
+   ],
+   "states": [
+    "KY"
+   ],
+   "state": "KY",
+   "county": null,
+   "location_precision": "state",
+   "location_note": "near Louisville",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "5afd4d103f11708d",
+   "cluster_title": "Protester arrested during Louisville Metro Council debate over data center regulations"
   },
   {
    "id": "54f39502fffa8842",
@@ -16873,6 +16911,47 @@
    "suppliers": [],
    "cluster_id": "6c8fbd4b12b32ca4",
    "cluster_title": "Beaufort County moves forward with data centers ban. Here’s the latest"
+  },
+  {
+   "id": "9fbae67bbd30fb7c",
+   "title": "Anthropic to subsidize interest on $5.25bn TeraWulf loan for Kentucky AI campus",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSjlLc1FtU2F2WXFMZXJJWTZVNlV5d0wzLTZnRWd4TXVqTzFfdld3cVJVVXRxSElYaFkyVnAxazhDYm1fVlcwMFpoZEExMkFGc1llWjlKUFdHTDlqYkpiNk4wTHNpXzltRUdmQ3dlWXY2WnBuaDhZOEloazlCMVRSM2ZHSVh2cVNCWjZVYTRqUVlTUTVYN3N4X2ZIYXRsMFl3TTI5OHk2bmlGY1E0eWs2MXFEZzFmNmhhaDBlZ1RB?oc=5",
+   "source": "Data Center Dynamics",
+   "published": "2026-12-16T09:57:46+00:00",
+   "feed": "Google News: Data center",
+   "category": "Deals / Investment",
+   "tags": [
+    "Deals / Investment",
+    "AI Infrastructure"
+   ],
+   "locations": [
+    {
+     "name": "Kentucky, US",
+     "lat": 37.5,
+     "lon": -85.3,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "KY"
+   ],
+   "state": "KY",
+   "county": null,
+   "location_precision": "state",
+   "companies": [
+    "Anthropic",
+    "TeraWulf"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "name_hint": "Kentucky AI campus",
+   "investment_usd_b": 5.25,
+   "cluster_id": "fa1a1c11c3c3a625",
+   "cluster_title": "TeraWulf Plans $5.25B Bond for Anthropic Kentucky Data Center"
   },
   {
    "id": "b03624a43fa562a3",
