@@ -39,8 +39,107 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 3772,
+ "count": 3786,
  "items": [
+  {
+   "id": "611881d87c453964",
+   "title": "Potential data center blackouts",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zbFBFVDJ2S255VEdqb2RSeW42cE5fR0hGV3BCLVRuaEhrdmxvN3VLMDVYWEtua3dMODlzUExiTWs0QlFsUFpieEFZWEtTLWktVDRITHcybEhySlBrUmJIYUM3dDY1X1JhQ0lzQW10SWhKc1JrelZEWk9ldHFpQQ?oc=5",
+   "source": "DC News Now",
+   "published": "2026-12-18T17:59:02+00:00",
+   "feed": "Google News: Mid-Atlantic and Southeast",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "611881d87c453964",
+   "cluster_title": "Potential data center blackouts"
+  },
+  {
+   "id": "ec8fb1072fdfd3b1",
+   "title": "California could limit cooperation with federal officials on data center construction",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPa3ZON2lyZXdzQ3JndUNNMllZSm1HVWh5a3lwX245czd6OUpzRWgtNUdQY1EzVzlYN3RNcWlOUWczNFpIcXRnanhzdEN2dFZPYXFEcVAxS1NfVGpKUTg2R0d0cTJDUlQ2dHA1U0RNUzFTWXoyM2J5Vi1JZ2dfSmV1dGw3N2ZzVzFLV3FfU2UyY2w4UE16S0VTM2RlS2kzQUU3M3UydGlSX0RTTDBHWHp4WXVWWkExNG1mbW1pZnRXYnJ6ZjRRclRiSWhYeDNOTC00dWpUajNNTTA?oc=5",
+   "source": "KPBS",
+   "published": "2026-12-18T17:38:00+00:00",
+   "feed": "Google News: Data center construction",
+   "category": "Construction",
+   "tags": [
+    "Construction",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "California, US",
+     "lat": 37.2,
+     "lon": -119.5,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "CA"
+   ],
+   "state": "CA",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "ec8fb1072fdfd3b1",
+   "cluster_title": "California could limit cooperation with federal officials on data center construction"
+  },
+  {
+   "id": "1cbdd2067a034cb4",
+   "title": "Western Virginia Regional Industrial Facility Authority reaffirms the Wood Haven purchase for potential Google data center",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOT0VZMXFKaDBKcGkwYkxQQWxNUkFBNFN4SDZtdDVUQmVsRW93NkpqUmVuNXdNSWd6b21vU1pjbGxPN1dEcUxoOWNNTE9odXBDN3I0enFFMHo0RzM2bEVna1ZQdUYza2VSRkNFQm91Mi1kUTA1NWVibG0tdzV5ZVBNN2FuQ3UzZXFFQWpkaWFYdG1QRlFYaldUbzQ5UDdIbkhGLVc4dlJZRC1KbWRrY2NlWVU2OFJZZzNfZ2Y1RHlaWjJEbmFOSER1Tnl5WC1rOXlMTnlaczF1NGtjbHBVNW53MEN3?oc=5",
+   "source": "WFIR News",
+   "published": "2026-12-18T17:17:10+00:00",
+   "feed": "Google News: Mid-Atlantic and Southeast",
+   "category": "New Announcement",
+   "tags": [
+    "New Announcement",
+    "Deals / Investment",
+    "AI Infrastructure"
+   ],
+   "locations": [
+    {
+     "name": "Virginia, US",
+     "lat": 37.5,
+     "lon": -78.9,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "VA"
+   ],
+   "state": "VA",
+   "county": null,
+   "location_precision": "state",
+   "companies": [
+    "Google"
+   ],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "1cbdd2067a034cb4",
+   "cluster_title": "Western Virginia Regional Industrial Facility Authority reaffirms the Wood Haven purchase for potential Google data center"
+  },
   {
    "id": "42836be1960c8db0",
    "title": "Williams Grows Data Center Power Capabilities With Project Argo",
@@ -510,6 +609,30 @@
    "cluster_title": "Other states have adopted data center restrictions. What could West Virginia do?"
   },
   {
+   "id": "3fe47cac426a6781",
+   "title": "Rep. Robb Blasdel Votes to Regulate Data Centers",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMEoyQWhMbmRvT2JVdlg3UGZBeEJiRTlkaVBJY2JUbFhNRzF0X3A2eWlaTm1zRFd3OC1YUmdWVi11bV9ReGtyXzNEX2VQMEF1MWhOVy00TlNVeFBFSk5IZGs2MmhfY2xnQTlhdnI1d2taQ0VKdTNJc1czYllySUl2bFpHS3Jmd3lhc2t1YnpyQkhYUm8yWXdN?oc=5",
+   "source": "Ohio House of Representatives (.gov)",
+   "published": "2026-12-18T15:15:32+00:00",
+   "feed": "Google News: Midwest",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "d8ae2da07e295670",
+   "cluster_title": "Rep. David Thomas Votes to Regulate Data Centers"
+  },
+  {
    "id": "9b89b08190b8722b",
    "title": "Rep. Fowler Arthur Votes to Regulate Data Centers",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOWdQdGtXU0p6SWN5Uk9sX1dKaV9NMFV4TjJtaE9NTlpBd0JfOUdyV0VONmxsRGpkNkh3WDhSaHJJSHVDeTlESlA0Qm9wNUFmb3NYbzBlbUFUYlZ1RFZoRUZDVU9FNms5dGxObnlpbU5OaU9lRlBKS183MkxvTzI1SnpOTlU4TW9yYUYxR254ZTVxU3pCeVlnLQ?oc=5",
@@ -702,6 +825,30 @@
    "suppliers": [],
    "cluster_id": "3a17e650d4c48645",
    "cluster_title": "Williamson County takes steps to tackle data center zoning regulations"
+  },
+  {
+   "id": "6ea120921b39683c",
+   "title": "No, Opposition to Data Centers Is Not a Dastardly Communist Plot",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUnJyM3JFZzBFVEtlYVhFS2N6SHA5RV9PVGxFM0VkMUo4SG1jOER6TW13a19USjlJajlIQUZ4b05GRFZwbHJaLXl5TWFGQ19ZRk5TeUtxMGJtUVRlY0c3djVKMHI4Y1dkYVY2bkYtRGRkMTV0YjJ6eVJXTVZRRVQ0TS1pRzk0eHJkdXpiSXNB?oc=5",
+   "source": "The Nation",
+   "published": "2026-12-18T15:08:02+00:00",
+   "feed": "Google News: Midwest",
+   "category": "Community",
+   "tags": [
+    "Community"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "6ea120921b39683c",
+   "cluster_title": "No, Opposition to Data Centers Is Not a Dastardly Communist Plot"
   },
   {
    "id": "eb30fcfd30af831a",
@@ -1281,6 +1428,42 @@
    "suppliers": [],
    "cluster_id": "2b459e1b72ff929e",
    "cluster_title": "AU Center for Environment, Community and Equity Panel brings community advocates and researchers together in data center discussion"
+  },
+  {
+   "id": "957cc18bff09ad5e",
+   "title": "Louisiana data center to bring in $4B in customer benefits, Entergy says",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVMySEFobGZ0X1JHSFlwWnMtU2hkbkliZ2M0SjU0STY5d0YtckdjcmFDOFNTOVBjRzFWR2d0UU1CenRBU0xwYTl3QzI0X2tHNDZrclVxbWY3Zk51eVBxNlhxLTlpeFR4NUdFbjNLTG82cF90TUk5UEZuc2xkcjZ5TVoxbEh4YkQ5SllCN3FhZzU2alBpci1iNE9uYndpNlliTWRONE5POUZHSXdUekdpX19iVQ?oc=5",
+   "source": "Daily Energy Insider",
+   "published": "2026-12-18T13:17:32+00:00",
+   "feed": "Google News: South and Texas",
+   "category": "General",
+   "tags": [],
+   "locations": [
+    {
+     "name": "Louisiana, US",
+     "lat": 31.1,
+     "lon": -92.0,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "LA"
+   ],
+   "state": "LA",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [
+    "Entergy"
+   ],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "investment_usd_b": 4.0,
+   "cluster_id": "957cc18bff09ad5e",
+   "cluster_title": "Louisiana data center to bring in $4B in customer benefits, Entergy says"
   },
   {
    "id": "06e7e2a62e547b93",
@@ -2094,6 +2277,41 @@
    "cluster_title": "Maryland Is Paying for Virginia’s Data Centers"
   },
   {
+   "id": "0ee86abbbcfd2cd1",
+   "title": "Are foreign adversaries flaming the fire of data center hate? Gov. Cox weighs in",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUGFZYlVTQy1tck1CYzVCWTVaUzFDd3JMSjhLcjhOdUNKWVB1V1IxYWVlRXMzbnV0bVZ4RFNkYkRoa1FmN3daQ0VJdDRQcjZWYUJUb01CX0VHYjl1Rm01a0ZqaGtGSnQwREhQeVFLWVJwY1RPNkdmNGtJT0o1WnhpV2xZNlBLa194LTEzV2lXaDBzaWEtdjA2c0N1ZEw3cTh2VkE3R3Z3?oc=5",
+   "source": "Deseret News",
+   "published": "2026-12-18T11:00:01+00:00",
+   "feed": "Google News: West",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Utah, US",
+     "lat": 39.3,
+     "lon": -111.7,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "UT"
+   ],
+   "state": "UT",
+   "county": null,
+   "location_precision": "source",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "0ee86abbbcfd2cd1",
+   "cluster_title": "Are foreign adversaries flaming the fire of data center hate? Gov. Cox weighs in"
+  },
+  {
    "id": "36c41a6543777d8d",
    "title": "Morgan Stanley to invest up to $600m in AI data center developer Colovore",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT29jZXl4Slg0VzNzb29PazBvUmMtYzN4QnVqVGEyT1p1YS1oZUVaU0FLWl9vbjd3WTg4RnlqdnFadlNqQ1huUUJZNVI5d3NENnNxLWNTdko4OHhQdTBUb3BleXMtOXIwUEt2eVc3UXBDMk45SHdJWVZEemtmaWRUVE4xbGlDOTNYT3IxTDFkalZZZFRFaUYzWmc4WlphTWJyWEVqVm9EMDJ2YkNmLUFtNWNIeC1NNUk?oc=5",
@@ -2580,6 +2798,47 @@
    "suppliers": [],
    "cluster_id": "939f21b9db72f4ed",
    "cluster_title": "Goochland planning commission OKs tweaked data center regulations at marathon meeting"
+  },
+  {
+   "id": "5d6ae59bc8f878fb",
+   "title": "What Do ERCOT Base Load Classifications Mean for Cipher Digital's (NASDAQ:CIFR) Texas Data Center Sites?",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY0ZIUXZUNWk4ZEpXQUVwVlhvbWotR2RrWEJqSFU2Z2d0dkVlZ05iUWUwQXdBY0FIU2piT2NGdGViclh6b1JKamN1aWJXOExvZDlQMDMyZ3hWVmg4Vk96QmN3Q3c0cXlTbHd6dWh5NnB1UXVBeGdBdlNyM0VSNWFHTHRYVG9sUGdaTDg1ZEljbXdENTNXRW9KZjI2bzlVaDhhUl9EbXMyRXpKclNjTm1ITnZONEJHX2FlbUpmd2pvTWt0TUV3V2lHWGw5VnBRbk9hT1hQdg?oc=5",
+   "source": "Kalkine",
+   "published": "2026-12-18T06:56:00+00:00",
+   "feed": "Google News: U.S. grid operators",
+   "category": "Markets / Earnings",
+   "tags": [
+    "Markets / Earnings",
+    "Power / Utility",
+    "Analysis / Opinion"
+   ],
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
+   "county": null,
+   "location_precision": "state",
+   "companies": [
+    "Cipher Mining"
+   ],
+   "utilities": [
+    "ERCOT"
+   ],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "5d6ae59bc8f878fb",
+   "cluster_title": "What Do ERCOT Base Load Classifications Mean for Cipher Digital's (NASDAQ:CIFR) Texas Data Center Sites?"
   },
   {
    "id": "1addebb147f97ad2",
@@ -4045,6 +4304,30 @@
    "cluster_title": "Rep. David Thomas Votes to Regulate Data Centers"
   },
   {
+   "id": "94aec81b30451b83",
+   "title": "Rep. Deeter Votes to Regulate Data Centers",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN0hxRjFLeTlTZG42Vm5oZGhHNGFhT3lQbDNDZzl2SG1JTnotNld6OXZlYUlfRjJGeEJsN0NYNTZUeEZlS09kN2dzeXk5ZG9WUzVEYkV6Y1VNZ3Q4Mmk3X2ZRUFZBUTZQaFNpUmctS2dpaXlRWDgwSmVDM0FGekt0NThaVEoxcF81emhMRUNuMA?oc=5",
+   "source": "Ohio House of Representatives (.gov)",
+   "published": "2026-12-17T23:17:29+00:00",
+   "feed": "Google News: Midwest",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "d8ae2da07e295670",
+   "cluster_title": "Rep. David Thomas Votes to Regulate Data Centers"
+  },
+  {
    "id": "5b8d0f41f15e51dd",
    "title": "City Council bans large data centers, eyeing citywide cap on facilities",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd3JaVVZZUlJlMVF4Y19vWEwzSXdmbElSYnhlMUtGeEJXVjlSLTlfNUlaYmdCNGFiWl9tLTJ5cXE5ejRwRUpmOTdlVGhEWGt4c0VIa2tWV2tIejRFelFuVncwSXpkdFlvUXNPNTdjQXFqTk9FS0VNcVlvYld0ZDNoYzZMZTBrdXV3QTZDbzdnaVhaeU9VN2xTaVdNZlpqLXUtQW13NFBhVWI?oc=5",
@@ -4068,6 +4351,42 @@
    "suppliers": [],
    "cluster_id": "5b8d0f41f15e51dd",
    "cluster_title": "City Council bans large data centers, eyeing citywide cap on facilities"
+  },
+  {
+   "id": "e8e05c9ce003df4b",
+   "title": "Texas data center boom: Who will pay for the growing electricity demand?",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOaVlzbDhaZzk3UEFMMUFfNWlYR1dGYnVzQms1OHpHeGxoQkZwTVFIMlZKT1A2VHgyX2I3UzJmZ19mMGJ1aTBidUR1dEZ5TXJUTy15alJET1hsZXNBQ0sxUXZxWUF2RmpIYVdBazR4RElrTmdoU2dBcXhob3ZFNFktS0t4SWxGZlJLTXcyTWRVNVBpSmNQWVUzVDFlWmVfU00zY0J3RElCVVNxc3pkdktOdXZUM2hQMnRLbUhqZ1Vka01tOGxTWlZBNHdJNHlmZDBmcDRQUFhDMVRnQjJPSjliWmZseUUtM2c4d0VJ?oc=5",
+   "source": "KHOU",
+   "published": "2026-12-17T23:12:44+00:00",
+   "feed": "Google News: South and Texas",
+   "category": "Power / Utility",
+   "tags": [
+    "Power / Utility",
+    "Analysis / Opinion"
+   ],
+   "locations": [
+    {
+     "name": "Texas, US",
+     "lat": 31.5,
+     "lon": -99.3,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "e8e05c9ce003df4b",
+   "cluster_title": "Texas data center boom: Who will pay for the growing electricity demand?"
   },
   {
    "id": "6109fc48e5ec75ec",
@@ -4562,6 +4881,30 @@
    "suppliers": [],
    "cluster_id": "5191a92b5d5d255a",
    "cluster_title": "Data centers and private property rights lead discussion at Ohio farm forum"
+  },
+  {
+   "id": "a85e1f40bd40c574",
+   "title": "Planning Commission defines ‘data center’ to begin regulatory process",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNZmdUM1VmMk9VUTdRMFg5Y2dWTVA3TTE5WjR1RG9Dbms0bTNSbDFYTU5ndWk1MWRIZ1h4VW9zVFJmV2prczFQVzM1UlliNDFLQkNJS0E0am9Sdk11bTJhODRzaFMwMVc3cWxiSVVFcWRvek1BVDJTY3VHQ0tKdDRKLVNRWDI2MlQtWUhqT2k0blVIcklZeWkwT0c1bV84azFPLWtGSG9vTXpubUo3OC1IOUJKN0xJOExFbHMzOGEwLVlnMW50VlVFNjFVamRmSlctdktPX0tWRDVHY1otQ3JGRTNMMGxnODFxVUQzbWRIbnFhZW9seDJUVXlJWjZCUThCWG9r?oc=5",
+   "source": "News-Press NOW",
+   "published": "2026-12-17T22:09:00+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "Policy / Permits",
+   "tags": [
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "a85e1f40bd40c574",
+   "cluster_title": "Planning Commission defines ‘data center’ to begin regulatory process"
   },
   {
    "id": "afdb2bf4639d3fd5",
@@ -6739,6 +7082,31 @@
    "suppliers": [],
    "cluster_id": "b6b5ad60fbf566db",
    "cluster_title": "After the Year of Billion-Dollar Subsidy Costs, 2027 Could Be the Year States End Data Center Giveaways"
+  },
+  {
+   "id": "4a01f7bc6c947ab7",
+   "title": "Data Center Development Finds New Battlegrounds for 2027",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbl9vU3BKNW5hMU1BaDU2T1VSR05yaHpYWDNwa3FhQ0xuTEc2RFFWeGxaYnQtUm0yaGtIN1kydFdYMWwzTWZobmxCYlROZ0M2WG5tQldCbXR2VkFCNDJycVdoZi00aXlraWh1M2MwRloyTEpLSzZBQ1NfV3g5WWRFU1Z2cWFTbUJ6VFA0?oc=5",
+   "source": "Commercial Observer",
+   "published": "2026-12-17T16:13:06+00:00",
+   "feed": "Google News: Data center construction",
+   "category": "Community",
+   "tags": [
+    "Community",
+    "Analysis / Opinion"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "4a01f7bc6c947ab7",
+   "cluster_title": "Data Center Development Finds New Battlegrounds for 2027"
   },
   {
    "id": "b5751844e7ed34d7",
@@ -18753,6 +19121,42 @@
    "cluster_title": "Data center worker influx squeezes West Texas housing market"
   },
   {
+   "id": "7169072b0942c6ab",
+   "title": "Silicon Valley lawmaker’s data center bill to aid communities",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNjBGSmFNYXJZODhBSmg2VGY0LUFqamlQUWZ5WDQ0WmN6WGc4MmtqNFVsQjIwaTRVaXliWEFxQVhiSHE5dEsyeXJkemhNc2JaTVZSdWxKcWIxV3NaNC1XVUY0aEY2NVQ1WjBfeFdDdVpwV0ZkWW4wbE9wZU1PUkFRRXhLQjZERXA5OEIySTk1NGs1VFdn?oc=5",
+   "source": "San José Spotlight",
+   "published": "2026-12-15T22:36:24+00:00",
+   "feed": "Google News: Data center",
+   "category": "Community",
+   "tags": [
+    "Community",
+    "Policy / Permits"
+   ],
+   "locations": [
+    {
+     "name": "Silicon Valley, California, US",
+     "lat": 37.39,
+     "lon": -122.03,
+     "level": 3,
+     "precision": "city",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "CA"
+   ],
+   "state": "CA",
+   "county": null,
+   "location_precision": "city",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "7169072b0942c6ab",
+   "cluster_title": "Silicon Valley lawmaker’s data center bill to aid communities"
+  },
+  {
    "id": "ae5a7d0eab9f42aa",
    "title": "Digital Realty investing in Kokomo as data center plans progress",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORU1WSHJzSTBQc0xXZU1XUUtuMUlOazl5YnNtd1VqeXhTS29PQzBxaGJ3dE8yZjRNVjMxYnkwV3BROXFpNVI3aklIUW00WkhxQUpuMUhUVl8zWm83YlJWZ0xMbjFmN1IycllTUzZHTElwLVExcXZuQWhDcmdodFVFUVRiUnFPT3hfMzZ1Rno0ejVNV0JwNmd0V2FLaGbSAaIBQVVfeXFMTllEckNfVkh4YWtlX09kbEpoRDlDSm1jMnhlYnBsYnVFZ0VwdUZLZXV4bUZmUHdab1NZWmVXSXo0UE0zdHY1eVZtdnBab0x6aFNyTERNTWIwVVEta3FZQjdWaTMyd0xLRWc0QmpKTk9qbHRpZDFZVWVDQkJueTRiYWVZemdJZUY0NHBQZDZacFI4QUI3ZTJmSW5Xa1lQOXVaWkpn?oc=5",
@@ -24274,6 +24678,42 @@
    "suppliers": [],
    "cluster_id": "04a939d51f237eec",
    "cluster_title": "Kewaunee County Town of Franklin approached by developer for hyperscale data center"
+  },
+  {
+   "id": "5ad9ce2a2bc655f2",
+   "title": "Hill County rancher pushes back against data center being built next to his property",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU3dLeV9ENlVuRkgwTDhTMUlOcU1OZHZxSkZPaUp2MzdUMkNaWEZNMUhTTzVFektGeXh0cWNjTkxOZlFQNi1tMFFEU3BXVVBBSFBQUzhxa0pLcF9ycjVWMlVCRTYwRmtYdzA3V2lGY2lBaGFPSHcxUmRrQ1FocHBwbXk0VzVXX1RZVmRuc2lhX0ljUHF0U2RYa0ZEUGozMnZGeXBHTS1QbG5scVZWWWc?oc=5",
+   "source": "KXXV",
+   "published": "2026-12-15T04:31:33+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "Construction",
+   "tags": [
+    "Construction",
+    "Community"
+   ],
+   "locations": [
+    {
+     "name": "Hill County, Texas, US",
+     "lat": 31.991,
+     "lon": -97.131,
+     "level": 3,
+     "precision": "county",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "TX"
+   ],
+   "state": "TX",
+   "county": "Hill County, Texas, US",
+   "location_precision": "county",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "5ad9ce2a2bc655f2",
+   "cluster_title": "Hill County rancher pushes back against data center being built next to his property"
   },
   {
    "id": "8311e37792d7e90f",
