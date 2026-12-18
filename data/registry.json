@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-18T18:28:27+00:00",
+ "updated": "2026-12-18T19:28:27+00:00",
  "count": 810,
  "visible": 649,
  "records": [
@@ -22470,6 +22470,15 @@
      "published": "2026-12-04T00:18:38+00:00",
      "stage_signal": "Announced",
      "cluster_id": "250681aa9a127339"
+    },
+    {
+     "id": "e6a518ad67e88113",
+     "title": "Wyoming approves state land leases for Google and Tallgrass data center campus, closing 1,700 acres to public",
+     "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeTR3ZU1pU29sMEFtYlp2QUxtQWF1ZV9OaThuX1JlakpIeDgwdlY4VjV3ekdqNWxNa2pzRjdzZkFnWHlsQlZjQ1ZvVGM5bjk5Yk5oTExURHRwTkRodm9lSUg3RnBsakY2a0I3WFdDTWlZTXBtMGk3YVZic3MyZ2M0akdpM3BsRHJyVXN4enhwNmNKZlJLc1VBa1dIWmp1azBMQURiR2RITUE2bzkzVWljWlV1U0lncmRKeHg2bkFDaTExdnZhVV9SU3ZtUnZmaFY0Ny01RzdGM01ORWMxbWxqTEVRbkcwQQ?oc=5",
+     "source": "Cap City News",
+     "published": "2026-12-18T19:13:50+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e6a518ad67e88113"
     }
    ],
    "first_seen": "2026-10-08T12:00:05+00:00",
@@ -22482,11 +22491,17 @@
      "headline_id": "45c48a12a6bf1303"
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-18T19:13:50+00:00",
+     "type": "Approval",
+     "headline_id": "e6a518ad67e88113"
+    }
+   ],
    "capacity_mw": 2100,
    "investment_usd_b": 17.0,
-   "last_news": "2026-12-04T00:18:38+00:00",
-   "sources_count": 21,
+   "last_news": "2026-12-18T19:13:50+00:00",
+   "sources_count": 22,
    "confidence": "low",
    "hidden": false,
    "investors": [],
