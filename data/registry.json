@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-19T07:34:36+00:00",
+ "updated": "2026-12-19T08:34:35+00:00",
  "count": 810,
  "visible": 649,
  "records": [
@@ -36185,6 +36185,15 @@
      "published": "2026-09-01T07:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "cab1ee82f99a4cde"
+    },
+    {
+     "id": "2ac6fbd883cfee65",
+     "title": "Appomattox County EDA approves new performance agreement for data center project",
+     "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQRkwxdVpEWmxzSDZkZGtBc2xpWFZiamIyeTF6T2FLZm9RZmgtZklqNzc4TUFNMFEyUzIzUDBVVmN4ZkZlMnNlZlpXTjJEOE1FNG93VldVRFlQMlFLTVFkVWxuSUlfdnNLLTdqTHZzOTNPSk55YmJHblBmSW9sTjNmTXFPVlBTb3hBVHZOV2lqWDM1Nk5udk5xczNDRE9aamZZUDQ0eC01U0lwVFcxMlpSWWxyNlFtcXV6M0NJbzRLSTlyZ1BUekZNR0FvdXhjMkpqMlhaRTFaMXZ3TmdfZHo5dFRxRUo0clFpVWxrRjIzX3hiNGJ4YjN5WnhDVlhzQ1pYdFdBT1I5NUZEd18tM1JDeEJHTUU1T19jVDcwdTZDSVBSVzQ3WFpHNnF0aE1La0NmYWRHbFprTG5EaUhDUnc?oc=5",
+     "source": "WSET",
+     "published": "2026-12-17T15:39:15+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "2ac6fbd883cfee65"
     }
    ],
    "first_seen": "2024-12-10T08:00:00+00:00",
@@ -36202,11 +36211,16 @@
      "date": "2026-09-01T07:00:00+00:00",
      "type": "Approval",
      "headline_id": "cab1ee82f99a4cde"
+    },
+    {
+     "date": "2026-12-17T15:39:15+00:00",
+     "type": "Approval",
+     "headline_id": "2ac6fbd883cfee65"
     }
    ],
    "capacity_mw": 300,
    "investment_usd_b": 3.0,
-   "last_news": "2026-09-01T07:00:00+00:00",
+   "last_news": "2026-12-17T15:39:15+00:00",
    "sources_count": 3,
    "confidence": "medium",
    "hidden": false,
@@ -62848,7 +62862,7 @@
   },
   {
    "id": "site-seattle-wa-2025",
-   "name": "Seattle data center ($4M, cancelled 2025)",
+   "name": "Seattle data center ($7M, cancelled 2025)",
    "company": "",
    "companies": [],
    "location": "Seattle, Washington, US",
@@ -63014,6 +63028,15 @@
      "published": "2026-06-24T07:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "13ae1f2715915b23"
+    },
+    {
+     "id": "e6071884a6ccdd92",
+     "title": "Seattle startup Neuralwatt lands $7M to help data centers squeeze more AI out of the power they already have",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQVNQdkJLa0hKc3NTUGczN3EwSnZUOEVYQU5lajJnZk5yNzlzamFuQVB2bEVFYUFuRDNDYU5DNS1VRkY0LXZ2UE1Gd2xqaXhuMjE3bTQzT0NMMEhfeDdrSm0tNzY1V1dJTVJVbWYyNnE3V29PRkxfaUE5NXpLVmVRVVl5NkpHZFk0cENKSkpya3ZFeWhuM0xYSVV5Y1NLVVlXWk15d0swQ1RzdHljTm1WSnNEb01kaEVtMlRrZEg0SklwcXNPNzJ6X0JwQ1JYTXJocUJjUA?oc=5",
+     "source": "GeekWire",
+     "published": "2026-12-15T12:00:00+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "e6071884a6ccdd92"
     }
    ],
    "first_seen": "2025-05-19T07:00:00+00:00",
@@ -63044,8 +63067,8 @@
     }
    ],
    "capacity_mw": 20,
-   "investment_usd_b": 0.004,
-   "last_news": "2026-06-24T07:00:00+00:00",
+   "investment_usd_b": 0.007,
+   "last_news": "2026-12-15T12:00:00+00:00",
    "sources_count": 11,
    "confidence": "medium",
    "hidden": false,
