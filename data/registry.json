@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-19T02:32:35+00:00",
+ "updated": "2026-12-19T03:32:38+00:00",
  "count": 810,
  "visible": 649,
  "records": [
@@ -21620,6 +21620,15 @@
      "published": "2026-10-29T22:24:03+00:00",
      "stage_signal": "Announced",
      "cluster_id": "e37e0116d4031ce8"
+    },
+    {
+     "id": "42c0a61ca9aba8c5",
+     "title": "Google data center agreement in Roanoke County approved once again by authority, along with property value protection program",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSllpS0VqUWhSbXBUcWF3RVk4RFRxQjU0MkRwemZyUENEN0NHUmtweE13SVY1X3RaRDdyd0JDR1BTTDEteVJpWGRoY01HaV9pamprYTFLaHg4ck5GMnFMSjNZdE5ISm9janNuTllaekZESnJoWVI1SFZEMHRuSnB1RExSYUxuYmpvSGZnSGVBQ2p5YjE5eVNLWnRnTEpzOUlqOEZ2RnNUbUZkUENZS3FFU0VwcnVqdk1jWkNWbHlsN19nOWJhTTNDT19zUWFWSi1aTV9Mek9MSk5OY2hzM0hiaFN6RDF6MUtkSFBqQ3pnS0RxWWM?oc=5",
+     "source": "Cardinal News",
+     "published": "2026-12-18T20:53:27+00:00",
+     "stage_signal": "Announced",
+     "cluster_id": "42c0a61ca9aba8c5"
     }
    ],
    "first_seen": "2026-10-16T21:34:00+00:00",
@@ -21632,11 +21641,17 @@
      "headline_id": "3e15b68fc960c926"
     }
    ],
-   "events": [],
+   "events": [
+    {
+     "date": "2026-12-18T20:53:27+00:00",
+     "type": "Approval",
+     "headline_id": "42c0a61ca9aba8c5"
+    }
+   ],
    "capacity_mw": null,
    "investment_usd_b": null,
-   "last_news": "2026-10-29T22:24:03+00:00",
-   "sources_count": 2,
+   "last_news": "2026-12-18T20:53:27+00:00",
+   "sources_count": 3,
    "confidence": "high",
    "hidden": false,
    "investors": [],
@@ -66973,6 +66988,15 @@
      "published": "2026-12-19T00:16:03+00:00",
      "stage_signal": "Cancelled / Blocked",
      "cluster_id": "063c07fb9afb2055"
+    },
+    {
+     "id": "fec9ba1d2c7e12c6",
+     "title": "Yukon's city council approves temporary pause on data center development",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWXhkSk43Y2tyT0s3RjJXVkpzWDl2b1l5ZW94LWl0NHRMTWVkZWJSX3NDSlNtMWhSSmNnMjRDWTBQQ1kyT0J4eHRKa19KRDZGdFYydXJYR3B0TFBnRlFmQlNTXzhoVHdtRzE2V1BJMmVDUnd0SE5odTRxMU9uRl93ekdRMzFzdUsycjAyZU9NeTl2cUU2YU5rSnhCOUFicGc0QVFv?oc=5",
+     "source": "KOKH",
+     "published": "2026-12-19T02:08:27+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "fec9ba1d2c7e12c6"
     }
    ],
    "first_seen": "2025-08-18T07:00:00+00:00",
@@ -67008,8 +67032,8 @@
    ],
    "capacity_mw": null,
    "investment_usd_b": 1.0,
-   "last_news": "2026-12-19T00:16:03+00:00",
-   "sources_count": 4,
+   "last_news": "2026-12-19T02:08:27+00:00",
+   "sources_count": 5,
    "confidence": "medium",
    "hidden": false
   },
