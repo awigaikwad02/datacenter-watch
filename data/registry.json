@@ -58,7 +58,7 @@
   },
   "docs": "docs/DATA_DICTIONARY.md"
  },
- "updated": "2026-12-19T01:32:33+00:00",
+ "updated": "2026-12-19T02:32:35+00:00",
  "count": 810,
  "visible": 649,
  "records": [
@@ -43726,11 +43726,20 @@
      "published": "2026-11-17T10:00:00+00:00",
      "stage_signal": "Announced",
      "cluster_id": "430867f6f424eb9a"
+    },
+    {
+     "id": "cd980f3cc381f123",
+     "title": "Massive Cumberland County data center project paused by court",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZDhaMDRRNzBYRl82WjQ5QXpPQzFEcjJzS2FRR0JtY1VLZ1U5TXQyQWRLdkk1VllFR2hQVFM5Nmh4V3l6Q1ZiTDJNRFZFUXZyQW5MSkp2dWlFU05OV0xBcktPUUI2WW0taHR5RDlGbndmdUJlOVBoUGZNOXplUzBzbjVnWFkxTFQ2NlJDUjVMRnN3QnFobjh6bGlvVHEtaUliVWRJMzZFRdIBuwFBVV95cUxNZmxVYUlIWXM2Y0Jsc0FwY25jSlExNlFDcmdIZUtaNnBReVkteUtSUm9DM2QwaFFpaFBQOTQ5RWhpLUVFYWtUQjRjZzBoXzU3dXMwd2ZGYzN1aHo4dVRPOW5NcEFvU1lJZGwzaUVkVGFWVWhxbWZ3bGwxZmJzN3FoYlBDcXM2dGd1TlVlaXJpY1NIWXN5Y3Ata21jelFsLWdIS0xKQWRNR3owN1Yza2tJTl9HUkxDNFJIajlF?oc=5",
+     "source": "PennLive.com",
+     "published": "2026-12-19T00:18:00+00:00",
+     "stage_signal": "Cancelled / Blocked",
+     "cluster_id": "cd980f3cc381f123"
     }
    ],
    "first_seen": "2025-08-10T07:00:00+00:00",
    "utilities": [],
-   "status": "Under construction",
+   "status": "Cancelled / Blocked",
    "status_history": [
     {
      "date": "2025-08-10T07:00:00+00:00",
@@ -43741,6 +43750,11 @@
      "date": "2026-04-08T07:00:00+00:00",
      "status": "Under construction",
      "headline_id": "6a3dda6818f84b64"
+    },
+    {
+     "date": "2026-12-19T00:18:00+00:00",
+     "status": "Cancelled / Blocked",
+     "headline_id": "cd980f3cc381f123"
     }
    ],
    "events": [
@@ -43758,11 +43772,16 @@
      "date": "2026-09-02T07:00:00+00:00",
      "type": "Approval",
      "headline_id": "72d49746e5d04103"
+    },
+    {
+     "date": "2026-12-19T00:18:00+00:00",
+     "type": "Cancelled",
+     "headline_id": "cd980f3cc381f123"
     }
    ],
    "capacity_mw": null,
    "investment_usd_b": 15.0,
-   "last_news": "2026-11-17T10:00:00+00:00",
+   "last_news": "2026-12-19T00:18:00+00:00",
    "sources_count": 3,
    "confidence": "medium",
    "hidden": false,
