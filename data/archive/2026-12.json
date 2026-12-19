@@ -39,8 +39,46 @@
   "docs": "docs/DATA_DICTIONARY.md"
  },
  "month": "2026-12",
- "count": 3893,
+ "count": 3897,
  "items": [
+  {
+   "id": "6f0ee770a84152c7",
+   "title": "PJM's grid model failed a 450 MW data-center test, and Virginia is building a five-minute cut-off",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTjRwamNlQ2tXTUxvbHNKVWZVWVljV2pmZzFRV05oTTFHSXM2MW5BcVFMRldqQ1RjbWc4X3dVekc0OUYzYXJ2VG1pWWxzSFJkY1F2QldHMjhxSWRFOVQ4WTVBT2xBZ0FvRlhNUUM5VDNUR1ZSZXJDV3pYZGlIMmdJOTFlbXNpdGptMFIxU3lVTFd6Q2paOWZjenZiMGw?oc=5",
+   "source": "CTOL Digital Solutions",
+   "published": "2026-12-19T04:06:20+00:00",
+   "feed": "Google News: U.S. grid operators",
+   "category": "Power / Utility",
+   "tags": [
+    "Power / Utility"
+   ],
+   "locations": [
+    {
+     "name": "Virginia, US",
+     "lat": 37.5,
+     "lon": -78.9,
+     "level": 2,
+     "precision": "state",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "VA"
+   ],
+   "state": "VA",
+   "county": null,
+   "location_precision": "state",
+   "companies": [],
+   "utilities": [
+    "PJM"
+   ],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "capacity_mw": 450,
+   "cluster_id": "6f0ee770a84152c7",
+   "cluster_title": "PJM's grid model failed a 450 MW data-center test, and Virginia is building a five-minute cut-off"
+  },
   {
    "id": "0ff1e469ff711ea2",
    "title": "Gov’s data center permit pause puts Hermiston, Amazon in pinch",
@@ -114,6 +152,69 @@
    "suppliers": [],
    "cluster_id": "f2e633f3cd0154a2",
    "cluster_title": "Incoming Oregon lawmakers propose 3-year pause on data centers"
+  },
+  {
+   "id": "f50dffb4dfa1264d",
+   "title": "Solon Township residents demand transparency on data center ordinance during rescheduled public hearing",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPOGlHcXdoYXo4eEo3OUpqYzlfSk12dkMxUjllMl9aMFZaWXZHUXlfa2lncWlhS3hKM0I5azVuZ2ZEVGY4MVpOWlV6b0QwT2lvRlJzdmMtR3E3d0U2MzFYVVRUQkJRYkc1YTM5MnBfSkp4VkVSTVZxeDl5M1VqcEhSVUdlR3llckhJYU0xUlBNeENKSWpQc0k5cUNrWkR5TWdZdjFlTkxGNTc1TEpsMkNMNXUzeXN3YS1ESzFQNkdvOC0wdjRtaHczcGFpckFYRllrc0FSS2VPMVJvalpGdHgtU3l4cGZQUFhpUC14SEVCTW1aQUt4SjlScGVvcUdvamxFLWFvN0pTUzNuNnB1b1hRMzB3Z2VNU3lE?oc=5",
+   "source": "WZZM13.com",
+   "published": "2026-12-19T03:52:00+00:00",
+   "feed": "Google News: Local approvals",
+   "category": "Power / Utility",
+   "tags": [
+    "Power / Utility",
+    "Community",
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "f50dffb4dfa1264d",
+   "cluster_title": "Solon Township residents demand transparency on data center ordinance during rescheduled public hearing"
+  },
+  {
+   "id": "864cc012af61afe4",
+   "title": "Solon Township residents demand fewer acres, wider setbacks for data centers",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUkJVc2dDZ1JIN042Um1ISlVpY0ZvVS1XcTRhRkxQSUVqNzhpd1A0elluVWNvTU5xSjRWZVJ6T0huMzFXQkdwNXhOTHIzNEx3dzM2REJtMUsyN0YwY0kwU3d1WlhiVnlRT0ZtUWNOeGR4cVphWW1FS0tXYnBpamdHVjljQ0N5Y1dzYnI1VGxuZ1dXMnNDR194cEszOGZwTjNoU0dOcVFPNHdhaUYyUlNDMEFyMXktNHFzMzlhdVYwUGFhb3BIMGM0?oc=5",
+   "source": "MLive.com",
+   "published": "2026-12-19T03:37:00+00:00",
+   "feed": "Google News: Data center policy",
+   "category": "Land Acquisition",
+   "tags": [
+    "Land Acquisition",
+    "Power / Utility",
+    "Community"
+   ],
+   "locations": [
+    {
+     "name": "Michigan, US",
+     "lat": 44.3,
+     "lon": -85.4,
+     "level": 2,
+     "precision": "source",
+     "country": "US"
+    }
+   ],
+   "states": [
+    "MI"
+   ],
+   "state": "MI",
+   "county": null,
+   "location_precision": "source",
+   "companies": [],
+   "utilities": [],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "864cc012af61afe4",
+   "cluster_title": "Solon Township residents demand fewer acres, wider setbacks for data centers"
   },
   {
    "id": "7581c64dcffe91fb",
@@ -2172,6 +2273,33 @@
    "suppliers": [],
    "cluster_id": "3db352a2ea0e2d09",
    "cluster_title": "Pennsylvania neighbors raise over $60,000 to fight 3 data center campuses across 700 acres"
+  },
+  {
+   "id": "29f192f02856dca8",
+   "title": "Coming Soon? Rules For Co-Locating Data Centers And Generators In PJM",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVzYzZ2JSMl9PcFlTUUs5Ynp2ZWtveWpuWmtDU3V3eDRVeGVreUpjTkFqYjJBM2FNeTZzQVl6S3l0TVI4S1FncW9wMGl4ejNnZGg2SjVsU3pBQXdEMUE0Y0JoMExVU0kwSzBzX292RE5CZ2lQTFVGN0ljakR0WVdjZGdlSlJUemp3Sjl0MVQ3dWdlcEJVNGlCNnBVYTBEMkdtNXo2YTNQdHhIWnRTaENiYUJrcV9RakhOTUtrbnBPZXRYYWpab24wc196bFRHMVRTUmFwUjRSXzQ4R3NSSTk4OWFPUQ?oc=5",
+   "source": "Legal 500",
+   "published": "2026-12-18T18:49:30+00:00",
+   "feed": "Google News: U.S. grid operators",
+   "category": "Environment",
+   "tags": [
+    "Environment",
+    "Policy / Permits"
+   ],
+   "locations": [],
+   "states": [],
+   "state": null,
+   "county": null,
+   "location_precision": null,
+   "companies": [],
+   "utilities": [
+    "PJM"
+   ],
+   "investors": [],
+   "builders": [],
+   "suppliers": [],
+   "cluster_id": "29f192f02856dca8",
+   "cluster_title": "Coming Soon? Rules For Co-Locating Data Centers And Generators In PJM"
   },
   {
    "id": "7212a06d4c0cf000",
